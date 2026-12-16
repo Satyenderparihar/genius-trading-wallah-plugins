@@ -45,7 +45,8 @@ jobs:
     encoding="utf-8",
 )
 
-idx = json.loads((master / "antigem-plugins.json").read_text(encoding="utf-8"))
+idx = json.loads((master / "antigem-plugins.json").read_text(encoding="utf-8-sig"))
+(master / "antigem-plugins.json").write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 rows = []
 for p in idx["plugins"]:
     p_dir = master / p["path"]

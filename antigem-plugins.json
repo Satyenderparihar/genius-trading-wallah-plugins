@@ -1,68 +1,68 @@
-﻿{
-    "name":  "Genius Trading Wallah — All AntiGem Plugins",
-    "plugins":  [
-                    {
-                        "path":  "all-plugin-genius-trading-wallah",
-                        "description":  "All Plugin Genius Trading Wallah Ã¢â‚¬â€ AI Token Saved With Headroom, PDF Ebook Cover Generator, Email \u0026 Application Creator \u0026 Genius Trading Wallah Skills",
-                        "name":  "all-plugin-genius-trading-wallah",
-                        "id":  "all-plugin-genius-trading-wallah",
-                        "version":  "1.2.0"
-                    },
-                    {
-                        "path":  "android-plugin-genius-trading-wallah",
-                        "description":  "Build fast, zero-dependency, single-file, mobile-friendly HTML5/CSS/JS mini web tools (calculators, converters, trackers, dashboards) that work offline on Android mobile and desktop browsers.",
-                        "name":  "android-plugin-genius-trading-wallah",
-                        "id":  "android-plugin-genius-trading-wallah",
-                        "version":  "1.0.0"
-                    },
-                    {
-                        "path":  "pc-plugin-genius-trading-wallah",
-                        "description":  "pc-plugin-genius-trading-wallah plugin for AntiGem",
-                        "name":  "pc-plugin-genius-trading-wallah",
-                        "id":  "pc-plugin-genius-trading-wallah",
-                        "version":  "1.1.0"
-                    },
-                    {
-                        "path":  "canva-plugin-genius-trading-wallah",
-                        "description":  "Canva Design, Brand Check, Bulk Create, CLI, Feedback \u0026 Social Media Resize Skills by Genius Trading Wallah.",
-                        "name":  "canva-plugin-genius-trading-wallah",
-                        "id":  "canva-plugin-genius-trading-wallah",
-                        "version":  "1.0.0"
-                    },
-                    {
-                        "path":  "youtube-plugin-genius-trading-wallah",
-                        "description":  "Universal Video (YouTube, Instagram, Facebook, X, TikTok, Google Drive \u0026 Local Files) to Zero-Skip Markdown Guide Skill by Genius Trading Wallah.",
-                        "name":  "youtube-plugin-genius-trading-wallah",
-                        "id":  "youtube-plugin-genius-trading-wallah",
-                        "version":  "1.0.0"
-                    },
-                    {
-                        "path":  "video-editors-plugin-genius-trading-wallah",
-                        "description":  "5 skills (including /video-editors launcher + 4 autonomous video editing skills: video-editor-with-genius-trading-wallah, thumbnail-director, video-editor-motion-graphics, voiceover-master) from Satyenderparihar/video-editors-plugin-genius-trading-wallah.",
-                        "name":  "video-editors-plugin-genius-trading-wallah",
-                        "id":  "video-editors-plugin-genius-trading-wallah",
-                        "version":  "1.1.0"
-                    },
-                    {
-                        "path":  "video-making-plugin-genius-trading-wallah",
-                        "description":  "13 skills (/video-making launcher + 12 video making and animation skills) from Satyenderparihar/video-making-skills.",
-                        "name":  "video-making-plugin-genius-trading-wallah",
-                        "id":  "video-making-plugin-genius-trading-wallah",
-                        "version":  "1.3.2"
-                    },
-                    {
-                        "path":  "image-making-plugin-genius-trading-wallah",
-                        "description":  "Autonomous Poster, Thumbnail \u0026 AI Image Direction Skills (img-to-script, poster-maker) by Genius Trading Wallah.",
-                        "name":  "image-making-plugin-genius-trading-wallah",
-                        "id":  "image-making-plugin-genius-trading-wallah",
-                        "version":  "1.0.0"
-                    },
-                    {
-                        "path":  "skill-creator-repair-installer-plugin",
-                        "description":  "All-in-one Skill \u0026 Plugin Creator, Installer, and Repair Toolkit by Genius Trading Wallah. Create, validate, repair, package, and install Antigravity skills and plugins in 1 click.",
-                        "name":  "skill-creator-repair-installer-plugin",
-                        "id":  "skill-creator-repair-installer-plugin",
-                        "version":  "1.0.0"
-                    }
-                ]
+{
+  "name": "Genius Trading Wallah — All AntiGem Plugins",
+  "plugins": [
+    {
+      "path": "all-plugin-genius-trading-wallah",
+      "description": "All Plugin Genius Trading Wallah Ã¢â‚¬â€ AI Token Saved With Headroom, PDF Ebook Cover Generator, Email & Application Creator & Genius Trading Wallah Skills",
+      "name": "all-plugin-genius-trading-wallah",
+      "id": "all-plugin-genius-trading-wallah",
+      "version": "1.2.0"
+    },
+    {
+      "path": "android-plugin-genius-trading-wallah",
+      "description": "Build fast, zero-dependency, single-file, mobile-friendly HTML5/CSS/JS mini web tools (calculators, converters, trackers, dashboards) that work offline on Android mobile and desktop browsers.",
+      "name": "android-plugin-genius-trading-wallah",
+      "id": "android-plugin-genius-trading-wallah",
+      "version": "1.0.0"
+    },
+    {
+      "path": "pc-plugin-genius-trading-wallah",
+      "description": "pc-plugin-genius-trading-wallah plugin for AntiGem",
+      "name": "pc-plugin-genius-trading-wallah",
+      "id": "pc-plugin-genius-trading-wallah",
+      "version": "1.1.0"
+    },
+    {
+      "path": "canva-plugin-genius-trading-wallah",
+      "description": "Canva Design, Brand Check, Bulk Create, CLI, Feedback & Social Media Resize Skills by Genius Trading Wallah.",
+      "name": "canva-plugin-genius-trading-wallah",
+      "id": "canva-plugin-genius-trading-wallah",
+      "version": "1.0.0"
+    },
+    {
+      "path": "youtube-plugin-genius-trading-wallah",
+      "description": "Universal Video (YouTube, Instagram, Facebook, X, TikTok, Google Drive & Local Files) to Zero-Skip Markdown Guide Skill by Genius Trading Wallah.",
+      "name": "youtube-plugin-genius-trading-wallah",
+      "id": "youtube-plugin-genius-trading-wallah",
+      "version": "1.0.0"
+    },
+    {
+      "path": "video-editors-plugin-genius-trading-wallah",
+      "description": "5 skills (including /video-editors launcher + 4 autonomous video editing skills: video-editor-with-genius-trading-wallah, thumbnail-director, video-editor-motion-graphics, voiceover-master) from Satyenderparihar/video-editors-plugin-genius-trading-wallah.",
+      "name": "video-editors-plugin-genius-trading-wallah",
+      "id": "video-editors-plugin-genius-trading-wallah",
+      "version": "1.1.0"
+    },
+    {
+      "path": "video-making-plugin-genius-trading-wallah",
+      "description": "13 skills (/video-making launcher + 12 video making and animation skills) from Satyenderparihar/video-making-skills.",
+      "name": "video-making-plugin-genius-trading-wallah",
+      "id": "video-making-plugin-genius-trading-wallah",
+      "version": "1.3.2"
+    },
+    {
+      "path": "image-making-plugin-genius-trading-wallah",
+      "description": "Autonomous Poster, Thumbnail & AI Image Direction Skills (img-to-script, poster-maker) by Genius Trading Wallah.",
+      "name": "image-making-plugin-genius-trading-wallah",
+      "id": "image-making-plugin-genius-trading-wallah",
+      "version": "1.0.0"
+    },
+    {
+      "path": "skill-creator-repair-installer-plugin",
+      "description": "All-in-one Skill & Plugin Creator, Installer, and Repair Toolkit by Genius Trading Wallah. Create, validate, repair, package, and install Antigravity skills and plugins in 1 click.",
+      "name": "skill-creator-repair-installer-plugin",
+      "id": "skill-creator-repair-installer-plugin",
+      "version": "1.0.0"
+    }
+  ]
 }
