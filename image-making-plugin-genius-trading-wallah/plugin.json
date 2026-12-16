@@ -1,0 +1,13 @@
+{
+  "name": "image-making-plugin-genius-trading-wallah",
+  "displayName": "image-making-plugin-genius-trading-wallah",
+  "description": "Autonomous Poster, Thumbnail & AI Image Direction Skills (img-to-script, poster-maker) by Genius Trading Wallah.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Satyenderparihar/image-making-plugin-genius-trading-wallah",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/image-making — Show all image making skills and pick one to start",
+    "Create a high-converting poster or YouTube thumbnail using poster-maker",
+    "Analyze an image and convert it into a detailed script/prompt using img-to-script"
+  ]
+}

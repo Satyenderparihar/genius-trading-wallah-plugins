@@ -1,0 +1,11 @@
+{
+  "name": "all-plugin-genius-trading-wallah",
+  "version": "1.2.0",
+  "description": "All Plugin Genius Trading Wallah — AI Token Saved With Headroom, PDF Ebook Cover Generator, Email & Application Creator & Genius Trading Wallah Skills",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "skills": [
+    "skills/ai-token-saved-with-headroom",
+    "skills/pdf-ebook-cover-generator",
+    "skills/email-and-application-creator-any-topic"
+  ]
+}

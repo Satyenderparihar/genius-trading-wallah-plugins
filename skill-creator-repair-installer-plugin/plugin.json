@@ -1,0 +1,13 @@
+{
+  "name": "skill-creator-repair-installer-plugin",
+  "displayName": "skill-creator-repair-installer-plugin",
+  "description": "All-in-one Skill & Plugin Creator, Installer, and Repair Toolkit by Genius Trading Wallah. Create, validate, repair, package, and install Antigravity skills and plugins in 1 click.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Satyenderparihar/skill-creator-repair-installer-plugin",
+  "suggestedPrompts": [
+    "Create a new Antigravity skill for automating my daily workflow",
+    "Repair my broken skill or plugin and fix its YAML frontmatter",
+    "Package my skills into a Genius Trading Wallah plugin and push to GitHub",
+    "Install a skill or plugin from a GitHub repository"
+  ]
+}

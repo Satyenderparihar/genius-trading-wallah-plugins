@@ -1,0 +1,7 @@
+{
+  "description": "All-in-one Skill & Plugin Creator, Installer, and Repair Toolkit by Genius Trading Wallah. Create, validate, repair, package, and install Antigravity skills and plugins in 1 click.",
+  "name": "skill-creator-repair-installer-plugin",
+  "id": "skill-creator-repair-installer-plugin",
+  "version": "1.0.0",
+  "icon": "icon.png"
+}

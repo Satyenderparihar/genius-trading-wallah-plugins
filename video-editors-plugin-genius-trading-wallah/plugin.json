@@ -1,0 +1,13 @@
+{
+  "name": "video-editors-plugin-genius-trading-wallah",
+  "displayName": "video-editors-plugin-genius-trading-wallah",
+  "description": "5 skills (including /video-editors launcher + 4 autonomous video editing skills: video-editor-with-genius-trading-wallah, thumbnail-director, video-editor-motion-graphics, voiceover-master) from Satyenderparihar/video-editors-plugin-genius-trading-wallah.",
+  "version": "1.1.0",
+  "repository": "https://github.com/Satyenderparihar/video-editors-plugin-genius-trading-wallah",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/video-editors — Show all video editing skills and pick one to start",
+    "Edit my raw video footage using video-editor-with-genius-trading-wallah",
+    "Create a high-CTR YouTube thumbnail using thumbnail-director"
+  ]
+}

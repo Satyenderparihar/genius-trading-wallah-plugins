@@ -1,0 +1,12 @@
+{
+  "name": "canva-plugin-genius-trading-wallah",
+  "displayName": "canva-plugin-genius-trading-wallah",
+  "description": "Canva Design, Brand Check, Bulk Create, CLI, Feedback & Social Media Resize Skills by Genius Trading Wallah.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Satyenderparihar/canva-skills",
+  "suggestedPrompts": [
+    "Check my Canva design against our brand kit using canva-brand-check",
+    "Bulk create Canva designs from this CSV using canva-bulk-create",
+    "Resize my Canva design for Instagram, YouTube, and LinkedIn using canva-resize-for-social-media"
+  ]
+}

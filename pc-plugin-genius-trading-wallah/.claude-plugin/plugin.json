@@ -1,0 +1,11 @@
+{
+  "name": "pc-plugin-genius-trading-wallah",
+  "version": "1.0.0",
+  "description": "Zero-deletion duplicate file finder plugin for PC, Android, and cloud-synced drives using a 3-stage Size + Partial SHA-256 + Full SHA-256 pipeline.",
+  "author": {
+    "name": "Genius Trading Wallah"
+  },
+  "skills": [
+    "./skills/duplicate-file-finder-any-device"
+  ]
+}

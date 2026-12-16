@@ -1,0 +1,13 @@
+{
+  "name": "android-plugin-genius-trading-wallah",
+  "displayName": "⚡ Android Plugin Genius Trading Wallah",
+  "description": "Build fast, zero-dependency, single-file, mobile-friendly HTML5/CSS/JS mini web tools (calculators, converters, trackers, dashboards) that work offline on Android mobile and desktop browsers.",
+  "version": "1.0.0",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/android-plugin-genius-trading-wallah",
+  "suggestedPrompts": [
+    "/mini-web-tool-generator Build a compound interest calculator",
+    "Create a mobile-friendly unit converter web tool",
+    "Make a single-file offline expense tracker HTML app"
+  ]
+}

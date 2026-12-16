@@ -1,0 +1,7 @@
+{
+  "description": "Build fast, zero-dependency, single-file, mobile-friendly HTML5/CSS/JS mini web tools (calculators, converters, trackers, dashboards) that work offline on Android mobile and desktop browsers.",
+  "name": "android-plugin-genius-trading-wallah",
+  "id": "android-plugin-genius-trading-wallah",
+  "version": "1.0.0",
+  "icon": "icon.png"
+}
