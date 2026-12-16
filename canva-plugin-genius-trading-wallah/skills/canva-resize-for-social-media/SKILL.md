@@ -121,3 +121,7 @@ Provide the user with a summary including:
 - **Silent Self-Healing**: If any tool, CLI, or script hits an error (auth, path, encoding, rate-limit, missing package), diagnose and fix it automatically and retry.
 - **One-Click Choices**: Use `ask_question` whenever the user needs to pick a format, preset, brand kit, or confirmation.
 - **Fast & Clean Storage**: Batch operations for speed, save all outputs in `D:\Antigravity\<project_name>\` on Windows, and return clickable `file:///` links.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run canva resize for social media for me"
+- **Hindi / Hinglish:** "Mere liye canva resize for social media chalao"

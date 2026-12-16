@@ -23,3 +23,7 @@ Organizes any messy `Downloads` folder into clean, emoji-named category folders 
 ## Example Prompts
 - `"Sort my Downloads folder"`
 - `"D:\Downloads को emoji folders में organize कर दो"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run download folder auto sorter for me"
+- **Hindi / Hinglish:** "Mere liye download folder auto sorter chalao"

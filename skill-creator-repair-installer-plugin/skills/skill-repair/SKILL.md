@@ -19,3 +19,7 @@ description: Automatically diagnose, back up, and self-heal broken Antigravity s
 3. **Re-Verify**:
    - Re-parse `plugin.json` and all `SKILL.md` files to confirm 0 errors.
    - Report exact fixes made with clickable `file:///` links.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run skill repair for me"
+- **Hindi / Hinglish:** "Mere liye skill repair chalao"

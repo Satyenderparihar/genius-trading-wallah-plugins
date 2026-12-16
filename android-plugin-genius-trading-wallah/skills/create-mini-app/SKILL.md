@@ -28,3 +28,7 @@ Output a single ```html_app code block containing:
 ## Step 3: Present to User
 - Render the ```html_app block directly in the response so it launches immediately in chat.
 - Briefly explain in 2-3 bullet points (in Devanagari Hindi + English technical terms) how to use it.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run create mini app for me"
+- **Hindi / Hinglish:** "Mere liye create mini app chalao"

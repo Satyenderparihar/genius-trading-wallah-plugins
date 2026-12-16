@@ -16,3 +16,7 @@ Create a fast, zero-dependency, single-file HTML5 web tool that works offline on
    - Avoid `alert()`, `confirm()`, or `prompt()`; render all feedback inline.
 3. **Save & Preview**:
    - Save the file in the active workspace and provide a clickable file link or `html_app` preview.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run mini web tool generator for me"
+- **Hindi / Hinglish:** "Mere liye mini web tool generator chalao"

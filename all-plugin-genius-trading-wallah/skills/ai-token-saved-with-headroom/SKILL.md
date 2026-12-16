@@ -10,3 +10,7 @@ description: Compression proxy stripping repetitive terminal logs and raw JSON p
 - **Install Command:** `pipx install "headroom-ai[all]"`
 
 Compression proxy stripping repetitive terminal logs and raw JSON payloads before hitting context.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run ai token saved with headroom for me"
+- **Hindi / Hinglish:** "Mere liye ai token saved with headroom chalao"

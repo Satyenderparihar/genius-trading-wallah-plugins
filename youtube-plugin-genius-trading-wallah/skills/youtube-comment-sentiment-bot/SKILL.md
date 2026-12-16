@@ -18,3 +18,7 @@ Turns raw YouTube comment sections into actionable content strategy.
 ## Example Prompts
 - `"Analyze comments on my latest YouTube video and give 5 next video ideas"`
 - `"इन YouTube comments से audience के top questions निकालो"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run youtube comment sentiment bot for me"
+- **Hindi / Hinglish:** "Mere liye youtube comment sentiment bot chalao"

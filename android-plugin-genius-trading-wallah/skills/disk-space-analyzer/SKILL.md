@@ -14,3 +14,7 @@ Quickly identifies the largest folders and files on any Windows drive (`C:\`, `D
 ## Example Prompts
 - `"D:\ drive में सबसे ज़्यादा space कौन-से folders ले रहे हैं?"`
 - `"Analyze disk space on C:\Users\satyanarayan verma"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run disk space analyzer for me"
+- **Hindi / Hinglish:** "Mere liye disk space analyzer chalao"

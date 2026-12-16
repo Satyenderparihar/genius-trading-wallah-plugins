@@ -19,3 +19,7 @@ description: Automatically inspect, install, and verify Antigravity skills or pl
    - Validate `plugin.json` (valid JSON) and every `SKILL.md` (valid YAML frontmatter).
    - If `install.sh` / `install.bat` or `requirements.txt` exists, check dependencies and report status.
 4. **Report**: Give clickable `file:///` links and confirm the skill/plugin is ready to use.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run skill installer for me"
+- **Hindi / Hinglish:** "Mere liye skill installer chalao"

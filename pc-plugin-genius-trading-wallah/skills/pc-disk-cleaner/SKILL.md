@@ -10,3 +10,7 @@ Safely clean Windows temporary files, prefetch, and system cache using D:\Antigr
 1. Verify D:\Antigravity\PC-Optimizer\Disk_Cleaner exists.
 2. Run the disk cleaner script inside D:\Antigravity\PC-Optimizer\Disk_Cleaner (never delete user personal files).
 3. Report freed space and summary to the user.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run pc disk cleaner for me"
+- **Hindi / Hinglish:** "Mere liye pc disk cleaner chalao"

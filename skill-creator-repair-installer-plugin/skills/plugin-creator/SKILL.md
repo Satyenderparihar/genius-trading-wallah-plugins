@@ -21,3 +21,7 @@ description: Automatically package skills, rules, and 1-click installers (instal
 4. **Auto-Push to GitHub**:
    - `git init -b main`, `git add .`, `git commit`, and `git push -u origin main`.
    - Return clickable `file:///` links and the GitHub repo URL.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run plugin creator for me"
+- **Hindi / Hinglish:** "Mere liye plugin creator chalao"

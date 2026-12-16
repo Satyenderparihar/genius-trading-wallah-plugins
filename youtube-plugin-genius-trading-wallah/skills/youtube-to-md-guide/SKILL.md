@@ -76,3 +76,7 @@ Create `<project_dir>/<video_slug>_guide.md` and `<project_dir>/full_transcript.
   - Whenever this skill runs, automatically delete any old `yt_guide_*` folders older than **15 days** (`find . -maxdepth 1 -type d -name "yt_guide_*" -mtime +15 -exec rm -rf {} +`) so phone storage never fills up.
 - Provide a clickable `file://` link to the `.md` file in the chat.
 - **🎯 Instant Chat Preview**: In the chat reply itself, display the 1-minute TL;DR, the most important prompts/commands in copyable ```text blocks, **1–2 key screenshots** directly in chat (`![caption](/abs/path/to/scene.png)`), and a **📲 Quick Share Summary** (4–5 lines ready to forward on WhatsApp/Telegram).
+
+## Usage Examples (English & Hindi)
+- **English:** "Run youtube to md guide for me"
+- **Hindi / Hinglish:** "Mere liye youtube to md guide chalao"

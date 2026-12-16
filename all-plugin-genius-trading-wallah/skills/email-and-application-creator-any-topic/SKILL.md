@@ -47,3 +47,7 @@ Draft the email in **both English and Hindi**, always placing them in **two sepa
 4. **Required Documents Checklist**: List any supporting documents to attach (e.g., ID proof, receipts, medical certificate, previous ticket ID).
 5. **Short WhatsApp / SMS Version**: A crisp 2–3 line summary message ready for quick WhatsApp or SMS follow-ups.
 6. **Next Steps, Follow-up & Official Portals**: What to do if no response arrives within 3–4 working days (e.g., ready-to-forward Follow-up for Level 1 Nodal Officer, plus official grievance portal links like RBI Ombudsman, National Consumer Helpline, or CPGRAMS when relevant).
+
+## Usage Examples (English & Hindi)
+- **English:** "Run email and application creator any topic for me"
+- **Hindi / Hinglish:** "Mere liye email and application creator any topic chalao"

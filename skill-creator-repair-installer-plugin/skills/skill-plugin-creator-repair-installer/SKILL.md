@@ -18,3 +18,7 @@ description: Master launcher and menu for all Genius Trading Wallah Skill & Plug
 1. ऊपर दी गई table दिखाएं।
 2. `ask_question` call करके user से पूछें कि वे कौन-सी skill चलाना चाहते हैं (`skill-creator`, `skill-installer`, `skill-repair`, `plugin-creator`)।
 3. User के select करते ही उस skill के `SKILL.md` के अनुसार तुरंत autopilot में काम शुरू करें।
+
+## Usage Examples (English & Hindi)
+- **English:** "Run skill plugin creator repair installer for me"
+- **Hindi / Hinglish:** "Mere liye skill plugin creator repair installer chalao"

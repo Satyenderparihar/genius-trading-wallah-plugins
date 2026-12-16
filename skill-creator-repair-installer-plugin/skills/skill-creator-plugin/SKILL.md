@@ -18,3 +18,7 @@ description: Alias launcher for Skill & Plugin Creator, Repair & Installer — d
 1. ऊपर दी गई table दिखाएं।
 2. `ask_question` call करके user से पूछें कि वे कौन-सी skill चलाना चाहते हैं।
 3. User के select करते ही उस skill को तुरंत autopilot में execute करें।
+
+## Usage Examples (English & Hindi)
+- **English:** "Run skill creator plugin for me"
+- **Hindi / Hinglish:** "Mere liye skill creator plugin chalao"

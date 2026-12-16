@@ -18,3 +18,7 @@ When the user types `/video-editors-plugin`:
 
 2. Immediately call `ask_question` with all 4 skills as 1-click options so the user can pick one without typing.
 3. Once selected, read that skill's `SKILL.md` and execute it in full Autopilot mode.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run video editors plugin for me"
+- **Hindi / Hinglish:** "Mere liye video editors plugin chalao"

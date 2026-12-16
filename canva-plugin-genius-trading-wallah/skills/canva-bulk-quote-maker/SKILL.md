@@ -15,3 +15,7 @@ Produces consistent, branded quote graphics in bulk from any CSV/list of quotes.
 ## Example Prompts
 - `"Create 20 branded Instagram quote posts from this CSV"`
 - `"इन 10 Hindi motivational quotes के लिए social posts बनाओ"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run canva bulk quote maker for me"
+- **Hindi / Hinglish:** "Mere liye canva bulk quote maker chalao"

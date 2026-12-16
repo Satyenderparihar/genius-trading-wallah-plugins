@@ -25,3 +25,7 @@ Automatically downloads any video URL in best quality (`.mp4`) and saves it into
    python "C:\Users\satyanarayan verma\.gemini\config\skills\smart-video-downloader\scripts\download_video.py" "<VIDEO_URL>"
    ```
 2. Report the exact saved folder path and filename as a clickable link.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run video downloader all type video for me"
+- **Hindi / Hinglish:** "Mere liye video downloader all type video chalao"

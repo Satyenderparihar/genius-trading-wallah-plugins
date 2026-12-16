@@ -97,3 +97,7 @@ After options are selected, ask only for the **photo(s)** and **specific text** 
   - `दूसरा टेम्प्लेट / डिज़ाइन बनाएं (Try Another Template)`
   - `टेक्स्ट / नाम बदलें (Edit Text / Name)`
   - `साइज बदलें 9:16 / 16:9 (Change Aspect Ratio)`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run poster maker for me"
+- **Hindi / Hinglish:** "Mere liye poster maker chalao"

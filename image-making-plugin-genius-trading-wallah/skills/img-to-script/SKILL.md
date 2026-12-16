@@ -24,3 +24,7 @@ When the user provides one or more images/screenshots (and an optional demo or s
 - **Zero-Friction Smart Defaults**: If the user shares an image/screenshot without specifying duration or language, default automatically to a punchy **30–45s Hinglish** script with `9:16` motion-graphics beats so the user gets an instant, ready-to-use result.
 - **Self-Error-Fix & Fallback**: If image reading, OCR, or voiceover generation hits any error (e.g. missing dependency, API timeout, or Cartesia quota), automatically fall back to `edge-tts` or repair the environment silently without stopping or asking the user to fix it manually.
 - **Clean Storage**: Save any generated scripts or assets inside `D:\Antigravity\img-to-script\` (Windows) and provide clickable `file:///` links.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run img to script for me"
+- **Hindi / Hinglish:** "Mere liye img to script chalao"

@@ -20,3 +20,7 @@ Crafts click-worthy, algorithm-friendly YouTube titles (under 60 characters wher
 ## Example Prompts
 - `"Give me 10 viral YouTube titles for a video on AI Agents"`
 - `"इस topic के लिए high-CTR Hinglish YouTube titles बनाओ"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run youtube viral title generator for me"
+- **Hindi / Hinglish:** "Mere liye youtube viral title generator chalao"

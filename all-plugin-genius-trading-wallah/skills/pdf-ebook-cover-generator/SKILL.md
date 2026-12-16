@@ -15,3 +15,7 @@ Creates bold, high-contrast ebook covers using `image-generator` (Nano Banana) o
 ## Example Prompts
 - `"Make an ebook cover for 'AI Mastery 2026' by Satyanarayan"`
 - `"Design a dark crime-thriller PDF cover"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run pdf ebook cover generator for me"
+- **Hindi / Hinglish:** "Mere liye pdf ebook cover generator chalao"

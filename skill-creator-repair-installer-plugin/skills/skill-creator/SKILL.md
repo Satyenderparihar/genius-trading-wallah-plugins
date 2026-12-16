@@ -22,3 +22,7 @@ description: Automatically research, generate, validate, and install a complete,
 4. **Auto-Verify**:
    - Parse YAML frontmatter to confirm zero syntax errors.
    - Provide clickable `file:///` links to the created files.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run skill creator for me"
+- **Hindi / Hinglish:** "Mere liye skill creator chalao"

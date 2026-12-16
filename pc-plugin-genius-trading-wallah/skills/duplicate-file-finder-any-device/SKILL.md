@@ -45,3 +45,7 @@ Safely detects exact duplicate files using a 3-stage pipeline (**File Size -> Pa
 ## Output Format
 - Clear summary of `Duplicate Groups`, `Moved Files`, and `Space Reclaimed (MB)`.
 - Clickable `file://` link to the `_Duplicates_Backup` folder.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run duplicate file finder any device for me"
+- **Hindi / Hinglish:** "Mere liye duplicate file finder any device chalao"

@@ -26,3 +26,7 @@ description: Universal Genius Trading Wallah Plugin Launcher — displays all in
    - `video-editors-plugin-genius-trading-wallah`: `thumbnail-director`, `video-editor-motion-graphics`, `video-editor-with-genius-trading-wallah`, `voiceover-master`
    - `youtube-plugin-genius-trading-wallah`: `youtube-to-md-guide`
    - `image-making-plugin-genius-trading-wallah`: `image-making`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run plu for me"
+- **Hindi / Hinglish:** "Mere liye plu chalao"

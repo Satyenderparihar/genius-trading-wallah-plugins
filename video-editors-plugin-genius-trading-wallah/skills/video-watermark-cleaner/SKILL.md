@@ -18,3 +18,7 @@ Removes unwanted corner logos or watermarks from local video files using FFmpeg 
 ## Example Prompts
 - `"Remove the top-right watermark from D:\Videos\clip.mp4"`
 - `"इस video के corner logo को cleanly blur कर दो"`
+
+## Usage Examples (English & Hindi)
+- **English:** "Run video watermark cleaner for me"
+- **Hindi / Hinglish:** "Mere liye video watermark cleaner chalao"

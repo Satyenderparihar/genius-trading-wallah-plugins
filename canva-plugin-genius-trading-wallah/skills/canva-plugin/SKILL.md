@@ -20,3 +20,7 @@ description: Alias launcher for Canva Plugin — displays all 7 Genius Trading W
 ## ⚡ Autopilot Execution
 1. सबसे पहले `ask_question` से user को ऊपर दी गई 7 skills में से चुनने का 1-click option दें।
 2. User के चुनते ही संबंधित skill का `SKILL.md` पढ़कर **100% Autopilot & Self-Healing** mode में काम पूरा करें।
+
+## Usage Examples (English & Hindi)
+- **English:** "Run canva plugin for me"
+- **Hindi / Hinglish:** "Mere liye canva plugin chalao"

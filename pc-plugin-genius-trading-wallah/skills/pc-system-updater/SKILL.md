@@ -9,3 +9,7 @@ Update Windows applications and system packages in one shot using D:\Antigravity
 ## Workflow
 1. Run D:\Antigravity\PC-Optimizer\Total_PC_Updater.bat (or scripts in System_Updater).
 2. Summarize updated packages and any pending restarts.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run pc system updater for me"
+- **Hindi / Hinglish:** "Mere liye pc system updater chalao"

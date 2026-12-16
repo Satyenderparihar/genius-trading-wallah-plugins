@@ -17,3 +17,7 @@ When the user types `/image-making` or asks to see all image-making skills, imme
    - `poster-maker — पोस्टर या थंबनेल बनाएँ (Create Poster / Thumbnail)`
    - `img-to-script — इमेज से वीडियो स्क्रिप्ट बनाएँ (Image to Script)`
 2. As soon as the user selects an option, immediately read that skill's `SKILL.md` and execute it on full autopilot.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run image making for me"
+- **Hindi / Hinglish:** "Mere liye image making chalao"

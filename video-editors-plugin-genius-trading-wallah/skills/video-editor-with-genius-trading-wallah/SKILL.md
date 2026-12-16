@@ -65,3 +65,7 @@ Run `ffprobe` to inspect resolution, fps, duration, orientation, and whether an 
 2. **Silent Self-Healing**: Never stop on environment, path, font, or missing-dependency errors. Automatically resolve `ffmpeg` (`shutil.which("ffmpeg")` or `%USERPROFILE%\.local\bin\ffmpeg.EXE`), use `python` on Windows with `pathlib` / `tempfile.gettempdir()`, fall back to `edge-tts` or system fonts if needed, patch any failing script in place, and re-run automatically.
 3. **Fast End-to-End Execution**: Once inputs are clear, run the full pipeline automatically without unnecessary pauses or confirmations.
 4. **Clean Storage & Links**: Save all outputs inside `D:\Antigravity\<project_name>\` on Windows and return clickable `file:///` links to every final file.
+
+## Usage Examples (English & Hindi)
+- **English:** "Run video editor with genius trading wallah for me"
+- **Hindi / Hinglish:** "Mere liye video editor with genius trading wallah chalao"
