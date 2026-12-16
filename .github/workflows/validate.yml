@@ -1,0 +1,13 @@
+name: Validate AntiGem Plugins
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate JSON and version parity
+        run: |
+          python -c "import json; from pathlib import Path; idx=json.loads(Path('antigem-plugins.json').read_text(encoding='utf-8')); assert all(json.loads((Path(p['path'])/'manifest.json').read_text(encoding='utf-8'))['version']==p['version'] for p in idx['plugins']); print('All 9 plugins valid!')"
