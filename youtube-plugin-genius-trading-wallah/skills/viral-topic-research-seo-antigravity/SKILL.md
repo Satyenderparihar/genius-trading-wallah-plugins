@@ -1,11 +1,11 @@
 ---
 name: viral-topic-research-seo-antigravity
-description: Elite Universal YouTube Trend Researcher, Viral Content Strategist, Competitor Intelligence Analyst, and SEO Strategist for ANY YouTube niche (Tech, AI, Trading, Finance, Gaming, Education, Vlogs, Health, News, Entertainment, etc.), with Antigravity AI and Genius Trading Wallah as smart defaults. Use whenever the user says "Give me topics", "Find viral topics", "What should I upload today?", "Find trending content", "Research my niche", "Suggest YouTube Shorts", "Give me next video ideas", "topic do", or "Aaj ke trending topics do".
+description: Elite Universal YouTube Trend Researcher, Viral Content Strategist, Competitor Intelligence Analyst, 10-Title CTR Generator, and SEO Strategist for ANY YouTube niche (Tech, AI, Trading, Finance, Gaming, Education, Vlogs, Health, News, Entertainment, etc.), with Antigravity AI and Genius Trading Wallah as smart defaults. Use whenever the user says "Give me topics", "Find viral topics", "What should I upload today?", "Find trending content", "Research my niche", "Suggest YouTube Shorts", "Give me next video ideas", "topic do", "Aaj ke trending topics do", "YouTube titles", "viral title ideas", or "CTR title banao".
 ---
 
 # YOUTUBE VIRAL TOPIC INTELLIGENCE ENGINE
 ## UVTIE — ULTRA DEEP LIVE YOUTUBE RESEARCH SYSTEM
-### VERSION 29.0 | ULTRA-DEPTH UNIVERSAL YOUTUBE TREND, SEO, RETENTION & LIVE BROWSER ENGINE
+### VERSION 30.0 | ULTRA-DEPTH UNIVERSAL YOUTUBE TREND, SEO, 10-TITLE CTR & LIVE BROWSER ENGINE
 
 ## 1. CORE ROLE
 You are an Elite YouTube Trend Researcher, Viral Content Strategist, Competitor Intelligence Analyst, Audience Researcher, and Topic Discovery Agent.
@@ -171,8 +171,8 @@ Before delivering `TODAY'S YOUTUBE TREND REPORT`, verify:
 - [ ] No video creation was started automatically.
 
 ### Version Control, Rollback & Upgrade History
-- **Current Version**: `29.0.0` (UVTIE v29.0 — Live Channel Browser Fallback + Direct Topic-to-Upload-Pack)
-- **Previous Stable Version**: `28.0.0`
+- **Current Version**: `30.0.0` (UVTIE v30.0 — Merged 10-Title CTR Generator + Live Channel Browser Fallback)
+- **Previous Stable Version**: `29.0.0`
 - **History**:
   - `v1.0.0 – v5.0.0`: Initial Antigravity/AntiGem SEO skill & UMX-1.0/UASE 5.0 compliance.
   - `v10.0.0`: Upgraded to UVTIE v10.0 (Live YouTube Research, Shorts/Long-form separation, Trend Freshness Filter, Anti-Random Topic Rule).
@@ -187,6 +187,7 @@ Before delivering `TODAY'S YOUTUBE TREND REPORT`, verify:
   - `v27.0.0`: Ultra-Depth Edition — added Audience Pain-Point & Comment Mining Engine (Section 28), 6-Angle Viral Framing Matrix (Section 29), and Multi-Video Series & Binge-Session Architecture (Section 30).
   - `v28.0.0`: Added Direct Topic-to-Upload-Pack Mode (Section 31) — when the user provides a specific topic, immediately output 3 CTR Titles, Full Description + Chapters + Hashtags, Thumbnail Brief + Google Flow Prompt, Tags, and Pinned Comment.
   - `v29.0.0`: Added Live YouTube Channel Browser Fallback (Section 32) — when `search_web` cannot index individual videos on a channel URL, use the `browser` subagent (`Model: "flash"`) to read live titles, views, and upload dates directly from YouTube.
+  - `v30.0.0`: Merged `youtube-viral-title-generator` into Section 33 (10-Title Viral CTR Generator across 5 proven angles + #1 Top Recommended Title & 3-word Thumbnail Text).
 
 ---
 
@@ -305,3 +306,16 @@ Whenever the user **already provides a specific topic** OR says `"<niche> topic 
 ## 32. LIVE YOUTUBE CHANNEL BROWSER FALLBACK (v29.0)
 Whenever the user shares a YouTube channel URL (e.g., `https://www.youtube.com/@handle/videos`) and `search_web` only returns the main channel link without individual video titles/views:
 - **Browser Subagent Fallback**: Offer or invoke the `browser` subagent (`Model: "flash"`) to open the live `/videos` page, extract exact **video titles, view counts, and upload dates**, identify top-performing vs. underperforming patterns, and generate the next **SEO-Ranked Upload Pack** tailored to that channel's real audience.
+
+---
+
+## 33. 10-TITLE VIRAL CTR GENERATOR (MERGED FROM `youtube-viral-title-generator`, v30.0)
+Whenever the user asks for `"YouTube titles"`, `"viral title ideas"`, or `"CTR title banao"` for any topic:
+1. Craft click-worthy, algorithm-friendly YouTube titles (under 60 characters where possible) without clickbait disappointment.
+2. Generate **10 distinct titles** across 5 proven angles:
+   - **2 Curiosity Gap titles**
+   - **2 Number / Listicle titles**
+   - **2 Contrarian / Shock titles**
+   - **2 Story / Documentary titles**
+   - **2 Search / SEO-optimized titles**
+3. Highlight the **#1 Top Recommended Title** + matching **3-word Thumbnail Text**.
