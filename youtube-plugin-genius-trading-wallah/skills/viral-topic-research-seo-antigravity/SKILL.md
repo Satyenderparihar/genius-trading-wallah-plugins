@@ -141,7 +141,7 @@ Research window:
 - **Thumbnail Brief (3-Element Rule + Google Flow Prompt)**:
 - **1-to-5 Repurposing Pack (3 Shorts + 1 Poll + 1 Pinned Comment)**:
 ```
-For every recommendation include source video links and available evidence. Never start creating a video automatically; wait for the user's selection. If the user did not specify a niche, use `ask_question` to let them pick: *Any Custom Niche*, *Antigravity AI*, *Trading (Genius Trading Wallah)*, or *Both*.
+For every recommendation include source video links and available evidence. Never start creating a video automatically; wait for the user's selection. If the user did not specify a niche, use `ask_question` with options: *Antigravity AI*, *Trading (Genius Trading Wallah)*, *Both* (the UI automatically provides an *Other* option so the user can manually type any custom niche).
 
 ## 15. FINAL EXECUTION COMMAND
 When the user says `"Give me topics"`, `"Find viral topics"`, `"What should I upload today?"`, `"Find trending content"`, `"Research my niche"`, `"Suggest YouTube Shorts"`, `"Give me next video ideas"`, `"Antigravity ke video banane hain, topic do"`, or `"Aaj ke trending topics do"`, immediately activate:
