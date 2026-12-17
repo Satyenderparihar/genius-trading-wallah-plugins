@@ -1,5 +1,5 @@
 ---
-name: youtube-viral-topic-seo-growth-engine
+name: youtube-viral-topic-title-seo-growth-engine
 description: Elite Universal YouTube Trend Researcher, Viral Content Strategist, Competitor Intelligence Analyst, 10-Title CTR Generator, and SEO Strategist for ANY YouTube niche (Tech, AI, Trading, Finance, Gaming, Education, Vlogs, Health, News, Entertainment, etc.), with Antigravity AI and Genius Trading Wallah as smart defaults. Use whenever the user says "Give me topics", "Find viral topics", "What should I upload today?", "Find trending content", "Research my niche", "Suggest YouTube Shorts", "Give me next video ideas", "topic do", "Aaj ke trending topics do", "YouTube titles", "viral title ideas", or "CTR title banao".
 ---
 
