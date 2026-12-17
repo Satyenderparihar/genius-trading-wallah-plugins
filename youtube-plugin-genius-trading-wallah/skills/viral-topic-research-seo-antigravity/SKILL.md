@@ -292,10 +292,9 @@ For every top-ranked topic, evaluate and pick the strongest viral angle:
 ---
 
 ## 31. DIRECT TOPIC-TO-UPLOAD-PACK MODE (v28.0)
-Whenever the user **already provides a specific topic** and asks for packaging (Title, Thumbnail, Description, Pinned Comment):
-- **Skip niche discovery** and immediately output a copy-ready **Complete Upload Pack**:
-  1. **3 CTR Title Options** (Curiosity, Outcome+Timeframe, Comparison/Warning).
+Whenever the user **already provides a specific topic** OR says `"<niche> topic do"` (e.g., `"antigem topic do"`), **always** deliver the topic along with its **SEO-Ranked Upload Pack** (never just a bare topic name):
+  1. **3 SEO-Ranked CTR Title Options** (Curiosity, Outcome+Timeframe, Comparison/Warning).
   2. **Thumbnail Brief + Ready-to-Use Google Flow / Nano Banana Prompt** (`16:9` or `9:16`).
-  3. **Full YouTube Description** (High-retention 2-line hook + bullet summary + placeholder timestamps/chapters + 3–5 hashtags + SEBI-safe disclaimer if trading/finance).
+  3. **Full SEO-Optimized YouTube Description** (High-retention 2-line hook + primary/long-tail keywords + placeholder timestamps/chapters + 3–5 hashtags + SEBI-safe disclaimer if trading/finance).
   4. **SEO Tags / Keyword Cluster** (Primary + Hinglish + English tags).
   5. **Pinned Comment** (Question-based engagement CTA to boost comment velocity).
