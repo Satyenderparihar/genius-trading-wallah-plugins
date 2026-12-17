@@ -3,7 +3,7 @@ name: skill-creator-autometically
 description: Automatically researches any requested topic, tool, API, or workflow and builds or upgrades a complete, tested, production-ready Antigravity Skill (SKILL.md + agents + assets + references + scripts) in one shot without manual effort. Use whenever the user says "create a skill for...", "make a skill for...", "skill banao...", "upgrade skill...", or wants to automate any new capability as a reusable skill.
 ---
 
-# Auto-Skill-Creator — Universal Autonomous AI Skill Factory (v5.0)
+# Auto-Skill-Creator — Universal Autonomous AI Skill Factory (v5.1)
 
 > **Consolidated Architecture**: Unifies **UMX 1.0–4.0**, **UASE 5.0–8.0**, **UQGS 1.0–3.0**, **One-Command Autonomous Creation**, and **Research-Backed Progressive Disclosure** into one clean, non-redundant, production-ready specification.
 
@@ -20,10 +20,14 @@ Activate immediately on: `"Create a skill for..."`, `"Make a skill for..."`, `"s
 ### 12 Operating Modes
 `CREATE` | `UPGRADE` | `REPAIR` | `OPTIMIZE` | `MERGE` | `SPLIT` | `AUDIT` | `MIGRATE` | `BENCHMARK` | `DEPLOY` | `MONITOR` | `RESTORE`
 
+### Execution Modes
+- **Full Autopilot (Default)**: `ONE USER REQUEST = ONE COMPLETE, TESTED, INSTALLED SKILL`.
+- **Dry-Run / Preview**: When the user asks to preview or plan first, output the architecture, file tree, and trigger design without writing files.
+
 ### Zero-Unnecessary-Questions Rule
 - Choose sensible professional defaults for naming, structure, modules, testing, and tooling.
 - Only ask the user when an essential private input (e.g., API key) or high-risk approval is required.
-- **Never stop at a proposal** when execution is possible: `ONE USER REQUEST = ONE COMPLETE, TESTED, INSTALLED SKILL`.
+- **Plugin Packaging Handoff**: If the user wants the skill distributed as a plugin, hand off cleanly to `plugin-creator` after validation.
 
 ---
 
@@ -65,13 +69,15 @@ Keep `SKILL.md` lean, scannable, and strictly in **English** (per `references/sk
 
 ## 4. Validation, Security & Governance Gates
 
-### Automated Validation
+### Automated Validation & Trigger Eval
 Run before declaring any skill ready:
 ```bash
 python3 scripts/validate_skill.py <target-skill-dir>
 python3 scripts/skill_registry.py
 ```
-Use `agents/skill-tester.md` for complex multi-step skills.
+- **Trigger Eval Rubric**: Verify 3+ positive triggers (should activate) and 2+ negative triggers (should NOT activate) against the YAML `description`.
+- **Regression Check**: Confirm existing workflows and scripts still pass after any upgrade.
+- Use `agents/skill-tester.md` for complex multi-step skills.
 
 ### Risk & Approval Governance
 - **LOW RISK** (auto-execute): Read files, analyze architecture, generate reports, create isolated drafts.

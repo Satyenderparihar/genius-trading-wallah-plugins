@@ -23,4 +23,13 @@
 
 ## v4.1.0 (2026-12-17) — Anthropic & OpenAI Skill Engineering Standards
 - **Preserved**: All UMX 1.0–4.0, UASE 5.0–8.0, UQGS 1.0–3.0, and One-Command Autonomous Skill Creation Mode features.
+
+## v5.0.0 (2026-12-17) — Consolidated Modular Architecture
+- **Consolidated `SKILL.md`**: Replaced 745 lines of duplicated UMX/UASE/UQGS sections with a clean, scannable ~102-line progressive-disclosure specification.
+- **Preserved**: All 12 operating modes, 10-phase pipeline, domain-specific intelligence, risk governance (`LOW`/`MEDIUM`/`HIGH`), zero-trust security, and 100-point quality scoring.
+
+## v5.1.0 (2026-12-17) — Trigger Eval, Dry-Run & Plugin Handoff
+- **Added Execution Modes**: Full Autopilot (default) and Dry-Run / Preview mode.
+- **Added Trigger Eval Rubric**: 3+ positive triggers and 2+ negative triggers check against YAML `description`, plus regression verification.
+- **Added Plugin Packaging Handoff**: Seamless handoff to `plugin-creator` when distributing skills as plugins.
 - **Added `references/anthropic-openai-standards.md`**: 3-Level Progressive Disclosure, Script vs. Instruction Intelligence, Skill Trigger Testing, 3+ Test Case Evaluation Dataset, Security & Trust Validation, and 9-Engine Consolidated Pipeline.
