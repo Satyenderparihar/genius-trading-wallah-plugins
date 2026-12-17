@@ -32,4 +32,8 @@
 - **Added Execution Modes**: Full Autopilot (default) and Dry-Run / Preview mode.
 - **Added Trigger Eval Rubric**: 3+ positive triggers and 2+ negative triggers check against YAML `description`, plus regression verification.
 - **Added Plugin Packaging Handoff**: Seamless handoff to `plugin-creator` when distributing skills as plugins.
+
+## v6.0.0 (2026-12-17) — One-Command Skill Scaffolder & Auto-Eval
+- **Added `scripts/scaffold_skill.py`**: Zero-dependency Python CLI that scaffolds a complete UQGS-compliant skill (`SKILL.md`, `scripts/`, `references/`, `assets/`, `tests/eval_triggers.json`) in one command.
+- **Upgraded `SKILL.md` to v6.0**: Integrated `scaffold_skill.py` workflow and `tests/eval_triggers.json` verification.
 - **Added `references/anthropic-openai-standards.md`**: 3-Level Progressive Disclosure, Script vs. Instruction Intelligence, Skill Trigger Testing, 3+ Test Case Evaluation Dataset, Security & Trust Validation, and 9-Engine Consolidated Pipeline.

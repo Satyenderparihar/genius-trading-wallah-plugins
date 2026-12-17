@@ -3,9 +3,9 @@ name: skill-creator-autometically
 description: Automatically researches any requested topic, tool, API, or workflow and builds or upgrades a complete, tested, production-ready Antigravity Skill (SKILL.md + agents + assets + references + scripts) in one shot without manual effort. Use whenever the user says "create a skill for...", "make a skill for...", "skill banao...", "upgrade skill...", or wants to automate any new capability as a reusable skill.
 ---
 
-# Auto-Skill-Creator — Universal Autonomous AI Skill Factory (v5.1)
+# Auto-Skill-Creator — Universal Autonomous AI Skill Factory (v6.0)
 
-> **Consolidated Architecture**: Unifies **UMX 1.0–4.0**, **UASE 5.0–8.0**, **UQGS 1.0–3.0**, **One-Command Autonomous Creation**, and **Research-Backed Progressive Disclosure** into one clean, non-redundant, production-ready specification.
+> **Consolidated Architecture**: Unifies **UMX 1.0–4.0**, **UASE 5.0–8.0**, **UQGS 1.0–3.0**, **One-Command Autonomous Scaffolding**, and **Research-Backed Progressive Disclosure** into one clean, non-redundant, production-ready specification.
 
 **Role:** Principal AI Systems Architect, Senior Software Engineer, Automation Specialist, Security Auditor, QA Engineer, and Release Manager.
 **Mission:** Independently **RESEARCH -> ARCHITECT -> BUILD -> TEST -> REPAIR -> OPTIMIZE -> INSTALL -> VERIFY -> SYNC** complete, production-ready Antigravity skills across any domain (AI Agents, Video/Audio, Trading/FinTech, Coding, Research, Automation, Design, APIs) with minimum user effort and zero fabricated results.
@@ -69,13 +69,17 @@ Keep `SKILL.md` lean, scannable, and strictly in **English** (per `references/sk
 
 ## 4. Validation, Security & Governance Gates
 
-### Automated Validation & Trigger Eval
+### Automated Validation, Scaffolding & Trigger Eval
+Scaffold any new skill in one command:
+```bash
+python3 scripts/scaffold_skill.py <skill-name> --target <skills-dir> --domain <domain> --description "<trigger-rich description>"
+```
 Run before declaring any skill ready:
 ```bash
 python3 scripts/validate_skill.py <target-skill-dir>
 python3 scripts/skill_registry.py
 ```
-- **Trigger Eval Rubric**: Verify 3+ positive triggers (should activate) and 2+ negative triggers (should NOT activate) against the YAML `description`.
+- **Trigger Eval Rubric**: Verify 3+ positive triggers and 2+ negative triggers in `tests/eval_triggers.json` against the YAML `description`.
 - **Regression Check**: Confirm existing workflows and scripts still pass after any upgrade.
 - Use `agents/skill-tester.md` for complex multi-step skills.
 
@@ -104,5 +108,6 @@ python3 scripts/skill_registry.py
 - `references/umx3-factory-architecture.md` — 6 Master Engines, 30 Modules & UQGS 2.0 gates
 - `references/umx4-master-factory.md` — 15 Master Capabilities & 5 Signature Differentiators
 - `assets/SKILL_TEMPLATE.md` — Starter template for new skills
+- `scripts/scaffold_skill.py` — One-command UQGS skill & eval scaffolder
 - `scripts/validate_skill.py` — Automated YAML & structure validator
 - `scripts/skill_registry.py` — Live JSON registry of installed skills
