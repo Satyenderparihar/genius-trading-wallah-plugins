@@ -24,3 +24,7 @@ Crafts click-worthy, algorithm-friendly YouTube titles (under 60 characters wher
 ## Usage Examples (English & Hindi)
 - **English:** "Run youtube viral title generator for me"
 - **Hindi / Hinglish:** "Mere liye youtube viral title generator chalao"
+
+## Live YouTube Channel Browser Fallback
+Whenever the user shares a YouTube channel URL (e.g., `https://www.youtube.com/@handle/videos`) and `search_web` only returns the main channel link without individual video titles/views:
+- Offer or invoke the `browser` subagent (`Model: "flash"`) to open the live `/videos` page, read the channel's exact recent video titles and view counts, identify what title patterns get the highest views, and generate 10 high-CTR titles tailored to that channel's proven winners.
