@@ -38,5 +38,5 @@ Satyenderparihar/genius-trading-wallah-plugins
 | **video-editors-plugin-genius-trading-wallah** | `v1.1.0` | 4 | `video-editors-plugin-genius-trading-wallah` |
 | **video-making-plugin-genius-trading-wallah** | `v1.3.2` | 14 | `video-making-plugin-genius-trading-wallah` |
 | **image-making-plugin-genius-trading-wallah** | `v1.0.0` | 3 | `image-making-plugin-genius-trading-wallah` |
-| **skill-creator-repair-installer-plugin** | `v1.0.0` | 7 | `skill-creator-repair-installer-plugin` |
+| **skill-creator-repair-installer-plugin** | `v1.0.0` | 11 | `skill-creator-repair-installer-plugin` |
 <!-- PLUGIN_MATRIX_END -->

@@ -1,5 +1,5 @@
 {
-  "total": 59,
+  "total": 63,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -326,6 +326,18 @@
       "path": "skill-creator-repair-installer-plugin/skills/plugin-creator/SKILL.md"
     },
     {
+      "name": "plugin-cross-platform-tester",
+      "description": "Dry-run test plugin install.bat and install.sh scripts across Windows, Linux, and Termux.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "path": "skill-creator-repair-installer-plugin/skills/plugin-cross-platform-tester/SKILL.md"
+    },
+    {
+      "name": "plugin-version-releaser",
+      "description": "Bump plugin versions across manifest.json, plugin.json, and CHANGELOG.md and prepare GitHub releases.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "path": "skill-creator-repair-installer-plugin/skills/plugin-version-releaser/SKILL.md"
+    },
+    {
       "name": "skill-creator-autometically",
       "description": "Automatically researches any requested topic, tool, API, or workflow and builds or upgrades a complete, tested, production-ready Antigravity Skill (SKILL.md + agents + assets + references + scripts) in one shot without manual effort. Use whenever the user says \"create a skill for...\", \"make a skill for...\", \"skill banao...\", \"upgrade skill...\", or wants to automate any new capability as a reusable skill.",
       "plugin": "skill-creator-repair-installer-plugin",
@@ -336,6 +348,12 @@
       "description": "Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 4 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.",
       "plugin": "skill-creator-repair-installer-plugin",
       "path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin/SKILL.md"
+    },
+    {
+      "name": "skill-duplicate-merger",
+      "description": "Detect overlapping or duplicate skills across plugins and cleanly merge them into a canonical skill.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-duplicate-merger/SKILL.md"
     },
     {
       "name": "skill-installer",
@@ -354,6 +372,12 @@
       "description": "Automatically diagnose, back up, and self-heal broken Antigravity skills or plugins (invalid YAML frontmatter, broken JSON, encoding issues, missing fields, or OS path mismatches). Use whenever the user says \"repair skill\", \"fix plugin\", or \"skill not loading\".",
       "plugin": "skill-creator-repair-installer-plugin",
       "path": "skill-creator-repair-installer-plugin/skills/skill-repair/SKILL.md"
+    },
+    {
+      "name": "skill-to-mcp-converter",
+      "description": "Convert any SKILL.md workflow into a runnable Python or Node.js MCP server template.",
+      "plugin": "skill-creator-repair-installer-plugin",
+      "path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter/SKILL.md"
     }
   ]
 }
