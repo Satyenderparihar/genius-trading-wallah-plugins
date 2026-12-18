@@ -8,6 +8,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Validate JSON and version parity
+      - name: Validate JSON, version parity, and structure
         run: |
-          python -c "import json; from pathlib import Path; idx=json.loads(Path('antigem-plugins.json').read_text(encoding='utf-8')); assert all(json.loads((Path(p['path'])/'manifest.json').read_text(encoding='utf-8'))['version']==p['version'] for p in idx['plugins']); print('All 9 plugins valid!')"
+          python -c "
+          import json
+          from pathlib import Path
+          idx = json.loads(Path('antigem-plugins.json').read_text(encoding='utf-8'))
+          for p in idx['plugins']:
+              pdir = Path(p['path'])
+              manifest = json.loads((pdir / 'manifest.json').read_text(encoding='utf-8'))
+              assert manifest['version'] == p['version'], f'Version mismatch in {p[\"path\"]}'
+              for sub in ('references', 'assets', 'agents', 'skills'):
+                  assert (pdir / sub).is_dir(), f'Missing {sub}/ in {p[\"path\"]}'
+              loose_md = list((pdir / 'skills').glob('*.md'))
+              assert not loose_md, f'Loose .md files in {p[\"path\"]}/skills: {loose_md}'
+          print(f'All {len(idx[\"plugins\"])} plugins passed JSON, version, and structure checks!')
+          "
