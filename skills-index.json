@@ -1,5 +1,5 @@
 {
-  "total": 64,
+  "total": 53,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -318,72 +318,6 @@
       "description": "Automatically diagnose, back up, and self-heal broken Antigravity skills or plugins (invalid YAML frontmatter, broken JSON, encoding issues, missing fields, or OS path mismatches). Use whenever the user says \"repair skill\", \"fix plugin\", or \"skill not loading\".",
       "plugin": "skill-creator-repair-installer-plugin",
       "path": "skill-creator-repair-installer-plugin/skills/skill-repair/SKILL.md"
-    },
-    {
-      "name": "last30days-trend-scanner",
-      "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for viral topics and sentiment.",
-      "plugin": "trend-intelligence-plugin-genius-trading-wallah",
-      "path": "trend-intelligence-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
-    },
-    {
-      "name": "viral-idea-validator",
-      "description": "Validate content or product ideas against real community signals and search demand.",
-      "plugin": "trend-intelligence-plugin-genius-trading-wallah",
-      "path": "trend-intelligence-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
-    },
-    {
-      "name": "code-simplifier",
-      "description": "Refactor complex code to reduce nesting, duplication, and cyclomatic complexity.",
-      "plugin": "dev-superpowers-plugin-genius-trading-wallah",
-      "path": "dev-superpowers-plugin-genius-trading-wallah/skills/code-simplifier/SKILL.md"
-    },
-    {
-      "name": "grill-my-plan",
-      "description": "Stress-test any architecture or feature plan with tough edge-case questions before coding.",
-      "plugin": "dev-superpowers-plugin-genius-trading-wallah",
-      "path": "dev-superpowers-plugin-genius-trading-wallah/skills/grill-my-plan/SKILL.md"
-    },
-    {
-      "name": "smart-commit-pr",
-      "description": "Analyze git diff, stage changes, and generate clean conventional commits and PR reviews.",
-      "plugin": "dev-superpowers-plugin-genius-trading-wallah",
-      "path": "dev-superpowers-plugin-genius-trading-wallah/skills/smart-commit-pr/SKILL.md"
-    },
-    {
-      "name": "live-docs-fetcher",
-      "description": "Fetch up-to-date library documentation and API references to prevent outdated code.",
-      "plugin": "live-docs-scraper-plugin-genius-trading-wallah",
-      "path": "live-docs-scraper-plugin-genius-trading-wallah/skills/live-docs-fetcher/SKILL.md"
-    },
-    {
-      "name": "web-to-markdown-scraper",
-      "description": "Convert any documentation URL or web page into clean, structured Markdown.",
-      "plugin": "live-docs-scraper-plugin-genius-trading-wallah",
-      "path": "live-docs-scraper-plugin-genius-trading-wallah/skills/web-to-markdown-scraper/SKILL.md"
-    },
-    {
-      "name": "devtools-inspector",
-      "description": "Inspect console errors, network requests, and DOM performance in live browser sessions.",
-      "plugin": "browser-automation-plugin-genius-trading-wallah",
-      "path": "browser-automation-plugin-genius-trading-wallah/skills/devtools-inspector/SKILL.md"
-    },
-    {
-      "name": "playwright-e2e-runner",
-      "description": "Automate browser navigation, form filling, screenshots, and end-to-end UI tests.",
-      "plugin": "browser-automation-plugin-genius-trading-wallah",
-      "path": "browser-automation-plugin-genius-trading-wallah/skills/playwright-e2e-runner/SKILL.md"
-    },
-    {
-      "name": "command-guardrail",
-      "description": "Block destructive shell commands and enforce zero-deletion and backup-first policies.",
-      "plugin": "safety-governance-plugin-genius-trading-wallah",
-      "path": "safety-governance-plugin-genius-trading-wallah/skills/command-guardrail/SKILL.md"
-    },
-    {
-      "name": "session-audit-logger",
-      "description": "Generate clean audit trails of file changes, commands, and verification results.",
-      "plugin": "safety-governance-plugin-genius-trading-wallah",
-      "path": "safety-governance-plugin-genius-trading-wallah/skills/session-audit-logger/SKILL.md"
     }
   ]
 }
