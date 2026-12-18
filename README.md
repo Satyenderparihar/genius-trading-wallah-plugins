@@ -44,4 +44,6 @@ Satyenderparihar/genius-trading-wallah-plugins
 | **Live Docs & Scraper Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `live-docs-scraper-plugin-genius-trading-wallah` |
 | **Browser Automation Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `browser-automation-plugin-genius-trading-wallah` |
 | **Safety & Governance Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `safety-governance-plugin-genius-trading-wallah` |
+| **Bot & Webhook Automation Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `bot-webhook-automation-plugin-genius-trading-wallah` |
+| **Voice & AI Dubbing Studio Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `voice-dubbing-studio-plugin-genius-trading-wallah` |
 <!-- PLUGIN_MATRIX_END -->

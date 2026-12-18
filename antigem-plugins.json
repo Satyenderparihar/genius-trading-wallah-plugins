@@ -186,6 +186,30 @@
         "audit",
         "zero-deletion"
       ]
+    },
+    {
+      "name": "Bot & Webhook Automation Plugin (Genius Trading Wallah)",
+      "path": "bot-webhook-automation-plugin-genius-trading-wallah",
+      "version": "1.0.0",
+      "category": "automation",
+      "tags": [
+        "telegram",
+        "whatsapp",
+        "webhook",
+        "n8n"
+      ]
+    },
+    {
+      "name": "Voice & AI Dubbing Studio Plugin (Genius Trading Wallah)",
+      "path": "voice-dubbing-studio-plugin-genius-trading-wallah",
+      "version": "1.0.0",
+      "category": "media",
+      "tags": [
+        "voiceover",
+        "dubbing",
+        "cartesia",
+        "subtitles"
+      ]
     }
   ]
 }
