@@ -1,3 +1,8 @@
+---
+name: pc-optimizer-master
+description: Skill for pc-optimizer-master.
+---
+
 ﻿---
 name: pc-optimizer-master
 description: All-in-one PC Optimizer launcher and health report using D:\Antigravity\PC-Optimizer\PC_Optimizer_Menu.bat and Logs_and_Reports. Use when the user asks for full PC optimization or PC health check.

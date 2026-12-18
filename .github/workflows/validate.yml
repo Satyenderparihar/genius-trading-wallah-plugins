@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Validate JSON, version parity, and structure
+      - name: Validate JSON, version parity, structure, and SKILL.md frontmatter
         run: |
           python -c "
           import json
@@ -22,5 +22,11 @@ jobs:
                   assert (pdir / sub).is_dir(), f'Missing {sub}/ in {p[\"path\"]}'
               loose_md = list((pdir / 'skills').glob('*.md'))
               assert not loose_md, f'Loose .md files in {p[\"path\"]}/skills: {loose_md}'
-          print(f'All {len(idx[\"plugins\"])} plugins passed JSON, version, and structure checks!')
+              for sk in (pdir / 'skills').glob('*/SKILL.md'):
+                  assert sk.read_text(encoding='utf-8').lstrip().startswith('---'), f'Missing YAML frontmatter in {sk}'
+          print(f'All {len(idx[\"plugins\"])} plugins passed JSON, version, structure, and frontmatter checks!')
           "
+      - name: Verify README.md matrix is in sync
+        run: |
+          python scripts/update_readme.py
+          git diff --exit-code README.md

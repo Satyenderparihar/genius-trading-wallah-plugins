@@ -1,3 +1,8 @@
+---
+name: pc-ram-booster
+description: Skill for pc-ram-booster.
+---
+
 ﻿---
 name: pc-ram-booster
 description: Optimize Windows RAM and background processes using D:\Antigravity\PC-Optimizer\RAM_Booster and silent_boost.vbs. Use when the user asks to boost RAM, speed up PC, or reduce memory usage.

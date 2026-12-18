@@ -1,3 +1,8 @@
+---
+name: pc-system-updater
+description: Skill for pc-system-updater.
+---
+
 ﻿---
 name: pc-system-updater
 description: Update installed Windows apps and system packages using D:\Antigravity\PC-Optimizer\System_Updater and Total_PC_Updater.bat. Use when the user asks to update PC apps or run system updater.
