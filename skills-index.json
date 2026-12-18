@@ -1,5 +1,5 @@
 {
-  "total": 68,
+  "total": 64,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -384,30 +384,6 @@
       "description": "Generate clean audit trails of file changes, commands, and verification results.",
       "plugin": "safety-governance-plugin-genius-trading-wallah",
       "path": "safety-governance-plugin-genius-trading-wallah/skills/session-audit-logger/SKILL.md"
-    },
-    {
-      "name": "telegram-bot-builder",
-      "description": "Build Telegram bots for automated alerts, trading signals, and interactive commands.",
-      "plugin": "bot-webhook-automation-plugin-genius-trading-wallah",
-      "path": "bot-webhook-automation-plugin-genius-trading-wallah/skills/telegram-bot-builder/SKILL.md"
-    },
-    {
-      "name": "webhook-workflow-designer",
-      "description": "Design zero-code and Python webhook automation pipelines across apps.",
-      "plugin": "bot-webhook-automation-plugin-genius-trading-wallah",
-      "path": "bot-webhook-automation-plugin-genius-trading-wallah/skills/webhook-workflow-designer/SKILL.md"
-    },
-    {
-      "name": "auto-subtitle-translator",
-      "description": "Generate SRT/VTT captions and multi-language dubbing scripts.",
-      "plugin": "voice-dubbing-studio-plugin-genius-trading-wallah",
-      "path": "voice-dubbing-studio-plugin-genius-trading-wallah/skills/auto-subtitle-translator/SKILL.md"
-    },
-    {
-      "name": "hindi-hinglish-voiceover-director",
-      "description": "Direct high-retention Hindi/Hinglish voiceovers with pacing and emotion tags.",
-      "plugin": "voice-dubbing-studio-plugin-genius-trading-wallah",
-      "path": "voice-dubbing-studio-plugin-genius-trading-wallah/skills/hindi-hinglish-voiceover-director/SKILL.md"
     }
   ]
 }
