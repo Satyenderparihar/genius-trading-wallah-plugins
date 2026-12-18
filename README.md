@@ -24,3 +24,19 @@ Satyenderparihar/genius-trading-wallah-plugins
 
 ## Maintenance
 - Run `python scripts/sync_versions.py` to sync `manifest.json` versions into `antigem-plugins.json`.
+
+<!-- PLUGIN_MATRIX_START -->
+## 📦 Installed Plugins Matrix
+
+| Plugin | Version | Skills | Path |
+| :--- | :---: | :---: | :--- |
+| **all-plugin-genius-trading-wallah** | `v1.2.0` | 4 | `all-plugin-genius-trading-wallah` |
+| **android-plugin-genius-trading-wallah** | `v1.0.0` | 4 | `android-plugin-genius-trading-wallah` |
+| **pc-plugin-genius-trading-wallah** | `v1.1.0` | 5 | `pc-plugin-genius-trading-wallah` |
+| **canva-plugin-genius-trading-wallah** | `v1.0.0` | 10 | `canva-plugin-genius-trading-wallah` |
+| **youtube-plugin-genius-trading-wallah** | `v1.0.0` | 4 | `youtube-plugin-genius-trading-wallah` |
+| **video-editors-plugin-genius-trading-wallah** | `v1.1.0` | 4 | `video-editors-plugin-genius-trading-wallah` |
+| **video-making-plugin-genius-trading-wallah** | `v1.3.2` | 14 | `video-making-plugin-genius-trading-wallah` |
+| **image-making-plugin-genius-trading-wallah** | `v1.0.0` | 3 | `image-making-plugin-genius-trading-wallah` |
+| **skill-creator-repair-installer-plugin** | `v1.0.0` | 7 | `skill-creator-repair-installer-plugin` |
+<!-- PLUGIN_MATRIX_END -->
