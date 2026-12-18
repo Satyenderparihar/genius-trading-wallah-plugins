@@ -1,11 +1,25 @@
 ---
 name: video-making-plugin
-description: Alias launcher for video-making — displays all 12 Genius Trading Wallah video-making skills and opens the interactive selection popup whenever the user types /video-making-plugin.
+description: Master launcher and overview for all Genius Trading Wallah 2D/3D video making, documentary, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.
 ---
 
-# Genius Trading Wallah — Video Making Plugin Launcher (`/video-making-plugin`)
+# Genius Trading Wallah — Video Making Plugin
 
-Behave identically to `video-making`:
-1. Display the complete 12-skill reference table (`horror-2d-animation`, `3d-shorts-skill`, `story-shorts-3d`, `money-explainer-reels`, `kids-motivation-2d`, `documentary-2d-animation`, `hindi-historical-documentary-neon4`, `evidence-board-doc`, `mystery-documentary-skill`, `growkaz-cutout-tales`, `shadow-puppet-theatre`, `video-tools-installer`).
-2. Immediately open `ask_question` with all 12 skills when available.
-3. Once chosen, call `get_skill` on that skill name and run Stage 1 immediately with full self-healing autopilot.
+This plugin bundles specialized video production skills for Shorts, Reels, and long-form 2D/3D explainers.
+
+## Included Skills
+- `3d-shorts-skill` — 3D animated Shorts & Reels
+- `documentary-2d-animation` — 2D documentary explainer videos
+- `evidence-board-doc` — Crime & investigation evidence-board style
+- `growkaz-cutout-tales` — Cutout storytelling animations
+- `hindi-historical-documentary-neon4` — Hindi historical documentaries
+- `horror-2d-animation` — 2D horror & suspense stories
+- `kids-motivation-2d` — Kids & motivational 2D stories
+- `money-explainer-reels` — Finance & cash-burn explainer Reels
+- `mystery-documentary-skill` — Mystery & thriller documentaries
+- `shadow-puppet-theatre` — Shadow puppet style storytelling
+- `story-shorts-3d` — 3D story Shorts
+- `video-tools-installer` — Video production tools setup
+
+## Usage
+Ask for any style (e.g., *"Make a 2D documentary on..."* or *"Create a money explainer Reel"*) and the matching skill will be activated automatically.
