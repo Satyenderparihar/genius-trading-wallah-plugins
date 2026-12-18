@@ -128,6 +128,18 @@
       "path": "canva-plugin-genius-trading-wallah/skills/canva-resize-for-social-media/SKILL.md"
     },
     {
+      "name": "last30days-trend-scanner",
+      "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for viral topics and sentiment.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
+    },
+    {
+      "name": "viral-idea-validator",
+      "description": "Validate content or product ideas against real community signals and search demand.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
+    },
+    {
       "name": "youtube-comment-sentiment-bot",
       "description": "Analyzes YouTube video comments (via yt_comments MCP or pasted text) to extract audience sentiment, top repeated questions, complaints, and next viral video ideas. Use whenever the user asks to \"analyze YouTube comments\", \"find video ideas from comments\", or \"comment sentiment check\".",
       "plugin": "youtube-plugin-genius-trading-wallah",
@@ -318,18 +330,6 @@
       "description": "Automatically diagnose, back up, and self-heal broken Antigravity skills or plugins (invalid YAML frontmatter, broken JSON, encoding issues, missing fields, or OS path mismatches). Use whenever the user says \"repair skill\", \"fix plugin\", or \"skill not loading\".",
       "plugin": "skill-creator-repair-installer-plugin",
       "path": "skill-creator-repair-installer-plugin/skills/skill-repair/SKILL.md"
-    },
-    {
-      "name": "last30days-trend-scanner",
-      "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for viral topics and sentiment.",
-      "plugin": "trend-intelligence-plugin-genius-trading-wallah",
-      "path": "trend-intelligence-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
-    },
-    {
-      "name": "viral-idea-validator",
-      "description": "Validate content or product ideas against real community signals and search demand.",
-      "plugin": "trend-intelligence-plugin-genius-trading-wallah",
-      "path": "trend-intelligence-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
     }
   ]
 }

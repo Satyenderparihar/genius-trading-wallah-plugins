@@ -126,18 +126,6 @@
         "plugins",
         "installer"
       ]
-    },
-    {
-      "name": "Trend Intelligence Plugin (Genius Trading Wallah)",
-      "path": "trend-intelligence-plugin-genius-trading-wallah",
-      "version": "1.0.0",
-      "category": "research",
-      "tags": [
-        "trends",
-        "reddit",
-        "youtube",
-        "research"
-      ]
     }
   ]
 }
