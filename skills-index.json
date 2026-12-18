@@ -1,5 +1,5 @@
 {
-  "total": 55,
+  "total": 58,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -140,10 +140,28 @@
       "path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
     },
     {
+      "name": "youtube-ab-title-thumbnail-tester",
+      "description": "Generate 3-5 high-CTR Title and Thumbnail Hook pairs for A/B testing and compare click potential.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-ab-title-thumbnail-tester/SKILL.md"
+    },
+    {
       "name": "youtube-comment-sentiment-bot",
       "description": "Analyzes YouTube video comments (via yt_comments MCP or pasted text) to extract audience sentiment, top repeated questions, complaints, and next viral video ideas. Use whenever the user asks to \"analyze YouTube comments\", \"find video ideas from comments\", or \"comment sentiment check\".",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-comment-sentiment-bot/SKILL.md"
+    },
+    {
+      "name": "youtube-community-poll-engine",
+      "description": "Generate daily viral YouTube Community Polls, quiz posts, and pinned comment hooks to boost engagement.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-community-poll-engine/SKILL.md"
+    },
+    {
+      "name": "youtube-competitor-spy",
+      "description": "Analyze competitor YouTube channels for top-performing videos, title patterns, upload frequency, and content gaps.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-competitor-spy/SKILL.md"
     },
     {
       "name": "youtube-reel-script-to-shorts",
