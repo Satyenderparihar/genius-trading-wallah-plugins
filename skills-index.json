@@ -1,5 +1,5 @@
 {
-  "total": 63,
+  "total": 67,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -188,10 +188,28 @@
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-viral-topic-title-seo-growth-engine/SKILL.md"
     },
     {
+      "name": "audio-loudness-ducking",
+      "description": "Normalize voiceover audio to -14 LUFS broadcast standard and dynamically duck background music to -18dB.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/audio-loudness-ducking/SKILL.md"
+    },
+    {
+      "name": "auto-silence-jumpcut",
+      "description": "Automatically detect and cut dead silences and long pauses from videos using FFmpeg for fast-paced jump-cuts.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut/SKILL.md"
+    },
+    {
       "name": "thumbnail-director",
       "description": "Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths, type hierarchy, face/hook treatment, and A/B variants. Use when the user asks for a thumbnail, cover image, video preview, or help making their thumbnails get more clicks.",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "path": "video-editors-plugin-genius-trading-wallah/skills/thumbnail-director/SKILL.md"
+    },
+    {
+      "name": "video-compressor-optimizer",
+      "description": "Compress MP4 videos for WhatsApp, Telegram, or YouTube using FFmpeg CRF and faststart without losing visual quality.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/video-compressor-optimizer/SKILL.md"
     },
     {
       "name": "video-downloader-all-type-video",
@@ -204,6 +222,12 @@
       "description": "Cleanly removes corner logos or watermarks from your own videos using FFmpeg delogo blur or smart edge-crop without re-recording. Use whenever the user asks to \"remove watermark from video\", \"blur corner logo\", or \"clean video watermark\".",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "path": "video-editors-plugin-genius-trading-wallah/skills/video-watermark-cleaner/SKILL.md"
+    },
+    {
+      "name": "viral-captions-burner",
+      "description": "Burn punchy, word-by-word animated Hinglish, Hindi, or English captions into videos using ASS/SRT and FFmpeg.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/viral-captions-burner/SKILL.md"
     },
     {
       "name": "voiceover-master",
