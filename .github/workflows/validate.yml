@@ -26,7 +26,13 @@ jobs:
                   assert sk.read_text(encoding='utf-8').lstrip().startswith('---'), f'Missing YAML frontmatter in {sk}'
           print(f'All {len(idx[\"plugins\"])} plugins passed JSON, version, structure, and frontmatter checks!')
           "
-      - name: Verify README.md matrix is in sync
+      - name: Syntax & dry-run smoke tests
+        run: |
+          python -m py_compile scripts/*.py
+          bash -n install-all.sh
+          bash install-all.sh --dry-run
+      - name: Verify README.md and skills-index.json are in sync
         run: |
           python scripts/update_readme.py
-          git diff --exit-code README.md
+          python scripts/build_skills_index.py
+          git diff --exit-code README.md skills-index.json
