@@ -31,7 +31,7 @@ Satyenderparihar/genius-trading-wallah-plugins
 | Plugin | Version | Skills | Path |
 | :--- | :---: | :---: | :--- |
 | **all-plugin-genius-trading-wallah** | `v1.2.0` | 4 | `all-plugin-genius-trading-wallah` |
-| **android-plugin-genius-trading-wallah** | `v1.0.0` | 4 | `android-plugin-genius-trading-wallah` |
+| **android-plugin-genius-trading-wallah** | `v1.0.0` | 2 | `android-plugin-genius-trading-wallah` |
 | **pc-plugin-genius-trading-wallah** | `v1.1.0` | 5 | `pc-plugin-genius-trading-wallah` |
 | **canva-plugin-genius-trading-wallah** | `v1.0.0` | 10 | `canva-plugin-genius-trading-wallah` |
 | **youtube-plugin-genius-trading-wallah** | `v1.0.0` | 4 | `youtube-plugin-genius-trading-wallah` |
@@ -39,4 +39,9 @@ Satyenderparihar/genius-trading-wallah-plugins
 | **video-making-plugin-genius-trading-wallah** | `v1.3.2` | 14 | `video-making-plugin-genius-trading-wallah` |
 | **image-making-plugin-genius-trading-wallah** | `v1.0.0` | 3 | `image-making-plugin-genius-trading-wallah` |
 | **skill-creator-repair-installer-plugin** | `v1.0.0` | 7 | `skill-creator-repair-installer-plugin` |
+| **Trend Intelligence Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `trend-intelligence-plugin-genius-trading-wallah` |
+| **Dev Superpowers Plugin (Genius Trading Wallah)** | `v1.0.0` | 3 | `dev-superpowers-plugin-genius-trading-wallah` |
+| **Live Docs & Scraper Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `live-docs-scraper-plugin-genius-trading-wallah` |
+| **Browser Automation Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `browser-automation-plugin-genius-trading-wallah` |
+| **Safety & Governance Plugin (Genius Trading Wallah)** | `v1.0.0` | 2 | `safety-governance-plugin-genius-trading-wallah` |
 <!-- PLUGIN_MATRIX_END -->
