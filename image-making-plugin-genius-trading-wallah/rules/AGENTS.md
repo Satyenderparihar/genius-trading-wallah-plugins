@@ -8,3 +8,7 @@ When this plugin is enabled, apply these rules automatically across all included
 2. **Cross-Platform & Clean Storage:**
    - On Windows, store generated assets and project files cleanly inside `D:\Antigravity\<project_name>\` (never cluttering `D:\` root or Desktop).
    - Provide clickable `file:///` links to all generated outputs.
+
+## Cross-Plugin Handoff
+- When a task needs thumbnails, route to image-making-plugin or canva-plugin.
+- When a task needs Shorts/Reels scripts, route to youtube-plugin.

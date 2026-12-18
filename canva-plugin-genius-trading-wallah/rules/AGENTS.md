@@ -16,3 +16,7 @@ When this plugin is enabled, apply these rules automatically across all 7 includ
 4. **Fast Execution & Clean Output:**
    - Batch operations wherever possible for maximum speed.
    - Always provide clickable `file:///` links to all exported, downloaded, or generated files.
+
+## Cross-Plugin Handoff
+- When a task needs thumbnails, route to image-making-plugin or canva-plugin.
+- When a task needs Shorts/Reels scripts, route to youtube-plugin.

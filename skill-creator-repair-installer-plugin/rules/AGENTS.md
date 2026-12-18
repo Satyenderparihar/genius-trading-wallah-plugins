@@ -16,3 +16,7 @@ When this plugin is enabled, apply these rules automatically across all included
 4. **Universal `/plu` Popup Mandate:**
    - Whenever `/plu` or `/plu:` is invoked, ALWAYS call `ask_question` with all Genius Trading Wallah plugins so the user can select any plugin in 1 click.
    - After the user selects a plugin or when any follow-up choice is needed (style, duration, aspect ratio, language, etc.), ALWAYS use `ask_question` popup options instead of asking the user to type manually.
+
+## Cross-Plugin Handoff
+- When a task needs thumbnails, route to image-making-plugin or canva-plugin.
+- When a task needs Shorts/Reels scripts, route to youtube-plugin.

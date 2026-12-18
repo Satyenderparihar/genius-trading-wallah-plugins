@@ -16,3 +16,7 @@
 - `video-making`
 - `video-making-plugin`
 - `video-tools-installer`
+
+## Copy-Paste Examples
+- **Prompt**: Make a 2D documentary on AI history
+- **Expected Output**: Runs 7-step intake -> storyboard -> voice -> render.

@@ -12,3 +12,7 @@
 - `canva-implement-feedback`
 - `canva-plugin`
 - `canva-resize-for-social-media`
+
+## Copy-Paste Examples
+- **Prompt**: Design a YouTube thumbnail in Canva style
+- **Expected Output**: Creates a structured Canva-ready layout and visual prompt.
