@@ -1,5 +1,5 @@
 {
-  "total": 58,
+  "total": 59,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -144,6 +144,12 @@
       "description": "Generate 3-5 high-CTR Title and Thumbnail Hook pairs for A/B testing and compare click potential.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-ab-title-thumbnail-tester/SKILL.md"
+    },
+    {
+      "name": "youtube-chapters-timestamps",
+      "description": "Generate clean 00:00 YouTube chapters, timestamps, and SEO-optimized video descriptions from any transcript or script.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-chapters-timestamps/SKILL.md"
     },
     {
       "name": "youtube-comment-sentiment-bot",
