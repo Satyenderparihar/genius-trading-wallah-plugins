@@ -134,6 +134,12 @@
       "path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
     },
     {
+      "name": "video-link-to-notes-everything",
+      "description": "Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything/SKILL.md"
+    },
+    {
       "name": "viral-idea-validator",
       "description": "Validate content or product ideas against real community signals and search demand.",
       "plugin": "youtube-plugin-genius-trading-wallah",
@@ -174,12 +180,6 @@
       "description": "Generates 60-second viral YouTube Shorts and Instagram Reel scripts with hooks, scene-by-scene visual prompts, and SEO metadata from any topic or video link. Use when creating Shorts, Reels, or short-form video scripts.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-reel-script-to-shorts/SKILL.md"
-    },
-    {
-      "name": "youtube-to-md-guide",
-      "description": "Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.",
-      "plugin": "youtube-plugin-genius-trading-wallah",
-      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-to-md-guide/SKILL.md"
     },
     {
       "name": "youtube-viral-topic-title-seo-growth-engine",
