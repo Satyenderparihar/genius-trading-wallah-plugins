@@ -1,5 +1,5 @@
 ---
-name: youtube-to-md-guide
+name: video-deep-notes
 description: Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.
 ---
 
@@ -11,9 +11,6 @@ When the user provides **any video source**—YouTube, Instagram, Facebook, X/Tw
   - **Local Video Files** (`/sdcard/...`): Skip download and run `ffmpeg`/`ffprobe` and audio transcription directly on the local file.
   - **1,000+ Web Platforms** (YouTube, Facebook, Instagram, X/Twitter, TikTok, Google Drive, etc.): Use `yt-dlp` (with `gdown` fallback for Google Drive or `curl -L` for direct `.mp4` URLs).
   - **Very Long Videos (1–3+ hours)**: Process transcripts and screenshots in safe chunks so nothing crashes or gets skipped.
-
-## 0. Auto-Check & Install Required Tools
-Before running the pipeline, automatically verify that `yt-dlp`, `youtube-transcript-api`, and `ffmpeg` are installed. If any tool is missing, install it automatically (e.g., `pip install yt-dlp youtube-transcript-api`, and `pkg install -y ffmpeg` on Termux or `winget install -e --id Gyan.FFmpeg` on Windows).
 
 ## 1. Extract Metadata, Chapters & Links
 Run `yt-dlp` to fetch the complete JSON metadata:
@@ -76,7 +73,3 @@ Create `<project_dir>/<video_slug>_guide.md` and `<project_dir>/full_transcript.
   - Whenever this skill runs, automatically delete any old `yt_guide_*` folders older than **15 days** (`find . -maxdepth 1 -type d -name "yt_guide_*" -mtime +15 -exec rm -rf {} +`) so phone storage never fills up.
 - Provide a clickable `file://` link to the `.md` file in the chat.
 - **🎯 Instant Chat Preview**: In the chat reply itself, display the 1-minute TL;DR, the most important prompts/commands in copyable ```text blocks, **1–2 key screenshots** directly in chat (`![caption](/abs/path/to/scene.png)`), and a **📲 Quick Share Summary** (4–5 lines ready to forward on WhatsApp/Telegram).
-
-## Usage Examples (English & Hindi)
-- **English:** "Run youtube to md guide for me"
-- **Hindi / Hinglish:** "Mere liye youtube to md guide chalao"
