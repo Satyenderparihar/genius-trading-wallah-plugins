@@ -1,5 +1,5 @@
 ---
-name: video-deep-notes
+name: video-link-to-notes-everything
 description: Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.
 ---
 
