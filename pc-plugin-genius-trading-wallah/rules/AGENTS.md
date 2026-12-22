@@ -9,10 +9,6 @@ Active across all **5 skills**: `duplicate-file-finder-any-device`, `pc-disk-cle
 3. **Dry-Run & Zero-Deletion Law (`references/safety-and-qa.md`):** Always preview exact paths, counts, and reclaimable space before cleaning/moving. Use the 3-stage pipeline (**Size → Partial SHA-256 → Full SHA-256**) for duplicates, move to a reversible review folder with CSV/JSON logs, and never touch `System32` or active `.git` directories.
 4. **Windows Safety:** Use `python` (not `python3`), `pathlib.Path`, `encoding="utf-8"`, and quote all paths with spaces.
 
-## Autonomous Loop Agent
-
-For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
-
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/examples.md`, `references/safety-and-qa.md`.

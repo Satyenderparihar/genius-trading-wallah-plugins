@@ -8,9 +8,8 @@
    - `references/examples.md`
 3. Execute bundled scripts/templates inside `skills/<skill-name>/` only after preflight checks pass.
 
-## Included Skills (12)
+## Included Skills (11)
 
-- `loop-agent` (`skills/loop-agent.md`)
 - `plu` (`skills/plu.md`)
 - `plugin-creator` (`skills/plugin-creator.md`)
 - `plugin-cross-platform-tester` (`skills/plugin-cross-platform-tester.md`)

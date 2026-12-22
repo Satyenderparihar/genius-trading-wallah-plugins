@@ -1,5 +1,5 @@
 {
-  "total": 88,
+  "total": 87,
   "skills": [
     {
       "id": "ai-token-saved-with-headroom",
@@ -610,14 +610,6 @@
       "path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director/SKILL.md"
     },
     {
-      "id": "loop-agent",
-      "name": "loop-agent",
-      "description": "Autonomous closed-loop self-healing agent protocol (Plan -> Act -> Verify -> Diagnose -> Fix -> Repeat) with max-iteration cap, identical-error stagnation detection, checkpointed state, and safe verification gates.",
-      "plugin": "skill-creator-repair-installer-plugin",
-      "antigem_path": "skill-creator-repair-installer-plugin/skills/loop-agent.md",
-      "path": "skill-creator-repair-installer-plugin/skills/loop-agent/SKILL.md"
-    },
-    {
       "id": "plu",
       "name": "plu",
       "description": "Universal Genius Trading Wallah Plugin Launcher — displays all installed Genius Trading Wallah plugins and opens a 1-click selection popup whenever the user types /plu or /plu:.",
@@ -660,7 +652,7 @@
     {
       "id": "skill-creator-plugin",
       "name": "skill-creator-plugin",
-      "description": "Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 12 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.",
+      "description": "Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 11 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin.md",
       "path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin/SKILL.md"

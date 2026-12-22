@@ -1,6 +1,6 @@
 ---
 name: skill-creator-plugin
-description: Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 12 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.
+description: Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 11 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.
 ---
 
 # 🧩 Skill & Plugin Creator, Repair & Installer — Plugin Launcher

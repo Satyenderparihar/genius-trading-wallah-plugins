@@ -10,10 +10,6 @@ Active across all **25 skills**: `claude-youtube`, `last30days-trend-scanner`, `
 4. **Research & Browser Hygiene:** Auto-update `yt-dlp` if HTTP 403 occurs. Lock the active browser tab when using `browser_*` MCP and unlock when finished. Never print cookies or private session tokens.
 5. **Clean Storage & Links:** Save Markdown guides, transcripts, CSVs, and screenshots in organized workspace folders (`D:\Antigravity\<project>\` on Windows, `~/Antigravity/<project>/` on Unix/Termux) with clickable `file:///` links.
 
-## Autonomous Loop Agent
-
-For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
-
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/audio-retention-checklist.md`, `references/examples.md`.

@@ -9,10 +9,6 @@ Active across all **11 skills**: `plu`, `plugin-creator`, `plugin-cross-platform
 3. **Official AntiGem v3 Spec (`references/antigem-spec-checklist.md`):** Every created or repaired plugin must ship `manifest_version: 3`, dual-compatible `skills/<name>.md` + `skills/<name>/SKILL.md`, SVG+PNG icons, exact version parity across `manifest.json`/`plugin.json`/`antigem-plugins.json`, clean UTF-8 (zero BOM/mojibake/double frontmatter), and pass `python3 scripts/validate_plugins.py`.
 4. **Zero-Deletion Repair & `/plu` Popup:** Always back up broken skills before patching. Whenever `/plu` or `/plu:` is invoked, use `ask_question` for 1-click plugin & skill selection.
 
-## Autonomous Loop Agent
-
-For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
-
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/antigem-spec-checklist.md`, `references/examples.md`.

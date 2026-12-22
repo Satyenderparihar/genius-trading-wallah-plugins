@@ -67,7 +67,7 @@ python3 scripts/sync_versions.py        # Sync manifest.json, plugin.json & anti
 python3 scripts/build_skills_index.py   # Rebuild skills-index.json
 python3 scripts/update_readme.py        # Regenerate this README.md
 python3 scripts/validate_plugins.py     # Strict AntiGem v3 + worker.js validation
-node scripts/test_mcp_workers.mjs       # Execute & verify all 57 live MCP tools + audio assets
+node scripts/test_mcp_workers.mjs       # Execute & verify all 54 live MCP tools + audio assets
 ```
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the release checklist. Licensed under the [MIT License](LICENSE).

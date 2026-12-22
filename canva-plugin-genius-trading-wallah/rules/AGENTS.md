@@ -9,10 +9,6 @@ Active across all **10 skills**: `canva`, `canva-brand-check`, `canva-bulk-creat
 3. **Closed-Loop Canva Workflow (`references/antigem-workflow.md`):** Auto-detect Canva CLI (`canva api`) or MCP tools, inspect the existing design/brand kit/comments before editing, use `ask_question` for target formats/platforms, batch resize/bulk operations, and confirm before overwriting live published designs.
 4. **Token Safety & Clean Output:** Never print OAuth tokens/API keys; return clickable `file:///` links to exported files and summary tables.
 
-## Autonomous Loop Agent
-
-For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
-
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/antigem-workflow.md`, `references/examples.md`.

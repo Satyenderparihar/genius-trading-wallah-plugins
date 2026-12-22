@@ -2,13 +2,13 @@
 // Pure sandbox-safe ES module. Real validators, scaffolders, and semver tools for AntiGem v3 plugins.
 
 const PLUGIN_ID = 'skill-creator-repair-installer-plugin';
-const PLUGIN_VERSION = '1.4.0';
+const PLUGIN_VERSION = '1.3.0';
 
 const SKILLS = [
   'plu', 'plugin-creator', 'plugin-cross-platform-tester', 'plugin-version-releaser',
   'skill-creator-autometically', 'skill-creator-plugin', 'skill-duplicate-merger',
   'skill-installer', 'skill-plugin-creator-repair-installer', 'skill-repair',
-  'skill-to-mcp-converter', 'loop-agent'
+  'skill-to-mcp-converter'
 ];
 
 const ID_RE = /^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/;
@@ -134,68 +134,6 @@ async function handleTool(tool, args = {}) {
           'python3 scripts/validate_plugins.py'
         ]
       };
-    }
-
-    case 'gtw_dev_loop_start': {
-      const id = String(args.id || `loop_${Date.now()}`).trim();
-      const goal = typeof args.goal === 'string' && args.goal.trim() ? args.goal.trim() : '';
-      if (!goal) throw new Error('goal is required');
-      const maxIter = Math.min(50, Math.max(1, Number(args.max_iter) || 5));
-      const { gtw_loops = {} } = await chrome.storage.local.get('gtw_loops');
-      const created = {
-        id, goal, max_iter: maxIter, status: 'running', next_action: 'ACT',
-        iterations: [], created_at: new Date().toISOString(), updated_at: new Date().toISOString()
-      };
-      gtw_loops[id] = created;
-      await chrome.storage.local.set({ gtw_loops });
-      return JSON.parse(JSON.stringify(created));
-    }
-
-    case 'gtw_dev_loop_step': {
-      const id = String(args.id || '').trim();
-      if (!id) throw new Error('loop id is required');
-      const status = String(args.status || '').toLowerCase();
-      if (!['pass', 'fail'].includes(status)) throw new Error("status must be 'pass' or 'fail'");
-      const summary = String(args.summary || '').trim();
-      const error = String(args.error || '').trim();
-      const { gtw_loops = {} } = await chrome.storage.local.get('gtw_loops');
-      const loop = gtw_loops[id];
-      if (!loop) throw new Error(`Loop session not found: ${id}`);
-      if (loop.status !== 'running') return JSON.parse(JSON.stringify(loop));
-      const iter = loop.iterations.length + 1;
-      loop.iterations.push({ iter, status, summary, error, timestamp: new Date().toISOString() });
-      loop.updated_at = new Date().toISOString();
-      if (status === 'pass') {
-        loop.status = 'passed';
-        loop.next_action = 'DONE';
-      } else {
-        const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 240);
-        const prev = loop.iterations.length >= 2 ? loop.iterations[loop.iterations.length - 2] : null;
-        const stalled = Boolean(prev && prev.status === 'fail' && error && norm(prev.error) === norm(error));
-        if (stalled) {
-          loop.status = 'stalled';
-          loop.next_action = 'STOP_STALLED';
-        } else if (iter >= loop.max_iter) {
-          loop.status = 'max_iter_reached';
-          loop.next_action = 'STOP_MAX_ITER';
-        } else {
-          loop.status = 'running';
-          loop.next_action = 'RETRY';
-        }
-      }
-      gtw_loops[id] = loop;
-      await chrome.storage.local.set({ gtw_loops });
-      return JSON.parse(JSON.stringify(loop));
-    }
-
-    case 'gtw_dev_loop_status': {
-      const { gtw_loops = {} } = await chrome.storage.local.get('gtw_loops');
-      if (args.id) {
-        const loop = gtw_loops[String(args.id).trim()];
-        if (!loop) throw new Error(`Loop session not found: ${args.id}`);
-        return JSON.parse(JSON.stringify(loop));
-      }
-      return { count: Object.keys(gtw_loops).length, loops: JSON.parse(JSON.stringify(gtw_loops)) };
     }
 
     default:

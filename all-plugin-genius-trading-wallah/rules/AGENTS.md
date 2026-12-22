@@ -9,10 +9,6 @@ Active across all **3 skills**: `ai-token-saved-with-headroom`, `email-and-appli
 3. **Quality Rules (`references/antigem-workflow.md`):** Preserve exact errors, paths, and numbers during Headroom compression; output **two separate copy-friendly Markdown blocks** (English + Hindi Devanagari) for emails/applications with clear `[PLACEHOLDER]` markers; extract concrete tone rules (not fluff) in `voice-builder`.
 4. **Zero-Leak Rule:** Never store passwords, bank numbers, Aadhaar/PAN, or API keys in templates, logs, or repo files.
 
-## Autonomous Loop Agent
-
-For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
-
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/antigem-workflow.md`, `references/examples.md`.

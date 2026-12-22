@@ -9,10 +9,6 @@ Active across all **3 skills**: `disk-space-analyzer`, `download-folder-auto-sor
 3. **Mobile & Offline-First Law (`references/mobile-qa-gates.md`):** Generate self-contained single-file `.html` apps (inline CSS + vanilla JS, **zero** external CDN dependencies), `>= 44×44 px` touch targets, inline validation (never `alert`/`confirm`/`prompt`), and `try/catch` around `localStorage`.
 4. **Zero-Deletion Storage Safety:** Always scan read-only and show the plan before moving files in `disk-space-analyzer` / `download-folder-auto-sorter`; handle name collisions safely (`file (1).ext`) without overwriting or deleting.
 
-## Autonomous Loop Agent
-
-For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
-
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/examples.md`, `references/mobile-qa-gates.md`.

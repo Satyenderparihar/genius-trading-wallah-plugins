@@ -1,9 +1,5 @@
 # Changelog — skill-creator-repair-installer-plugin
 
-## v1.4.0
-- Added **GTW Autonomous Loop Agent** (`skills/loop-agent/` + `skills/loop-agent.md` + `scripts/loop_agent.py`) with max-iteration cap, identical-error stagnation detector, checkpointed JSON state, and real `run --cmd --fix-cmd` loop runner.
-- Added **3 stateful MCP loop tools** (`gtw_dev_loop_start`, `gtw_dev_loop_step`, `gtw_dev_loop_status`) using `chrome.storage.local` (6 → **9** MCP tools).
-
 ## v1.3.0
 - Added **6 real working AntiGem MCP tools** (`worker.js`): manifest validator, frontmatter validator, plugin scaffolder, skill-to-MCP schema converter, semver bumper, and plugin status.
 

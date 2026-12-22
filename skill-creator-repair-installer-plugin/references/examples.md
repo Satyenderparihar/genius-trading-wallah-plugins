@@ -1,8 +1,7 @@
 # skill-creator-repair-installer-plugin — Examples & References
 
-## Included Skills (12)
+## Included Skills (11)
 
-- `loop-agent` (`skills/loop-agent.md`)
 - `plu` (`skills/plu.md`)
 - `plugin-creator` (`skills/plugin-creator.md`)
 - `plugin-cross-platform-tester` (`skills/plugin-cross-platform-tester.md`)
