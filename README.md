@@ -34,7 +34,7 @@ Satyenderparihar/genius-trading-wallah-plugins
 | **android-plugin-genius-trading-wallah** | `v1.0.0` | 2 | `android-plugin-genius-trading-wallah` |
 | **pc-plugin-genius-trading-wallah** | `v1.1.0` | 5 | `pc-plugin-genius-trading-wallah` |
 | **canva-plugin-genius-trading-wallah** | `v1.0.0` | 10 | `canva-plugin-genius-trading-wallah` |
-| **youtube-plugin-genius-trading-wallah** | `v1.2.0` | 20 | `youtube-plugin-genius-trading-wallah` |
+| **youtube-plugin-genius-trading-wallah** | `v1.3.0` | 26 | `youtube-plugin-genius-trading-wallah` |
 | **video-editors-plugin-genius-trading-wallah** | `v1.2.0` | 9 | `video-editors-plugin-genius-trading-wallah` |
 | **video-making-plugin-genius-trading-wallah** | `v1.4.0` | 15 | `video-making-plugin-genius-trading-wallah` |
 | **image-making-plugin-genius-trading-wallah** | `v1.0.0` | 3 | `image-making-plugin-genius-trading-wallah` |

@@ -1,5 +1,14 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.3.0 (2026-12-22)
+- Added 6 data-driven YouTube CLI Python tools (26 total skills in plugin):
+  - `yt-edit` (`deadair.py` — transcript dead-air, filler & retake EDL finder)
+  - `yt-retention` (`retention.py` — YouTube Studio retention CSV leak/cliff/slide analyzer)
+  - `yt-viral` (`swipe.py` — outlier multiple ranker & formula detector; uses `yt-script/hooks.json`)
+  - `yt-script` (`hookscore.py` + `hooks.json` — 21 hook formulas & 0-100 hook scorer)
+  - `yt-package` (`title.py` — title + thumbnail pairing & 40/60-char truncation linter)
+  - `yt-chapters` (`chapters.py` — YouTube-rule-validated transcript chapters generator)
+
 ## v1.2.0 (2026-12-22)
 - Added 3 YouTube research, audit & transcript skills from `@luckydecode` reel (20 total skills):
   - `claude-youtube` (MIT, `AgriciDaniel/claude-youtube` — 14 sub-skills, 9 refs, 9 templates, 6 scripts)
