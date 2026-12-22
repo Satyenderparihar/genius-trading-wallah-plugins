@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.8.0
+- Added **8 real working AntiGem MCP tools** (`worker.js`), **28 bundled SFX + 8 mood BGM beds** (`assets/audio/catalog.json`, 5.98 MB), and **7 extra static fonts** (25 → **32 fonts**, incl. static `NotoSansDevanagari-Bold.ttf`).
+
 ## v1.7.0
 - Added full AntiGem reference pack (`audio-mastering.md`, `qa-gates.md`, `cross-platform.md`, `troubleshooting.md`, `antigem-workflow.md`), upgraded `rules/AGENTS.md` & `agents/README.md`, and wired direct reference tables into `video-making` launcher & `font-installer`.
 

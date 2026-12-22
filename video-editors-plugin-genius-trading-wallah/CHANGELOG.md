@@ -1,5 +1,8 @@
 # Changelog — video-editors-plugin-genius-trading-wallah
 
+## v1.6.0
+- Added **6 real working AntiGem MCP tools** (`worker.js`) for drift-free jump-cuts, exact-MB video compression, `-14 LUFS` audio mastering, and 12-Gate QA commands, plus **28 bundled SFX + 8 mood BGM beds** (`assets/audio/catalog.json`, 5.98 MB).
+
 ## v1.5.0
 - Added full AntiGem reference pack (`audio-mastering.md`, `qa-gates.md`, `cross-platform.md`, `troubleshooting.md`, `antigem-workflow.md`), upgraded `rules/AGENTS.md` & `agents/README.md`, and expanded 4 stub skills (`audio-loudness-ducking`, `auto-silence-jumpcut`, `video-compressor-optimizer`, `viral-captions-burner`) into full broadcast-ready playbooks.
 

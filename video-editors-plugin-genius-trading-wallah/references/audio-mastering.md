@@ -97,3 +97,10 @@ ffmpeg -i final.mp4 -af ebur128=peak=true -f null - 2>&1 | tail -n 15
 
 - If audio is longer than video by `> 0.05 s`, trim with `-af "atrim=0:<VIDEO_DUR>,apad=whole_dur=<VIDEO_DUR>"` or `-shortest` safely (after fading the last `0.4 s`).
 - Always encode final MP4 audio as `AAC 192 kbps, 48 kHz, stereo` with `-movflags +faststart`.
+
+## 8. Bundled Royalty-Free Audio Library (`assets/audio/`)
+
+This plugin ships **28 studio SFX** (`camera`, `click`, `impact`, `pop`, `riser`, `ui`, `whoosh`) and **8 mood BGM beds** (`acoustic`, `documentary`, `mystery_ambient`, `tension_build`, `history_serious`, `action_drums`, `dark_synth`, `tech_modern`).
+
+- Machine-readable index: `assets/audio/catalog.json`
+- Query live via MCP tool: `gtw_vm_list_audio` / `gtw_ve_list_audio`.

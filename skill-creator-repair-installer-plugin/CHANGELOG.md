@@ -1,5 +1,8 @@
 # Changelog — skill-creator-repair-installer-plugin
 
+## v1.3.0
+- Added **6 real working AntiGem MCP tools** (`worker.js`): manifest validator, frontmatter validator, plugin scaffolder, skill-to-MCP schema converter, semver bumper, and plugin status.
+
 ## v1.2.0
 - Added `references/antigem-spec-checklist.md`, upgraded `rules/AGENTS.md` & `agents/README.md`, and expanded 4 stub skills (`plugin-cross-platform-tester`, `plugin-version-releaser`, `skill-duplicate-merger`, `skill-to-mcp-converter`).
 

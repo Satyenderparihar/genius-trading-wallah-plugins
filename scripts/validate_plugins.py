@@ -148,6 +148,33 @@ def main() -> int:
         if (pdir / "SKILL.md").exists():
             errors.append(f"{rel}: stray root SKILL.md outside skills/")
 
+        # Validate worker.js & mcp_tools if declared
+        tools = m.get("mcp_tools") or []
+        worker_file = pdir / (m.get("worker") or (m.get("background") or {}).get("service_worker", ""))
+        if tools:
+            if not worker_file.is_file():
+                errors.append(f"{rel}: mcp_tools declared but worker.js missing")
+            else:
+                wtxt = worker_file.read_text(encoding="utf-8")
+                if "chrome.runtime.onMessage.addListener" not in wtxt:
+                    errors.append(f"{rel}/worker.js: missing chrome.runtime.onMessage.addListener")
+                for forbidden in ("require(", "child_process", "getBuiltinModule", "eval("):
+                    if forbidden in wtxt:
+                        errors.append(f"{rel}/worker.js: unsafe/forbidden token {forbidden!r}")
+                rj = subprocess.run(["node", "--check", str(worker_file)], capture_output=True, text=True)
+                if rj.returncode != 0:
+                    errors.append(f"{rel}/worker.js: JS syntax error: {rj.stderr.strip()}")
+            seen_tools: set[str] = set()
+            for ti, t in enumerate(tools):
+                tn = t.get("name", "")
+                if not re.match(r"^[a-z][a-z0-9_]{1,63}$", tn):
+                    errors.append(f"{rel}: invalid mcp_tools[{ti}].name {tn!r}")
+                if tn in seen_tools:
+                    errors.append(f"{rel}: duplicate mcp_tools name {tn!r}")
+                seen_tools.add(tn)
+                if not isinstance(t.get("inputSchema"), dict) or t["inputSchema"].get("type") != "object":
+                    errors.append(f"{rel}: mcp_tools[{ti}] ({tn}) missing object inputSchema")
+
         # Skills validation (AntiGem requires skills/<name>.md directly inside skills/)
         sdir = pdir / "skills"
         if not sdir.is_dir():

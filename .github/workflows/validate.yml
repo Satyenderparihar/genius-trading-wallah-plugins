@@ -8,8 +8,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Strict AntiGem v3 plugin validation
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Strict AntiGem v3 & worker.js validation
         run: python3 scripts/validate_plugins.py
+      - name: Test all 27 live MCP tools & bundled audio assets
+        run: node scripts/test_mcp_workers.mjs
       - name: Syntax & installer smoke tests
         run: |
           python3 -m py_compile scripts/*.py

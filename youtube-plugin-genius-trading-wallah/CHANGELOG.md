@@ -1,5 +1,8 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.7.0
+- Added **7 real working AntiGem MCP tools** (`worker.js`): chapter validator, title/thumbnail linter, 5-point idea scorer, competitor outlier calculator, hook scorer, SEO package builder (with `chrome.storage.local` persistence), and plugin status.
+
 ## v1.6.0
 - Added `references/audio-retention-checklist.md`, upgraded `rules/AGENTS.md` (fixed stale `youtube-to-md-guide` reference) & `agents/README.md`, and expanded 6 stub skills (`last30days-trend-scanner`, `viral-idea-validator`, `youtube-ab-title-thumbnail-tester`, `youtube-chapters-timestamps`, `youtube-community-poll-engine`, `youtube-competitor-spy`).
 

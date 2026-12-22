@@ -1,6 +1,6 @@
 ---
 name: font-installer
-description: Universal One-Click Installer for ALL video-making skills — installs 25 curated static Display Fonts (English, Hindi/Devanagari, Nepali) AND all core video/AI tools (Node.js LTS, npm/pnpm, Python, Git, FFmpeg/ffprobe, yt-dlp, Faster-Whisper, edge-tts, auto-editor, HyperFrames, Remotion, GSAP) on Windows, macOS, Linux, and Android/Termux. Use whenever any tool or font is missing before running any video skill.
+description: Universal One-Click Installer for ALL video-making skills — installs 32 curated Display Fonts (static bold + variable) (English, Hindi/Devanagari, Nepali) AND all core video/AI tools (Node.js LTS, npm/pnpm, Python, Git, FFmpeg/ffprobe, yt-dlp, Faster-Whisper, edge-tts, auto-editor, HyperFrames, Remotion, GSAP) on Windows, macOS, Linux, and Android/Termux. Use whenever any tool or font is missing before running any video skill.
 ---
 
 # Universal Video Tools & Display Fonts Installer (`font-installer`)
@@ -10,9 +10,9 @@ Single shared installer used by **all skills** in `video-making-plugin-genius-tr
 - **Core CLI Tools:** `Node.js (LTS)` + `npm`/`pnpm`, `Python 3.10+` + `pip`, `Git`, `FFmpeg` & `ffprobe`
 - **Video Download & Transcription:** `yt-dlp`, `faster-whisper` (`int8` CPU-safe on Windows/macOS/Linux; `SpeechRecognition` fallback on Android/Termux)
 - **Programmatic Motion & TTS:** `hyperframes`, `remotion`, `gsap`, `auto-editor`, `edge-tts`, `piper-tts`
-- **25 Curated Static Display Fonts (`assets/fonts/`):**
-  - **Hindi / Devanagari (`hindi/` + root):** `Kalam-Bold.ttf`, `Baloo2-Bold.ttf`, `Baloo2-ExtraBold.ttf`, `Khand-Bold.ttf`, `Kruti Dev 501 Bold.ttf`, `NotoSansDevanagari-VF.ttf`, `NotoSerifDevanagari-VF.ttf`, `YatraOne-Regular.ttf`
-  - **English Display (`english/`):** `Anton-Regular.ttf`, `Aquawax-Black.ttf`, `Classic tomato.ttf`, `LiberationSans-Bold.ttf`, `Lora-Bold.ttf`, `Manrope-Bold.ttf`, `Merriweather-Bold.ttf`, `Metropolis-Bold.otf`, `Montserrat-Bold.ttf`, `NotoSerif-Regular.ttf`, `PlayfairDisplay-Bold.ttf`, `SpaceMono-Bold.ttf`, `TheGodfather.TTF`
+- **32 Curated Display Fonts (`assets/fonts/`):**
+  - **Hindi / Devanagari (`hindi/` + root):** `Kalam-Bold.ttf`, `Baloo2-Bold.ttf`, `Baloo2-ExtraBold.ttf`, `Khand-Bold.ttf`, `Kruti Dev 501 Bold.ttf`, `NotoSansDevanagari-VF.ttf`, `NotoSansDevanagari-Bold.ttf` (static bold!), `NotoSerifDevanagari-VF.ttf`, `YatraOne-Regular.ttf`
+  - **English Display (`english/`):** `Anton-Regular.ttf`, `Aquawax-Black.ttf`, `Classic tomato.ttf`, `LiberationSans-Bold.ttf`, `Lora-Bold.ttf`, `Manrope-Bold.ttf`, `Merriweather-Bold.ttf`, `Metropolis-Bold.otf`, `Montserrat-Bold.ttf`, `NotoSerif-Regular.ttf`, `PlayfairDisplay-Bold.ttf`, `Inter-SemiBold.ttf`, `InterDisplay-Black.otf`, `InterDisplay-ExtraBold.otf`, `Manrope-SemiBold.ttf`, `Montserrat-ExtraBold.ttf`, `PatrickHand-Regular.ttf`, `SpaceMono-Bold.ttf`, `TheGodfather.TTF`
   - **Nepali (`nepali font/`):** `0001 ARAP  BK.ttf`, `Aakriti Bold.ttf`, `Aakriti.ttf`, `ams.aaditya.ttf`
 
 ## Quick Install
