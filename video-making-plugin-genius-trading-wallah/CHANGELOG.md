@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.5.2 (2026-12-22)
+- Added `hybrid-tech-video-edit` skill (Dual-Mode Editorial + Gamified Tech-Documentary Remotion + Faster-Whisper + FFmpeg automated pipeline, modular TSX components, `transcribe.py`, and `setup_workspace.py`).
+
 ## v1.5.1 (2026-12-22)
 - Renamed `font-installer` -> `font-installer` with 25 bundled Display Fonts (Hindi/Devanagari, English, Nepali) + video production tools setup, and updated `/video-making` menu references.
 

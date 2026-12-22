@@ -12,6 +12,7 @@ This plugin bundles specialized video production skills for Shorts, Reels, and l
 - `documentary-2d-animation` — 2D documentary explainer videos
 - `evidence-board-doc` — Crime & investigation evidence-board style
 - `growkaz-cutout-tales` — Cutout storytelling animations
+- `hybrid-tech-video-edit` — Remotion + Faster-Whisper + FFmpeg Hybrid Tech Video Pipeline
 - `hindi-historical-documentary-neon4` — Hindi historical documentaries
 - `horror-2d-animation` — 2D horror & suspense stories
 - `kids-motivation-2d` — Kids & motivational 2D stories

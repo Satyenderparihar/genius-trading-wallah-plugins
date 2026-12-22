@@ -1,6 +1,6 @@
 ---
 name: video-making
-description: Master launcher and menu for all 12 Genius Trading Wallah video-making skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.
+description: Master launcher and menu for all Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.
 ---
 
 # Genius Trading Wallah — Video Making Launcher (`/video-making`)
@@ -25,12 +25,13 @@ When this skill is triggered, show all 12 video-making skills immediately in a n
    | 10 | `growkaz-cutout-tales` | 2D cutout / puppet-style narrated story scenes | MP4 Scenes |
    | 11 | `shadow-puppet-theatre` | Lamp-lit cloth screen पर black lace-cut shadow puppet story | 16:9 / 9:16 |
    | 12 | `font-installer` | 25 Curated Display Fonts (Hindi/English/Nepali) + FFmpeg, Remotion, HyperFrames, GSAP, edge-tts install करना | System Setup |
+   | 13 | `hybrid-tech-video-edit` | Remotion + Faster-Whisper + FFmpeg Dual-Mode Tech Video Editing Pipeline | 16:9 / 9:16 Hybrid |
 
 2. **Ask Using Interactive Selection Popup (`ask_question` when available):**
-   Show the concise table and immediately use `ask_question` (interactive selection popup) with the 12 skill options so the user can select one with a single click instead of typing. If `ask_question` is not available in the host, ask them to reply with a number (1–12).
+   Show the concise table and immediately use `ask_question` (interactive selection popup) with the 12 skill options so the user can select one with a single click instead of typing. If `ask_question` is not available in the host, ask them to reply with a number (1–13).
 
 3. **Auto-Launch & Self-Healing Autopilot:**
-   As soon as the user picks a number (1–12), call `get_skill` on that chosen skill name and start Stage 1 of its workflow immediately.
+   As soon as the user picks a number (1–13), call `get_skill` on that chosen skill name and start Stage 1 of its workflow immediately.
    - Always prefer interactive selection popups (`ask_question` when available) for Stage 1–3 choices so the user never has to type.
    - Self-heal any OS/font/FFmpeg/multiprocessing differences automatically without blocking the user.
    - For free Hindi/English voiceovers via Google AI Studio, prefer Chrome `browser_mcp` if available (user's signed-in Chrome session) and pick up `.wav` downloads automatically from Chrome's download folder (`D:\Local Drive*\Downloads` or `~/Downloads`), or use `edge-tts`/Cartesia seamlessly.

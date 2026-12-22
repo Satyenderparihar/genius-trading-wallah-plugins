@@ -1,5 +1,5 @@
 {
-  "total": 85,
+  "total": 86,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -380,6 +380,12 @@
       "path": "video-making-plugin-genius-trading-wallah/skills/horror-2d-animation/SKILL.md"
     },
     {
+      "name": "hybrid-tech-video-edit",
+      "description": "Production-ready, 8GB-RAM-friendly Automated Hybrid Tech Video Editing Pipeline combining Remotion, Faster-Whisper, and FFmpeg with strict Dual-Mode visuals (Mode A Monochrome Editorial Motion Graphics + Mode B Gamified Tech-Documentary). Use when setting up or rendering YouTube long-form (1920x1080) or Shorts (1080x1920) hybrid tech explainers, comparisons, or screen-recording documentaries.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "path": "video-making-plugin-genius-trading-wallah/skills/hybrid-tech-video-edit/SKILL.md"
+    },
+    {
       "name": "kids-motivation-2d",
       "description": "Create complete vertical 9:16 kids motivational 2D cartoon animation videos end to end. Offers three original child-friendly motivational story ideas, writes engaging scripts in Hindi, Hinglish, or English, accepts the user's voiceover audio, creates colorful expressive 2D cartoon characters and animated scenes, synchronizes character actions, facial expressions, dialogue, captions, music and sound effects, renders a finished animated MP4, performs visual and audio quality checks, and creates YouTube titles, descriptions, hashtags and tags on request. Use whenever the user mentions RicksClips-Engine, invokes this skill, or asks for kids animation, motivational cartoon stories, short videos, story topics, scripts, or SEO for kids videos.",
       "plugin": "video-making-plugin-genius-trading-wallah",
@@ -417,7 +423,7 @@
     },
     {
       "name": "video-making",
-      "description": "Master launcher and menu for all 12 Genius Trading Wallah video-making skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
+      "description": "Master launcher and menu for all Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-making/SKILL.md"
     },
