@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Auto-transcribe the latest voiceover (.mp3/.wav) inside assets/voiceover/
-using faster-whisper (int8 CPU-safe) and export Remotion-ready timeline.json.
+using faster-whisper (small/base, compute_type="int8") and export timeline.json.
 """
 
 from __future__ import annotations
@@ -19,17 +19,17 @@ MAX_BEAT_SEC = 4.0
 def find_latest_voiceover(voiceover_dir: pathlib.Path) -> pathlib.Path:
     candidates = [
         p for p in voiceover_dir.iterdir()
-        if p.is_file() and p.suffix.lower() in {".mp3", ".wav", ".m4a", ".flac"}
+        if p.is_file() and p.suffix.lower() in {".mp3", ".wav"}
     ] if voiceover_dir.exists() else []
     if not candidates:
         raise FileNotFoundError(
-            f"No .mp3/.wav voiceover files found in {voiceover_dir}"
+            f"No .mp3 or .wav voiceover files found in {voiceover_dir}"
         )
     return max(candidates, key=lambda p: p.stat().st_mtime)
 
 
 def build_scenes(words: list[dict], total_frames: int) -> list[dict]:
-    """Group word timestamps into 2.5s - 4.0s alternating Mode A / Mode B starter beats."""
+    """Chunk word timestamps into 2.5s - 4.0s alternating Mode A / Mode B starter beats."""
     if not words:
         return [
             {

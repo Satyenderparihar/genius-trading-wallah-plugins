@@ -25,7 +25,7 @@ When this skill is triggered, show all 12 video-making skills immediately in a n
    | 10 | `growkaz-cutout-tales` | 2D cutout / puppet-style narrated story scenes | MP4 Scenes |
    | 11 | `shadow-puppet-theatre` | Lamp-lit cloth screen पर black lace-cut shadow puppet story | 16:9 / 9:16 |
    | 12 | `font-installer` | 25 Curated Display Fonts (Hindi/English/Nepali) + FFmpeg, Remotion, HyperFrames, GSAP, edge-tts install करना | System Setup |
-   | 13 | `anil-digital-services` (`hybrid-tech-video-edit`) | Remotion + Faster-Whisper + FFmpeg Dual-Mode Tech Video Editing Pipeline | 16:9 / 9:16 Hybrid |
+   | 13 | `anil-digital-services` | Remotion + Faster-Whisper + FFmpeg Dual-Mode Tech Video Editing Pipeline | 16:9 / 9:16 Hybrid |
 
 2. **Ask Using Interactive Selection Popup (`ask_question` when available):**
    Show the concise table and immediately use `ask_question` (interactive selection popup) with the 12 skill options so the user can select one with a single click instead of typing. If `ask_question` is not available in the host, ask them to reply with a number (1–13).

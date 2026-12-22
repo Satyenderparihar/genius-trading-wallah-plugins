@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """
-Scaffold the standardized Hybrid Tech Video Editing workspace (folders, config,
-Remotion studio TypeScript setup, Mode A + Mode B components, MainVideo, and README).
+Complete 6-Step Workspace Setup for the Hybrid Tech Video Editing Pipeline
+(Remotion + Faster-Whisper + FFmpeg) optimized for 8GB RAM laptops.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import pathlib
+import platform
 import shutil
+import subprocess
+import sys
 
 FOLDERS = [
     "assets/voiceover",
@@ -195,13 +199,22 @@ export const GlossyIconTile: React.FC<{ label: string; color?: string; delay?: n
 import { GlossyIconTile } from './GlossyIconTile';
 
 export const WorkflowNodes: React.FC<{ steps?: string[] }> = ({ steps = ['Input', 'AI Engine', 'Output'] }) => (
-  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 28 }}>
-    {steps.map((step, i) => (
-      <React.Fragment key={step}>
-        <GlossyIconTile label={step} delay={i * 6} color={i === 1 ? '#F59E0B' : '#2563EB'} />
-        {i < steps.length - 1 && <span style={{ fontSize: 36, fontWeight: 900, color: '#6B7280' }}>→</span>}
-      </React.Fragment>
-    ))}
+  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', height: '100%', gap: 24 }}>
+    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 28 }}>
+      {steps.map((step, i) => (
+        <React.Fragment key={step}>
+          <GlossyIconTile label={step} delay={i * 6} color={i === 1 ? '#F59E0B' : '#2563EB'} />
+          {i < steps.length - 1 && <span style={{ fontSize: 36, fontWeight: 900, color: '#6B7280' }}>→</span>}
+        </React.Fragment>
+      ))}
+    </div>
+    <div style={{ display: 'flex', gap: 12, fontFamily: 'JetBrains Mono, monospace', fontSize: 16, fontWeight: 700, color: '#4B5563' }}>
+      <span>TRACK: MG</span>
+      <span>•</span>
+      <span>V1</span>
+      <span>•</span>
+      <span>A1</span>
+    </div>
   </div>
 );
 """,
@@ -416,7 +429,7 @@ export const SurgicalScreenZoom: React.FC<{
       {src ? (
         <OffthreadVideo src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${scale})` }} />
       ) : (
-        <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 36, fontWeight: 800, color: '#F5C542' }}>
+        <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 6%', textAlign: 'center', fontSize: 36, fontWeight: 800, color: '#F5C542', backdropFilter: 'blur(4px)', background: 'rgba(15,23,42,0.62)' }}>
           {caption}
         </div>
       )}
@@ -522,15 +535,20 @@ export const ProgressChecklist: React.FC<{ step?: number; total?: number; items?
 }
 
 MAIN_VIDEO_TSX = """import React from 'react';
-import { AbsoluteFill, Sequence, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from 'remotion';
 import timeline from './data/timeline.json';
 import { ModeABackground } from './components/ModeABackground';
 import { ThreeLayerTypography } from './components/ThreeLayerTypography';
+import { WorkflowNodes } from './components/WorkflowNodes';
 import { PillCaptions } from './components/PillCaptions';
 import { ModeBBackground } from './components/ModeBBackground';
 import { SurgicalScreenZoom } from './components/SurgicalScreenZoom';
 import { MiniScoreboardHUD } from './components/MiniScoreboardHUD';
+import { FullScoreboardFlip } from './components/FullScoreboardFlip';
+import { BriefTicketCard } from './components/BriefTicketCard';
+import { ComparisonProof } from './components/ComparisonProof';
 import { VerdictStamp } from './components/VerdictStamp';
+import { ProgressChecklist } from './components/ProgressChecklist';
 import { CutoutPresenter } from './components/CutoutPresenter';
 
 interface SceneItem {
@@ -551,16 +569,35 @@ export const MainVideo: React.FC<{ orientation?: 'landscape' | 'portrait' }> = (
 
   return (
     <AbsoluteFill>
-      {scenes.map((scene) => {
+      {timeline.voiceoverFile ? (
+        <Audio src={staticFile(`voiceover/${timeline.voiceoverFile}`)} />
+      ) : null}
+
+      {scenes.map((scene, idx) => {
         const dur = Math.max(15, scene.endFrame - scene.startFrame);
         const isModeB = scene.mode === 'B';
         return (
           <Sequence key={scene.id} from={scene.startFrame} durationInFrames={dur}>
+            {scene.sfx ? (
+              <Sequence durationInFrames={Math.min(45, dur)}>
+                <Audio src={staticFile(`sfx/${scene.sfx}.mp3`)} volume={0.65} />
+              </Sequence>
+            ) : null}
+
             {isModeB ? (
               <ModeBBackground>
+                <ProgressChecklist step={(idx % 5) + 1} total={5} />
                 <MiniScoreboardHUD />
                 {scene.component === 'VerdictStamp' ? (
                   <VerdictStamp />
+                ) : scene.component === 'FullScoreboardFlip' ? (
+                  <FullScoreboardFlip leftScore={idx} rightScore={0} />
+                ) : scene.component === 'BriefTicketCard' ? (
+                  <div style={{ display: 'flex', alignItems: 'center', height: '100%' }}>
+                    <BriefTicketCard summary={scene.text} />
+                  </div>
+                ) : scene.component === 'ComparisonProof' ? (
+                  <ComparisonProof />
                 ) : (
                   <SurgicalScreenZoom caption={scene.text} />
                 )}
@@ -569,7 +606,11 @@ export const MainVideo: React.FC<{ orientation?: 'landscape' | 'portrait' }> = (
               </ModeBBackground>
             ) : (
               <ModeABackground>
-                <ThreeLayerTypography bgKeyword={scene.bgKeyword || 'TECH'} headline={scene.text} />
+                {scene.component === 'WorkflowNodes' ? (
+                  <WorkflowNodes />
+                ) : (
+                  <ThreeLayerTypography bgKeyword={scene.bgKeyword || 'TECH'} headline={scene.text} />
+                )}
                 <PillCaptions words={timeline.words || []} currentFrame={frame} />
               </ModeABackground>
             )}
@@ -619,7 +660,7 @@ STARTER_TIMELINE = {
 
 ROOT_README = """# Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg)
 
-Optimized for 8GB RAM laptops (`concurrency: 2`, `jpegQuality: 80`, `int8` transcription).
+Optimized for 8GB RAM Windows/Mac laptops (`concurrency: 2`, `jpegQuality: 80`, `int8` CPU transcription).
 
 ## 3-Step Daily Workflow
 1. Drop your voiceover (`.mp3` / `.wav`) into `assets/voiceover/` (and screen recordings/cutouts/sfx in their `assets/` folders).
@@ -627,16 +668,70 @@ Optimized for 8GB RAM laptops (`concurrency: 2`, `jpegQuality: 80`, `int8` trans
    ```bash
    python scripts/transcribe.py
    ```
-3. Ask Antigravity / run render:
+3. Ask Antigravity:
    > *"Read `skills/hybrid-tech-video-edit/SKILL.md` and `timeline.json`, map every scene to Mode A or Mode B, and render the final video to `out/final.mp4`."*
-   ```bash
-   cd remotion-studio && npx remotion render YouTubeLong ../out/final.mp4
-   ```
 """
 
 
+def check_and_install_tools(auto_install: bool) -> dict[str, str]:
+    sysname = platform.system()
+    results: dict[str, str] = {}
+
+    def ver(cmd: list[str]) -> str:
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=15)
+            out = (r.stdout or r.stderr).strip().splitlines()
+            return out[0] if r.returncode == 0 and out else "missing"
+        except Exception:
+            return "missing"
+
+    checks = [
+        ("node", ["node", "-v"], "OpenJS.NodeJS.LTS", "node"),
+        ("npm", ["npm", "-v"], None, None),
+        ("python", [sys.executable, "--version"], "Python.Python.3.12", "python"),
+        ("pip", [sys.executable, "-m", "pip", "--version"], None, None),
+        ("git", ["git", "--version"], "Git.Git", "git"),
+        ("ffmpeg", ["ffmpeg", "-version"], "Gyan.FFmpeg", "ffmpeg"),
+        ("ffprobe", ["ffprobe", "-version"], None, None),
+        ("yt-dlp", ["yt-dlp", "--version"], "pip:yt-dlp", "pip:yt-dlp"),
+        ("faster-whisper", [sys.executable, "-c", "import faster_whisper; print(faster_whisper.__version__)"], "pip:faster-whisper", "pip:faster-whisper"),
+    ]
+    for name, cmd, win_pkg, mac_pkg in checks:
+        v = ver(cmd)
+        if v == "missing" and auto_install:
+            if win_pkg and win_pkg.startswith("pip:"):
+                subprocess.run([sys.executable, "-m", "pip", "install", "-U", win_pkg.split(":", 1)[1]], check=False)
+            elif sysname == "Windows" and win_pkg and shutil.which("winget"):
+                subprocess.run(["winget", "install", "--id", win_pkg, "-e", "--silent"], check=False)
+            elif sysname == "Darwin" and mac_pkg and shutil.which("brew"):
+                subprocess.run(["brew", "install", mac_pkg], check=False)
+            v = ver(cmd)
+        results[name] = v
+        print(f"[tool] {name}: {v}")
+    return results
+
+
+def link_assets_into_public(assets_dir: pathlib.Path, public_dir: pathlib.Path) -> None:
+    for sub in ("voiceover", "screen-recordings", "cutouts", "sfx", "broll"):
+        src = assets_dir / sub
+        dst = public_dir / sub
+        if dst.exists() or dst.is_symlink():
+            continue
+        try:
+            dst.symlink_to(src, target_is_directory=True)
+        except Exception:
+            dst.mkdir(parents=True, exist_ok=True)
+
+
 def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--install-tools", action="store_true", help="Auto-install missing CLI/Python tools")
+    ap.add_argument("--with-npm", action="store_true", help="Run npm install and npx tsc --noEmit")
+    args = ap.parse_args()
+
     root = pathlib.Path(os.environ.get("PIPELINE_ROOT", pathlib.Path.cwd())).resolve()
+    check_and_install_tools(args.install_tools)
+
     for rel in FOLDERS:
         (root / rel).mkdir(parents=True, exist_ok=True)
 
@@ -657,7 +752,14 @@ def main() -> int:
     for cname, cbody in COMPONENTS.items():
         (rem / "src" / "components" / cname).write_text(cbody, encoding="utf-8")
 
+    link_assets_into_public(root / "assets", rem / "public")
     (root / "README.md").write_text(ROOT_README, encoding="utf-8")
+
+    if args.with_npm and shutil.which("npm"):
+        subprocess.run(["npm", "install"], cwd=str(rem), check=True)
+        subprocess.run(["npx", "tsc", "--noEmit"], cwd=str(rem), check=True)
+        print("TypeScript check (npx tsc --noEmit) PASSED.")
+
     print(f"Scaffolded Hybrid Tech Video Pipeline cleanly at {root}")
     return 0
 

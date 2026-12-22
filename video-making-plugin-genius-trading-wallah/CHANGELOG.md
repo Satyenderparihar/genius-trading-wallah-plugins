@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.5.4 (2026-12-22)
+- Consolidated `anil-digital-services` into ONE complete zero-skip skill folder (full Step 1–6 Master Setup Prompt, all 14 Mode A & Mode B Remotion components + Audio/SFX wiring, `setup_workspace.py`, and `transcribe.py`).
+
 ## v1.5.3 (2026-12-22)
 - Organized `hybrid-tech-video-edit` inside dedicated `skills/anil-digital-services/` folder (with `anil-digital-services/SKILL.md` entry point + nested `hybrid-tech-video-edit/` skill & scripts).
 

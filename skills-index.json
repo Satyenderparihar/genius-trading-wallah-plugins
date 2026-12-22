@@ -345,7 +345,7 @@
     },
     {
       "name": "anil-digital-services",
-      "description": "Anil Digital Services — Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg, Dual-Mode Editorial + Gamified Tech-Documentary). Bundles the full hybrid-tech-video-edit rulebook, setup_workspace.py, and transcribe.py scripts.",
+      "description": "Complete Zero-Skip Master Setup & Editing Skill (hybrid-tech-video-edit) for an Automated Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg) optimized for 8GB RAM Windows/Mac laptops. Use whenever setting up the pipeline, transcribing voiceovers, or editing/rendering Dual-Mode (Mode A Monochrome Editorial + Mode B Gamified Tech-Documentary) tech videos and Shorts.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/anil-digital-services/SKILL.md"
     },
