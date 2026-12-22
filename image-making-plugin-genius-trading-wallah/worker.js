@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime.
 
 const PLUGIN_ID = 'image-making-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.5.0';
+const PLUGIN_VERSION = '1.6.0';
 const SKILLS = ['image-making', 'img-to-script', 'pdf-ebook-cover-generator', 'poster-maker', 'thumbnail-director'];
 
 const CANVAS_SPECS = {

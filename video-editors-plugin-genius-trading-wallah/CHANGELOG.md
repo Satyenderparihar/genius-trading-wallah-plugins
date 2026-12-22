@@ -1,5 +1,8 @@
 # Changelog — video-editors-plugin-genius-trading-wallah
 
+## v1.8.0
+- Synced exact upstream AntiGem `scripts/audio_loudness.py` from `youtube-automation` (`Dipeshkrydv/antigem_plugins`).
+
 ## v1.7.0
 - Added shared `core/gtw_media.py` CLI engine, plus `presets/export_presets.json` and `templates/segments_example.json`.
 

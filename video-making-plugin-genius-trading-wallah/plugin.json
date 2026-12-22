@@ -2,7 +2,7 @@
   "id": "video-making-plugin-genius-trading-wallah",
   "name": "video-making-plugin-genius-trading-wallah",
   "displayName": "GTW · Video Making & Animation Studio",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "description": "16 video making & animation skills + 8 live MCP tools + 32 fonts + 28 SFX + 8 BGM + AntiGem's real loop & QA engines (`antigravity_loop.py`, `antigravity-bulk-loop.py`, `critique.py`, `qa_validator.py`).",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",

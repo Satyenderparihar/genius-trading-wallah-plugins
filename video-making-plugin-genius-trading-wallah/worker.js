@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime. Uses chrome.storage.local for presets.
 
 const PLUGIN_ID = 'video-making-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.10.0';
+const PLUGIN_VERSION = '1.11.0';
 
 const SKILLS = [
   '3d-shorts-skill', 'anil-digital-services', 'documentary-2d-animation', 'evidence-board-doc',

@@ -1,5 +1,8 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.9.0
+- Synced exact upstream AntiGem `youtube-automation` suite (`8` scripts incl. `analyze_video.py`, `fetch_channel.py`, `fetch_video.py`, `render_thumbnail.py`, `analyze_thumbnail.py`, `audio_loudness.py`, `generate_meigen_prompts.py`, `url_parser.py`), `2` prompt/taxonomy JSON datasets (`data/meigen-*.json`), and `cutaway-3d-studio/references/yt-dlp-reference.md`.
+
 ## v1.8.0
 - Added `data/hook_formulas.json` (21 Hindi/Hinglish/English viral formulas), `data/title_patterns.json`, and `templates/seo_package_template.json`.
 
