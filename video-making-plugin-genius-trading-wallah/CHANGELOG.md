@@ -1,5 +1,12 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.10.0
+- Added **exact upstream AntiGem Loop & QA scripts** (from `Dipeshkrydv/antigem_plugins`, copied cleanly with minimal required style deps):
+  - `core/antigravity_loop.py` + `core/engine/styles.py` (`2d-video-editing-studio`)
+  - `scripts/antigravity-bulk-loop.py` (`2d-video-editing-studio` — async `run_workflow` continuous asset loop)
+  - `core/critique.py` + `styles/` (`3d-video-editing-studio` — 12-Gate Critique QA Agent with `--fix`)
+  - `scripts/qa_validator.py` (`deepdoc` — 10-Gate Pre/Post-Render QA Validator)
+
 ## v1.9.0
 - Added shared `core/gtw_media.py` CLI engine (`preflight`, `keys`, `ass`, `audio-master`, `contact-sheet`, `verify-output`, `self-test`), plus `templates/` (`story_short_9x16.json`, `documentary_16x9.json`, `LINES_TEMPLATE.tsv`) and `presets/modes.json`.
 

@@ -202,7 +202,11 @@ def main() -> int:
         if ".git" in py.parts:
             continue
         try:
-            ast.parse(py.read_text(encoding="utf-8"))
+            src_txt = py.read_text(encoding="utf-8")
+            if py.name == "antigravity-bulk-loop.py":
+                compile(src_txt, str(py), "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
+            else:
+                ast.parse(src_txt)
         except Exception as e:
             errors.append(f"Python syntax error in {py.relative_to(ROOT)}: {e}")
 

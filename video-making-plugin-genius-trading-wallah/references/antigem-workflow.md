@@ -41,3 +41,9 @@ Every task follows 6 disciplined steps:
 ## 4. Shared Engine & Starter Kits
 - Unified CLI: `python3 core/gtw_media.py preflight|keys|ass|audio-master|contact-sheet|verify-output|self-test`
 - Templates & Presets: `templates/story_short_9x16.json`, `templates/documentary_16x9.json`, `templates/LINES_TEMPLATE.tsv`, `presets/modes.json`
+
+## 5. Real AntiGem Loop & QA Scripts (Upstream `Dipeshkrydv/antigem_plugins`)
+- `core/antigravity_loop.py` (+ `core/engine/styles.py`) — compiles `SHOTS.json` / `ELEMENTS.tsv` → `antigravity-loop-manifest.json`
+- `scripts/antigravity-bulk-loop.py` — async `run_workflow` continuous resumable asset loop (Master Style Anchor + Character Ref lock + retries + checkpointing)
+- `core/critique.py` (+ `styles/`) — 12-Gate Critique QA Agent (`--fix`, `--strict`)
+- `scripts/qa_validator.py` — 10-Gate Pre-Render & Post-Render QA Validator
