@@ -1,14 +1,28 @@
-# Genius Trading Wallah Image Making Plugin — Autopilot Rules
+# GTW · Image, Poster, Cover & Thumbnail Studio — AntiGem Autopilot & Quality Rules
 
-When this plugin is enabled, apply these rules automatically across all included skills (`img-to-script`, `poster-maker`):
+Active across all **5 skills**: `image-making`, `img-to-script`, `pdf-ebook-cover-generator`, `poster-maker`, `thumbnail-director`.
 
-1. **Interactive Selection (`ask_question`):**
-   - Whenever asking the user to pick a style, aspect ratio, or confirmation, use `ask_question` when available so the user can choose in one click.
+## Golden Rules
 
-2. **Cross-Platform & Clean Storage:**
-   - On Windows, store generated assets and project files cleanly inside `D:\Antigravity\<project_name>\` (never cluttering `D:\` root or Desktop).
-   - Provide clickable `file:///` links to all generated outputs.
+1. **Closed-Loop Execution:** Follow **Preflight / Look → Plan → Execute → Verify / QA → Deliver**. Never skip verification or report success without checking actual output files.
+2. **Safe, Organized Output:** Non-destructive by default. Keep outputs inside the active workspace (`D:\Antigravity\<project>\` on Windows; `~/Antigravity/<project>/` on Android/Termux/Linux/macOS) and provide clickable `file:///` links.
+3. **Visual QA Gates (`references/visual-qa-gates.md`):** Verify aspect ratio (`1280×720` thumbnail, `1080×1920` cover, `1600×2560` ebook cover), 160 px mobile legibility, `>= 4.5:1` contrast, safe margins clear of UI badges, and crisp Devanagari/Hindi shaping (zero broken matras).
+4. **Interactive Choices & Clean Storage:** Use `ask_question` for style, aspect ratio, and color palette; save outputs in organized workspace folders with clickable `file:///` links.
 
-## Cross-Plugin Handoff
-- When a task needs thumbnails, route to image-making-plugin or canva-plugin.
-- When a task needs Shorts/Reels scripts, route to youtube-plugin.
+## Progressive Disclosure References
+
+Load on demand via `get_skill_file` (never bloat initial context): `references/examples.md`, `references/visual-qa-gates.md`.
+
+## Cross-Plugin Handoff (All 9 GTW Plugins)
+
+| Need | Target Plugin |
+| :--- | :--- |
+| Raw video editing, jump-cuts, captions, audio ducking, compression, watermark | `video-editors-plugin-genius-trading-wallah` |
+| 2D/3D animation, documentaries, Shorts, Hindi history, shadow puppet, 25 fonts | `video-making-plugin-genius-trading-wallah` |
+| YouTube SEO, hooks, viral scripts, chapters, retention, video-to-notes | `youtube-plugin-genius-trading-wallah` |
+| Thumbnails, posters, ebook/PDF covers, img-to-script prompts | `image-making-plugin-genius-trading-wallah` |
+| Canva brand checks, bulk create, social media resize | `canva-plugin-genius-trading-wallah` |
+| Bilingual emails, brand voice profiles, token compression | `all-plugin-genius-trading-wallah` |
+| Single-file offline mini web apps, mobile disk/download tools | `android-plugin-genius-trading-wallah` |
+| Windows PC optimizer, disk cleaner, RAM booster, SHA-256 duplicate finder | `pc-plugin-genius-trading-wallah` |
+| Creating, repairing, testing, converting to MCP, installing skills/plugins | `skill-creator-repair-installer-plugin` |

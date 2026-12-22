@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.7.0
+- Added full AntiGem reference pack (`audio-mastering.md`, `qa-gates.md`, `cross-platform.md`, `troubleshooting.md`, `antigem-workflow.md`), upgraded `rules/AGENTS.md` & `agents/README.md`, and wired direct reference tables into `video-making` launcher & `font-installer`.
+
 ## v1.6.2
 - Fixed `video-making` launcher menu (was saying 12 skills / 1–13 and missing `moneyprinter-turbo-shorts`; now accurate 1–14).
 - Added missing `moneyprinter-turbo-shorts` to `video-making-plugin` overview.

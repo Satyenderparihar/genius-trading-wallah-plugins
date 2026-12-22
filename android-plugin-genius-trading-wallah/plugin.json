@@ -2,7 +2,7 @@
   "id": "android-plugin-genius-trading-wallah",
   "name": "android-plugin-genius-trading-wallah",
   "displayName": "GTW · Android Mini-Apps & Storage Toolkit",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "3 Android & mobile utility skills by Genius Trading Wallah: single-file offline-first HTML5/CSS/JS mini web app builder, Disk Space Analyzer (largest folders/files across mobile & PC drives), and Download Folder Auto-Sorter (safe emoji-folder organization).",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/android-plugin-genius-trading-wallah",

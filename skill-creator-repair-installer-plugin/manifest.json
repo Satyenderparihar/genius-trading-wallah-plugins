@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "id": "skill-creator-repair-installer-plugin",
   "name": "GTW · Skill & Plugin Creator Toolkit",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "11 developer toolkit skills by Genius Trading Wallah: create, auto-generate, validate, repair, deduplicate, convert to MCP, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",

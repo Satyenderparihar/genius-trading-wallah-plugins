@@ -26,6 +26,10 @@ Single shared installer used by **all skills** in `video-making-plugin-genius-tr
   powershell -ExecutionPolicy Bypass -File scripts\install.ps1
   ```
 
+## Related AntiGem Playbooks
+- `references/cross-platform.md` — Android/Termux, Windows, macOS, Linux tool paths & 8 GB RAM rules
+- `references/troubleshooting.md` — `fc-cache`, non-root `apt`, `libass`, and `ctranslate2` fallback fixes
+
 ---
 
 ## Bundled Detail Files (`font-installer/`)

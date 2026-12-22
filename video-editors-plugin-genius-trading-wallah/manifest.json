@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "id": "video-editors-plugin-genius-trading-wallah",
   "name": "GTW · Video Editors & Post-Production",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "9 autonomous video & audio editing skills by Genius Trading Wallah: end-to-end raw video editor, AI Shorts clipper, auto silence jump-cut, viral captions burner, audio loudness ducking, voiceover master, video compressor, universal downloader, and watermark cleaner.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",

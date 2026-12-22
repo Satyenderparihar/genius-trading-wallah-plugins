@@ -1,5 +1,8 @@
 # Changelog — image-making-plugin-genius-trading-wallah
 
+## v1.3.0
+- Upgraded `rules/AGENTS.md` (all 5 live skills), `agents/README.md`, and added `references/visual-qa-gates.md` (mobile legibility, contrast, Devanagari shaping & safe margins).
+
 ## v1.2.0
 - Re-categorized related visual design skills here: moved `pdf-ebook-cover-generator` (from `all-plugin-genius-trading-wallah`) and `thumbnail-director` (from `video-editors-plugin-genius-trading-wallah`). Removed redundant `.gitkeep` files.
 

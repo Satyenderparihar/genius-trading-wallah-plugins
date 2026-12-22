@@ -1,5 +1,8 @@
 # Changelog — canva-plugin-genius-trading-wallah
 
+## v1.2.0
+- Upgraded `rules/AGENTS.md` (fixed stale 7-skill list → all 10 live skills), `agents/README.md`, and added `references/antigem-workflow.md`.
+
 ## v1.1.1
 - Updated stale `canva-plugin` launcher count (7 → 10 skills) and removed redundant `.gitkeep` files.
 

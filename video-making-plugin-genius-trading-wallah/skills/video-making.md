@@ -37,3 +37,15 @@ When this skill is triggered, show all **14 video-making skills** immediately in
    - Self-heal any OS/font/FFmpeg/multiprocessing differences automatically without blocking the user.
    - For free Hindi/English voiceovers via Google AI Studio, prefer Chrome `browser_mcp` if available (user's signed-in Chrome session) and pick up `.wav` downloads automatically from Chrome's download folder (`D:\Local Drive*\Downloads` or `~/Downloads`), or use `edge-tts`/Cartesia seamlessly.
    - Run pre-render contact-sheet / stills QC (`read_file`) before final MP4 render so there are zero clipped faces or broken layouts.
+
+## AntiGem Quality, Audio & Reference Playbooks
+
+Load on demand via `get_skill_file` (never skip audio mastering or QA gates):
+
+| Reference File | Purpose |
+| :--- | :--- |
+| `references/audio-mastering.md` | Voiceover chain (`Cartesia`/`Google AI Studio`/`edge-tts`/`piper`), key vault, silence removal, word alignment, BGM ducking, SFX, `-14 LUFS` & A/V lock |
+| `references/qa-gates.md` | Mandatory **12-Gate** pre-export & post-export checklist (`ffprobe`, `ebur128`, Devanagari shaping, `contact_sheet.jpg`) |
+| `references/cross-platform.md` | Android/Termux, Windows, macOS, Linux, low-RAM (`8 GB`) rules & `browser_*` MCP tab hygiene |
+| `references/troubleshooting.md` | Fast error → exact fix lookup (FFmpeg, Hindi fonts, Whisper, `edge-tts`, `yt-dlp`, Remotion) |
+| `references/antigem-workflow.md` | AntiGem closed-loop execution law & 9-plugin handoff matrix |

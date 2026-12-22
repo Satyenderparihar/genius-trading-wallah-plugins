@@ -1,5 +1,8 @@
 # Changelog — pc-plugin-genius-trading-wallah
 
+## v1.3.0
+- Upgraded `rules/AGENTS.md`, `agents/README.md`, and added `references/safety-and-qa.md` (dry-run, 3-stage SHA-256, reversible quarantine & Windows safety).
+
 ## v1.2.1
 - Cleanup pass: removed redundant `.gitkeep` files and kept `.claude-plugin/plugin.json` synced.
 

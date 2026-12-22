@@ -1,5 +1,8 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.6.0
+- Added `references/audio-retention-checklist.md`, upgraded `rules/AGENTS.md` (fixed stale `youtube-to-md-guide` reference) & `agents/README.md`, and expanded 6 stub skills (`last30days-trend-scanner`, `viral-idea-validator`, `youtube-ab-title-thumbnail-tester`, `youtube-chapters-timestamps`, `youtube-community-poll-engine`, `youtube-competitor-spy`).
+
 ## v1.5.0
 - Moved general writing skill `voice-builder` → `all-plugin-genius-trading-wallah`, fixed triple-escaped YAML quotes in 7 `skills/*.md` frontmatters, and removed redundant `.gitkeep` files.
 

@@ -180,7 +180,7 @@
     {
       "id": "last30days-trend-scanner",
       "name": "last30days-trend-scanner",
-      "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for viral topics and sentiment.",
+      "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for breakout viral topics, audience pain points, and sentiment shifts to generate timely video ideas.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
@@ -212,7 +212,7 @@
     {
       "id": "viral-idea-validator",
       "name": "viral-idea-validator",
-      "description": "Validate content or product ideas against real community signals and search demand.",
+      "description": "Validate video, content, or product ideas against real community signals, search intent, competitor outliers, and audience retention potential before investing production time.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
@@ -244,7 +244,7 @@
     {
       "id": "youtube-ab-title-thumbnail-tester",
       "name": "youtube-ab-title-thumbnail-tester",
-      "description": "Generate 3-5 high-CTR Title and Thumbnail Hook pairs for A/B testing and compare click potential.",
+      "description": "Generate 3–5 complementary high-CTR Title + Thumbnail Hook pairs for YouTube A/B testing, checking mobile truncation, curiosity gap, and zero text duplication.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-ab-title-thumbnail-tester.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-ab-title-thumbnail-tester/SKILL.md"
@@ -252,7 +252,7 @@
     {
       "id": "youtube-chapters-timestamps",
       "name": "youtube-chapters-timestamps",
-      "description": "Generate clean 00:00 YouTube chapters, timestamps, and SEO-optimized video descriptions from any transcript or script.",
+      "description": "Generate validated 00:00 YouTube chapters, concise section titles, and SEO-friendly video descriptions strictly from real transcript/subtitle timestamps.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-chapters-timestamps.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-chapters-timestamps/SKILL.md"
@@ -268,7 +268,7 @@
     {
       "id": "youtube-community-poll-engine",
       "name": "youtube-community-poll-engine",
-      "description": "Generate daily viral YouTube Community Polls, quiz posts, and pinned comment hooks to boost engagement.",
+      "description": "Generate high-engagement YouTube Community polls, quiz posts, image-post ideas, and pinned comment hooks to warm up subscribers between uploads.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-community-poll-engine.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-community-poll-engine/SKILL.md"
@@ -276,7 +276,7 @@
     {
       "id": "youtube-competitor-spy",
       "name": "youtube-competitor-spy",
-      "description": "Analyze competitor YouTube channels for top-performing videos, title patterns, upload frequency, and content gaps.",
+      "description": "Analyze competitor YouTube channels for outlier videos (views vs channel median), title formulas, thumbnail styles, upload cadence, and untapped content gaps.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/youtube-competitor-spy.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-competitor-spy/SKILL.md"
@@ -380,7 +380,7 @@
     {
       "id": "audio-loudness-ducking",
       "name": "audio-loudness-ducking",
-      "description": "Normalize voiceover audio to -14 LUFS broadcast standard and dynamically duck background music to -18dB.",
+      "description": "Normalize voiceover audio to -14 LUFS broadcast standard (-1.0 dBTP), clean background noise/hum, and dynamically sidechain-duck background music (-18 dB under speech) using FFmpeg.",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/audio-loudness-ducking.md",
       "path": "video-editors-plugin-genius-trading-wallah/skills/audio-loudness-ducking/SKILL.md"
@@ -388,7 +388,7 @@
     {
       "id": "auto-silence-jumpcut",
       "name": "auto-silence-jumpcut",
-      "description": "Automatically detect and cut dead silences and long pauses from videos using FFmpeg for fast-paced jump-cuts.",
+      "description": "Automatically detect and remove dead silences and long pauses from talking-head videos or voiceovers using FFmpeg with mode-specific breathing padding and zero A/V drift.",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut.md",
       "path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut/SKILL.md"
@@ -396,7 +396,7 @@
     {
       "id": "video-compressor-optimizer",
       "name": "video-compressor-optimizer",
-      "description": "Compress MP4 videos for WhatsApp, Telegram, or YouTube using FFmpeg CRF and faststart without losing visual quality.",
+      "description": "Compress MP4 videos for WhatsApp, Telegram, Instagram Reels, or YouTube using FFmpeg H.264 CRF, yuv420p, and faststart without losing visual clarity.",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/video-compressor-optimizer.md",
       "path": "video-editors-plugin-genius-trading-wallah/skills/video-compressor-optimizer/SKILL.md"
@@ -428,7 +428,7 @@
     {
       "id": "viral-captions-burner",
       "name": "viral-captions-burner",
-      "description": "Burn punchy, word-by-word animated Hinglish, Hindi, or English captions into videos using ASS/SRT and FFmpeg.",
+      "description": "Burn punchy, word-by-word animated Hindi (Devanagari), Hinglish, or English captions into videos using ASS/SRT (libass + HarfBuzz) and FFmpeg with mobile safe zones.",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/viral-captions-burner.md",
       "path": "video-editors-plugin-genius-trading-wallah/skills/viral-captions-burner/SKILL.md"
@@ -628,7 +628,7 @@
     {
       "id": "plugin-cross-platform-tester",
       "name": "plugin-cross-platform-tester",
-      "description": "Dry-run test plugin install.bat and install.sh scripts across Windows, Linux, and Termux.",
+      "description": "Dry-run validate plugin installers (install.sh, install.bat), JSON manifests, AntiGem v3 rules, and syntax across Windows, macOS, Linux, and Android/Termux.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/plugin-cross-platform-tester.md",
       "path": "skill-creator-repair-installer-plugin/skills/plugin-cross-platform-tester/SKILL.md"
@@ -636,7 +636,7 @@
     {
       "id": "plugin-version-releaser",
       "name": "plugin-version-releaser",
-      "description": "Bump plugin versions across manifest.json, plugin.json, and CHANGELOG.md and prepare GitHub releases.",
+      "description": "Safely bump semver versions across manifest.json, plugin.json, .claude-plugin/plugin.json, antigem-plugins.json, and CHANGELOG.md, rebuild indexes, validate, and prepare a release.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/plugin-version-releaser.md",
       "path": "skill-creator-repair-installer-plugin/skills/plugin-version-releaser/SKILL.md"
@@ -660,7 +660,7 @@
     {
       "id": "skill-duplicate-merger",
       "name": "skill-duplicate-merger",
-      "description": "Detect overlapping or duplicate skills across plugins and cleanly merge them into a canonical skill.",
+      "description": "Detect overlapping, duplicate, or misplaced skills across plugins and cleanly merge or re-categorize them into one canonical skill without losing any instructions or scripts.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-duplicate-merger.md",
       "path": "skill-creator-repair-installer-plugin/skills/skill-duplicate-merger/SKILL.md"
@@ -692,7 +692,7 @@
     {
       "id": "skill-to-mcp-converter",
       "name": "skill-to-mcp-converter",
-      "description": "Convert any SKILL.md workflow into a runnable Python or Node.js MCP server template.",
+      "description": "Convert any SKILL.md workflow into a runnable Python or Node.js MCP server template (and AntiGem manifest.json mcp_tools declaration) with typed JSON schemas and safe error handling.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter.md",
       "path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter/SKILL.md"

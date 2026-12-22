@@ -1,5 +1,8 @@
 # Changelog — skill-creator-repair-installer-plugin
 
+## v1.2.0
+- Added `references/antigem-spec-checklist.md`, upgraded `rules/AGENTS.md` & `agents/README.md`, and expanded 4 stub skills (`plugin-cross-platform-tester`, `plugin-version-releaser`, `skill-duplicate-merger`, `skill-to-mcp-converter`).
+
 ## v1.1.1
 - Updated stale `skill-creator-plugin` launcher count (4 → 11 skills) and removed redundant `.gitkeep` files.
 

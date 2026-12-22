@@ -1,5 +1,8 @@
 # Changelog — video-editors-plugin-genius-trading-wallah
 
+## v1.5.0
+- Added full AntiGem reference pack (`audio-mastering.md`, `qa-gates.md`, `cross-platform.md`, `troubleshooting.md`, `antigem-workflow.md`), upgraded `rules/AGENTS.md` & `agents/README.md`, and expanded 4 stub skills (`audio-loudness-ducking`, `auto-silence-jumpcut`, `video-compressor-optimizer`, `viral-captions-burner`) into full broadcast-ready playbooks.
+
 ## v1.4.0
 - Re-categorized `thumbnail-director` → `image-making-plugin-genius-trading-wallah`, removed duplicate root `SKILL.md` (already inside `skills/video-editor/`), and removed redundant `.gitkeep` files.
 
