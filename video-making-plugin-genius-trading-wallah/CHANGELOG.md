@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.5.3 (2026-12-22)
+- Organized `hybrid-tech-video-edit` inside dedicated `skills/anil-digital-services/` folder (with `anil-digital-services/SKILL.md` entry point + nested `hybrid-tech-video-edit/` skill & scripts).
+
 ## v1.5.2 (2026-12-22)
 - Added `hybrid-tech-video-edit` skill (Dual-Mode Editorial + Gamified Tech-Documentary Remotion + Faster-Whisper + FFmpeg automated pipeline, modular TSX components, `transcribe.py`, and `setup_workspace.py`).
 

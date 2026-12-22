@@ -344,6 +344,12 @@
       "path": "video-making-plugin-genius-trading-wallah/skills/3d-shorts-skill/SKILL.md"
     },
     {
+      "name": "anil-digital-services",
+      "description": "Anil Digital Services — Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg, Dual-Mode Editorial + Gamified Tech-Documentary). Bundles the full hybrid-tech-video-edit rulebook, setup_workspace.py, and transcribe.py scripts.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "path": "video-making-plugin-genius-trading-wallah/skills/anil-digital-services/SKILL.md"
+    },
+    {
       "name": "documentary-2d-animation",
       "description": "End-to-end 2D flat-vector documentary animation director and video generator in the Depth Theory style, built for Indian audiences with Hinglish/Hindi voiceover. Use when the user asks to suggest a real historical or nature documentary story, write a timed Hinglish narration script and shot-by-shot storyboard, preview storyboard frames, or generate a 1080p 30fps 2D vector animated documentary video synced to a Hinglish/Hindi voiceover and sound effects.",
       "plugin": "video-making-plugin-genius-trading-wallah",
@@ -378,12 +384,6 @@
       "description": "Create complete horror 2D animated story videos end to end. Offers three original horror story concepts, writes suspenseful scripts in Hindi, Hinglish, or English, accepts the user's voiceover audio, creates consistent 2D horror characters and atmospheric animated scenes, synchronizes character actions, expressions, dialogue, captions, music and sound effects, renders a finished animated MP4, performs visual and audio quality checks, and creates YouTube titles, descriptions, hashtags and tags on request. Use whenever the user invokes Horror 2D Animation or asks for horror animation, scary cartoon stories, haunted-location stories, supernatural mysteries, horror scripts, animated horror shorts or SEO for horror videos.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/horror-2d-animation/SKILL.md"
-    },
-    {
-      "name": "hybrid-tech-video-edit",
-      "description": "Production-ready, 8GB-RAM-friendly Automated Hybrid Tech Video Editing Pipeline combining Remotion, Faster-Whisper, and FFmpeg with strict Dual-Mode visuals (Mode A Monochrome Editorial Motion Graphics + Mode B Gamified Tech-Documentary). Use when setting up or rendering YouTube long-form (1920x1080) or Shorts (1080x1920) hybrid tech explainers, comparisons, or screen-recording documentaries.",
-      "plugin": "video-making-plugin-genius-trading-wallah",
-      "path": "video-making-plugin-genius-trading-wallah/skills/hybrid-tech-video-edit/SKILL.md"
     },
     {
       "name": "kids-motivation-2d",
