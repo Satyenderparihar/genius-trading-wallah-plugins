@@ -1,6 +1,6 @@
 ---
 name: anil-digital-services
-description: Complete Zero-Skip Master Setup & Editing Skill (hybrid-tech-video-edit) for an Automated Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg) optimized for 8GB RAM Windows/Mac laptops. Use whenever setting up the pipeline, transcribing voiceovers, or editing/rendering Dual-Mode (Mode A Monochrome Editorial + Mode B Gamified Tech-Documentary) tech videos and Shorts.
+description: Complete Zero-Skip Master Setup & Editing Skill (hybrid-tech-video-edit) for an Automated Hybrid Tech Video Editing Pipeline (Remotion + Faster-Whisper + FFmpeg) optimized for 8GB RAM Windows/Mac laptops. Use whenever setting up the pipeline, transcribing voiceovers, cloning a Reference Video's editing style onto a Raw Video (AI Video Editing Automation Pro), or rendering Dual-Mode tech videos and Shorts.
 ---
 
 # Anil Digital Services — Hybrid Tech Video Editing Pipeline (`Remotion + Faster-Whisper + FFmpeg`)
@@ -105,4 +105,22 @@ cd remotion-studio && npx tsc --noEmit
 npx remotion render YouTubeLong ../out/final.mp4 --concurrency=2 --jpeg-quality=80
 ```
 
-See [references/MASTER_SETUP_PROMPT.md](references/MASTER_SETUP_PROMPT.md) for the exact verbatim Master Setup Prompt.
+---
+
+## 🎬 Reference-Style Video Editing (`AI Video Editing Automation Pro`)
+
+When the user provides a **Reference Video** (`{{REFERENCE_VIDEO}}`) and a **Raw Video** (`{{RAW_VIDEO}}`) (or asks to edit a raw video to match a reference video's style), follow the full JSON specification in [`references/REFERENCE_VIDEO_STYLE_CLONE_PROMPT.json`](references/REFERENCE_VIDEO_STYLE_CLONE_PROMPT.json):
+
+1. **Analyze Reference Video (`{{REFERENCE_VIDEO}}`):**
+   - Detect cuts & shot lengths via `ffmpeg` (`select='gt(scene,0.3)'` / `silencedetect`), inspect key frames with `read_file`, and log transitions, text animations, motion graphics, zoom cadence, B-roll density, color tone, and SFX beats into a structured style profile.
+2. **Process Raw Video (`{{RAW_VIDEO}}`):**
+   - Remove dead silence & awkward pauses (`auto-editor` or `ffmpeg silencedetect`), enhance audio (`loudnorm` / highpass + dynaudnorm), and transcribe with `scripts/transcribe.py` (`faster-whisper` `int8` word timestamps → `timeline.json`).
+3. **Edit & Render Matching Output (`out/Professional_Final_Edit.mp4`):**
+   - Apply the reference video's pacing, dynamic cuts, smooth transitions, cinematic zooms, animated pill/karaoke subtitles, Mode A/Mode B motion graphics, B-roll overlays, SFX + BGM ducking, and color grading (`1920x1080` `16:9` or `1080x1920` `9:16` at `30fps`, `H.264` High quality).
+   - Run full QC (`check_audio_sync`, subtitle spelling, zero clipping/artifacts) before delivering `out/Professional_Final_Edit.mp4`.
+
+---
+
+## 📚 Prompt References
+- **Master Setup Prompt (`STEP 1–6`):** [references/MASTER_SETUP_PROMPT.md](references/MASTER_SETUP_PROMPT.md)
+- **Reference Video Style-Clone Prompt (`JSON` / `MD`):** [references/REFERENCE_VIDEO_STYLE_CLONE_PROMPT.json](references/REFERENCE_VIDEO_STYLE_CLONE_PROMPT.json) · [references/REFERENCE_VIDEO_STYLE_CLONE_PROMPT.md](references/REFERENCE_VIDEO_STYLE_CLONE_PROMPT.md)

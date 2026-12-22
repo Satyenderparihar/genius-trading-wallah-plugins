@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.5.6 (2026-12-22)
+- Added **Reference Video Style-Clone Editing Prompt** (`AI Video Editing Automation Pro` — `REFERENCE_VIDEO_STYLE_CLONE_PROMPT.json` & `.md`) inside `skills/anil-digital-services/` and wired its analysis → silence removal → timeline → render workflow into `anil-digital-services/SKILL.md`.
+
 ## v1.5.5 (2026-12-22)
 - Upgraded `font-installer` (`install.sh` + Windows `install.ps1`) to auto-install all tools (`FFmpeg`, `ffprobe`, `Node.js`, `Python`, `Git`, `yt-dlp`, `Faster-Whisper`, `edge-tts`, `auto-editor`, `HyperFrames`, `Remotion`, `GSAP`) and all 25 Display Fonts.
 - Added unified preflight auto-installer rule to `rules/AGENTS.md` and ALL 13 video-making skills (including `moneyprinter-turbo-shorts`, `growkaz-cutout-tales`, and `anil-digital-services`).
