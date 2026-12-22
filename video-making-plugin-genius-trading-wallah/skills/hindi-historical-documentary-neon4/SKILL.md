@@ -3,10 +3,9 @@ name: hindi-historical-documentary-neon4
 description: End-to-end Indian Historical Documentary Director & Auto-Video Producer skill for Gemini 4 Neon with natural Hindi voiceover, grand 16:9 cinematic visuals, motion graphics, and subtle BGM.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
-
-
 # लॉन्ग हिस्टोरिकल डॉक्यूमेंट्री प्रोडक्शन स्किल (Gemini 4 Neon)
+
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
 **SUPER ADVANCED END-TO-END VIDEO SKILL • `hindi-historical-documentary-neon4`**
 
 > इंडियन ऑडियंस के लिए नेचुरल हिन्दी वॉइसओवर, बड़े सिनेमैटिक विज़ुअल्स, मोशन ग्राफिक्स और हल्के बैकग्राउंड म्यूज़िक के साथ सीधे पूरी हिस्टोरिकल डॉक्यूमेंट्री वीडियो बनाने का संपूर्ण वर्कफ़्लो।

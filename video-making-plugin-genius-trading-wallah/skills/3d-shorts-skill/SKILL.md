@@ -7,10 +7,9 @@ metadata:
   created-by: Gemini
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
-
-
 # Gemini Creative - Toon Shorts
+
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
 
 **Created by Gemini.**
 

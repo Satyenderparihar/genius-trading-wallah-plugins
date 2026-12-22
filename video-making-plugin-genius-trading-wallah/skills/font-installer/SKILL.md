@@ -1,31 +1,27 @@
 ---
 name: font-installer
-description: Installs curated Display Fonts (25 static .ttf/.otf fonts for English, Hindi/Devanagari, and Nepali typography) plus core programmatic video creation tools (FFmpeg, HyperFrames, Remotion, GSAP, auto-editor, edge-tts, and Piper/Faster-Whisper on supported platforms). Use whenever the user asks to install display fonts, fix Hindi/Devanagari rendering, or set up video production tools.
+description: Universal One-Click Installer for ALL video-making skills — installs 25 curated static Display Fonts (English, Hindi/Devanagari, Nepali) AND all core video/AI tools (Node.js LTS, npm/pnpm, Python, Git, FFmpeg/ffprobe, yt-dlp, Faster-Whisper, edge-tts, auto-editor, HyperFrames, Remotion, GSAP) on Windows, macOS, Linux, and Android/Termux. Use whenever any tool or font is missing before running any video skill.
 ---
 
-# Display Fonts & Video Tools Installer (`font-installer`)
+# Universal Video Tools & Display Fonts Installer (`font-installer`)
 
-Installs **25 curated static Display Fonts** (plus `README.md`) and all core programmatic video-making tools in one step:
+Single shared installer used by **all skills** in `video-making-plugin-genius-trading-wallah` so you never have to install tools or fonts repeatedly:
 
-- **Curated Display Fonts (`assets/fonts/`, `25` `.ttf`/`.otf` fonts)**:
+- **Core CLI Tools:** `Node.js (LTS)` + `npm`/`pnpm`, `Python 3.10+` + `pip`, `Git`, `FFmpeg` & `ffprobe`
+- **Video Download & Transcription:** `yt-dlp`, `faster-whisper` (`int8` CPU-safe on Windows/macOS/Linux; `SpeechRecognition` fallback on Android/Termux)
+- **Programmatic Motion & TTS:** `hyperframes`, `remotion`, `gsap`, `auto-editor`, `edge-tts`, `piper-tts`
+- **25 Curated Static Display Fonts (`assets/fonts/`):**
   - **Hindi / Devanagari (`hindi/` + root):** `Kalam-Bold.ttf`, `Baloo2-Bold.ttf`, `Baloo2-ExtraBold.ttf`, `Khand-Bold.ttf`, `Kruti Dev 501 Bold.ttf`, `NotoSansDevanagari-VF.ttf`, `NotoSerifDevanagari-VF.ttf`, `YatraOne-Regular.ttf`
   - **English Display (`english/`):** `Anton-Regular.ttf`, `Aquawax-Black.ttf`, `Classic tomato.ttf`, `LiberationSans-Bold.ttf`, `Lora-Bold.ttf`, `Manrope-Bold.ttf`, `Merriweather-Bold.ttf`, `Metropolis-Bold.otf`, `Montserrat-Bold.ttf`, `NotoSerif-Regular.ttf`, `PlayfairDisplay-Bold.ttf`, `SpaceMono-Bold.ttf`, `TheGodfather.TTF`
   - **Nepali (`nepali font/`):** `0001 ARAP  BK.ttf`, `Aakriti Bold.ttf`, `Aakriti.ttf`, `ams.aaditya.ttf`
-- **Video Creation Tools:**
-  - **FFmpeg** (video/audio processing + `drawtext` font rendering)
-  - **HyperFrames** (`hyperframes` via `pnpm`)
-  - **Remotion** (`remotion` via `pnpm`)
-  - **GSAP** (`gsap` via `pnpm`)
-  - **auto-editor** (via `pip`)
-  - **edge-tts** (neural TTS via `pip`)
-  - **piper-tts** & **faster-whisper** (installed on standard Linux/macOS/Windows; skipped on Android/Termux where `cmake`/`ctranslate2` wheels are unavailable)
 
 ## Quick Install
 
-Run the bundled installer script:
-
-```bash
-bash scripts/install.sh
-```
-
-This copies all bundled Display Fonts into `~/.local/share/fonts/display-fonts` (refreshes `fc-cache` when available) and installs the video production CLI tools so FFmpeg, Remotion, and HyperFrames can find them immediately.
+- **macOS / Linux / Android-Termux:**
+  ```bash
+  bash scripts/install.sh
+  ```
+- **Windows PowerShell:**
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File scripts\install.ps1
+  ```

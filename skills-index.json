@@ -363,7 +363,7 @@
     },
     {
       "name": "font-installer",
-      "description": "Installs curated Display Fonts (25 static .ttf/.otf fonts for English, Hindi/Devanagari, and Nepali typography) plus core programmatic video creation tools (FFmpeg, HyperFrames, Remotion, GSAP, auto-editor, edge-tts, and Piper/Faster-Whisper on supported platforms). Use whenever the user asks to install display fonts, fix Hindi/Devanagari rendering, or set up video production tools.",
+      "description": "Universal One-Click Installer for ALL video-making skills — installs 25 curated static Display Fonts (English, Hindi/Devanagari, Nepali) AND all core video/AI tools (Node.js LTS, npm/pnpm, Python, Git, FFmpeg/ffprobe, yt-dlp, Faster-Whisper, edge-tts, auto-editor, HyperFrames, Remotion, GSAP) on Windows, macOS, Linux, and Android/Termux. Use whenever any tool or font is missing before running any video skill.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/font-installer/SKILL.md"
     },

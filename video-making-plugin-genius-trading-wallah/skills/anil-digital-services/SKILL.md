@@ -5,6 +5,8 @@ description: Complete Zero-Skip Master Setup & Editing Skill (hybrid-tech-video-
 
 # Anil Digital Services — Hybrid Tech Video Editing Pipeline (`Remotion + Faster-Whisper + FFmpeg`)
 
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
+
 Production-ready, zero-manual-editing hybrid tech video pipeline optimized to run smoothly even on an **8GB RAM Windows/Mac laptop**.
 
 Execute all steps sequentially when setting up a workspace or editing a video — zero skipped steps.

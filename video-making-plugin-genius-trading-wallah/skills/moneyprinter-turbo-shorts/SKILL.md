@@ -9,6 +9,8 @@ metadata:
 
 # MoneyPrinterTurbo — Automated AI Short Video Pipeline
 
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
+
 Build HD short videos (9:16 Shorts/Reels or 16:9 landscape) from a topic, keyword, or **your own custom script** using [`harry0703/MoneyPrinterTurbo`](https://github.com/harry0703/MoneyPrinterTurbo) (MIT, official PyPI package: `mpt`).
 
 > **Quality Tip:** Always prefer writing or refining a **custom human-sounding script** (e.g., via `viral-short-form` + `viral-hooks`) instead of relying purely on generic auto-generated scripts, so your Shorts do not look like every other AI video.

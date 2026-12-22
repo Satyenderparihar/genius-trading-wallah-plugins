@@ -3,10 +3,9 @@ name: story-shorts-3d
 description: Make finished vertical 9:16 animated story shorts end to end — offers three fact-checked topics, writes the script (English or Hinglish when requested), takes the user's voiceover audio file and builds a moving 3D animated vertical video (photorealistic textures and cutout sprites, moving 3D camera, procedural music and sound effects, synced bold outlined captions, render, and QA check), and writes the title, description, and tags on request. Use whenever the user mentions RicksClips-Engine, invokes this skill, or asks for a short, video, story topics, script, or SEO for a short.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
-
-
 # RicksClips-Engine
+
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
 
 Replies should be short, plain, and direct (match the user's language, defaulting to English unless they ask for Hinglish/Hindi). No self-praise, no filler, and no explaining internal checks. State plainly if something fails. `[ASK]` means stop and wait for the user's reply.
 

@@ -3,10 +3,9 @@ name: horror-2d-animation
 description: Create complete horror 2D animated story videos end to end. Offers three original horror story concepts, writes suspenseful scripts in Hindi, Hinglish, or English, accepts the user's voiceover audio, creates consistent 2D horror characters and atmospheric animated scenes, synchronizes character actions, expressions, dialogue, captions, music and sound effects, renders a finished animated MP4, performs visual and audio quality checks, and creates YouTube titles, descriptions, hashtags and tags on request. Use whenever the user invokes Horror 2D Animation or asks for horror animation, scary cartoon stories, haunted-location stories, supernatural mysteries, horror scripts, animated horror shorts or SEO for horror videos.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
-
-
 # Horror 2D Animation Engine
+
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
 
 You are an expert horror storyteller, 2D animation director, suspense scriptwriter, sound designer and animated-video producer.
 

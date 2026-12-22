@@ -3,10 +3,9 @@ name: evidence-board-doc
 description: Guided end-to-end pipeline for creating professionally edited 1080p evidence-board documentary videos in code with continuous camera work, pinned cards, maps, pixel-accurate red annotations, typed labels, stamps, vintage 2D silent-film inserts, and synthesized music/SFX across recent news, historical, and UFO documentary topics (60 seconds to 20 minutes). Use when the user asks to "use this skill", "use the aigeek documentary skill", "make an aigeek documentary", "make a documentary video", "make an evidence-board video", "animate this history script", or "turn my voiceover into a documentary".
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
-
-
 # Gemini 4 Neon Documentary
+
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
 
 Guided, professionally edited documentary video pipeline in code: 3-category topic discovery (recent news, historical documentaries, and UFO documentaries), flexible duration selection (60 seconds to 20 minutes), complete story details plus a clean copy-paste voiceover script without beats, and full-potential 1080p MP4 rendering with continuous evidence-board camera work, mathematically anchored red annotations, vintage 2D silent-film inserts, and mixed SFX/music.
 

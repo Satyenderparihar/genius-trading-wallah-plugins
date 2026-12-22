@@ -3,10 +3,9 @@ name: mystery-documentary-skill
 description: Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube using a code-driven cinematic documentary visual engine with silent video-only generation, optional post-production voiceover, evidence-led storytelling, archival-style visuals, maps, timelines, recreations, and zero watermarks (Mystery Documentary skill). Use whenever the user pastes this skill, asks for mystery documentary ideas, wants to write a natural Hindi/Hinglish documentary narration script, plans an investigative series, or wants to render a documentary video. Works on both Gemini and Claude.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
-
-
 # Mystery Documentary Studio (v13 — Visual-Only Prompt Edition)
+
+> **🔧 Auto-Install Tools & Display Fonts (`font-installer`)**: Before running this skill on a new machine, check if `ffmpeg`, `ffprobe`, `node`, `yt-dlp`, `edge-tts`, `faster-whisper` (non-Android), `remotion`, and `~/.local/share/fonts/display-fonts` (`25` Hindi/English/Nepali fonts) are installed. If anything is missing, automatically run `bash ../font-installer/scripts/install.sh` (Linux/macOS/Termux) or `powershell -ExecutionPolicy Bypass -File ..\font-installer\scripts\install.ps1` (Windows) — no manual setup needed.
 
 A portable, studio-grade workflow for creating original, high-retention, YouTube monetization-safe **mystery documentaries** and multi-episode investigative series for Indian audiences. The DEFAULT visual direction is cinematic documentary storytelling: real-world locations, archival-style photographs and documents, evidence close-ups, maps, timelines, newspaper-style graphics, location diagrams, subtle 2D motion graphics, restrained reenactments, atmospheric establishing shots, and clear visual explanations. Keep facts, claims, dates, and uncertainty clearly distinguished; never invent evidence or present speculation as confirmed fact.
 
@@ -138,7 +137,6 @@ Do not force rapid cuts when viewers need time to read evidence. Keep important 
 3. **Under 3 Minutes:** Render the full silent 1080p MP4 in a single pass when supported.
 4. **Over 3 Minutes:** Render part-by-part (approximately 2-minute chunks or 60-90 second chapters), keeping typography, color grading, maps, and visual style consistent, then merge the silent parts.
 5. **Mandatory Pre-Delivery Visual QA:** Inspect at least 4 preview frames (location/context, evidence/document, map/timeline, and key finding/conclusion) to confirm: (a) documentary visual consistency, (b) readable labels and dates, (c) no fabricated or misleading evidence, (d) clear labeling of reconstructions, and (e) zero watermarks.
-
 
 ## Mandatory Video Generator Prompt Contract (Read Before Every Render)
 

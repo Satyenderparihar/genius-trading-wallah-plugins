@@ -1,5 +1,9 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.5.5 (2026-12-22)
+- Upgraded `font-installer` (`install.sh` + Windows `install.ps1`) to auto-install all tools (`FFmpeg`, `ffprobe`, `Node.js`, `Python`, `Git`, `yt-dlp`, `Faster-Whisper`, `edge-tts`, `auto-editor`, `HyperFrames`, `Remotion`, `GSAP`) and all 25 Display Fonts.
+- Added unified preflight auto-installer rule to `rules/AGENTS.md` and ALL 13 video-making skills (including `moneyprinter-turbo-shorts`, `growkaz-cutout-tales`, and `anil-digital-services`).
+
 ## v1.5.4 (2026-12-22)
 - Consolidated `anil-digital-services` into ONE complete zero-skip skill folder (full Step 1–6 Master Setup Prompt, all 14 Mode A & Mode B Remotion components + Audio/SFX wiring, `setup_workspace.py`, and `transcribe.py`).
 
