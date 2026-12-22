@@ -423,7 +423,7 @@
     },
     {
       "name": "video-tools-installer",
-      "description": "Installs core programmatic video creation tools (FFmpeg, HyperFrames, Remotion, GSAP, auto-editor, edge-tts, and Piper/Faster-Whisper on supported platforms). Use when the user asks to install or set up video production tools.",
+      "description": "Installs core programmatic video creation tools (FFmpeg, HyperFrames, Remotion, GSAP, auto-editor, edge-tts, and Piper/Faster-Whisper on supported platforms) plus curated Display Fonts (English, Hindi/Devanagari, Nepali) for crisp mobile and documentary typography. Use when the user asks to install or set up video production tools or display fonts.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-tools-installer/SKILL.md"
     },
