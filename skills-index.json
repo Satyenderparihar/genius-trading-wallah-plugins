@@ -1,5 +1,5 @@
 {
-  "total": 67,
+  "total": 74,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -140,10 +140,46 @@
       "path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything/SKILL.md"
     },
     {
+      "name": "viral-captions-and-ctas",
+      "description": "Write captions, on-screen text, hashtags, and CTAs for short-form video that earn saves and sends without tripping engagement-bait penalties. Use when someone asks for a viral caption, an instagram caption or tiktok caption or video caption, wants to fix a weak cta or call to action, asks about hashtag strategy and whether to add hashtags, wonders what the right pinned comment or comment seeding play is, or needs a gut check on whether their copy is engagement bait. Covers caption length sweet spots per platform, the first-line cutoff, on-screen text patterns for muted watching, native versus cross-posted copy, how hashtags actually work now, send-driving and save-driving CTAs, pinned comment tactics, and the anti-patterns that suppress reach. Pattern-based guidance grounded in how captions and CTAs tend to perform; it improves the odds, it does not guarantee virality.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-captions-and-ctas/SKILL.md"
+    },
+    {
+      "name": "viral-hooks",
+      "description": "Write and critique viral hooks for short-form video: the opening 1 to 3 seconds that decide whether anything else gets seen. Use this when you need a batch of hook ideas for a video, want to make a weak opening line stronger, are picking which hook archetype fits an idea, or want a critique of a draft hook against proven patterns. Covers the three-layer hook (visual, verbal, on-screen text), the named-creator frameworks (Kallaway, MrBeast, Hormozi, Brunson, Koe, Welsh, Bush, Galloway), scroll-stopping hook tactics, and the anti-patterns that tank first-three-seconds retention. Works across TikTok, Reels, and Shorts. Pattern-based guidance that improves the odds. It does not guarantee virality.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-hooks/SKILL.md"
+    },
+    {
       "name": "viral-idea-validator",
       "description": "Validate content or product ideas against real community signals and search demand.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "path": "youtube-plugin-genius-trading-wallah/skills/viral-idea-validator/SKILL.md"
+    },
+    {
+      "name": "viral-instagram-reels",
+      "description": "Plan, write, and diagnose Instagram Reels that earn cold-audience reach. Use whenever someone wants a reels script or reels hook for a specific Reel, is debugging why a Reel flopped, wants to know if a draft is worth testing with Trial Reels before going public, or needs a reels caption tuned for the post-hashtag instagram algorithm. Built around what Mosseri has publicly named as the signal hierarchy (watch time, sends per reach, likes per reach), the Trial Reels test-then-publish loop, the Original Content Guidelines and 30-day recovery window, the Edits app, and Reels Insights metrics (skip rate, share rate, followers from this post). Covers a Reels-specific reels strategy: send-driving CTAs, originality without watermarks, audio licensing by account type, captions as the primary SEO signal, and the anti-patterns that quietly cap distribution. Pattern-based guidance, not a virality promise.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-instagram-reels/SKILL.md"
+    },
+    {
+      "name": "viral-short-form",
+      "description": "Brainstorm and write high-retention short-form video and carousel content for TikTok, Reels, and YouTube Shorts. Use whenever someone wants viral hook ideas, a video script or outline, content concepts for a product or topic, or wants to critique and improve a draft hook or script. Works for any short-form format: talking head, demo, unboxing, before/after, tutorial, storytime, listicle, carousel, or meme. Produces several diverse hook options from proven patterns, structures scripts for retention (hook, escalation, payoff, CTA), and adapts to each platform. Pattern-based guidance grounded in how short-form tends to perform; it improves the odds, it does not guarantee virality.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form/SKILL.md"
+    },
+    {
+      "name": "viral-short-form-ideas",
+      "description": "Generate short-form video ideas at volume and stop the blank-page problem for good. Use whenever someone says they're stuck for ideas, asks for 20 TikTok ideas or Reels ideas or YouTube Shorts ideas for their niche, wants a content brainstorm, needs help building a content pillar system or content matrix, wants to turn one idea into 5 angles, asks what to post this week, or wants a real idea generator workflow instead of staring at a notes app. Runs the systems prolific creators actually use: pillars, mining (comments, Reddit, search autocomplete, competitor outliers), repurposing, evergreen vs trend balance. Pattern-based guidance grounded in how short-form ideation tends to work; never run out of ideas is the goal, virality is not promised.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form-ideas/SKILL.md"
+    },
+    {
+      "name": "voice-builder",
+      "description": "Build a personalised voice profile inside a Codex or Claude project from a short interview plus 3 to 5 sample pieces of writing. Works for any content format: LinkedIn posts, newsletters, essays, emails, blog posts, tweets, or any other published writing. Use this skill at the start of any project where the user wants the assistant to learn who they are and how they write before drafting new content. Trigger whenever the user says \\\"build my voice\\\", \\\"learn my voice\\\", \\\"set up my content system\\\", \\\"onboard me\\\", \\\"train on my writing\\\", \\\"train on my posts\\\", \\\"I want Claude to sound like me\\\", or drops a batch of writing samples into chat at the start of a project. Also trigger for first-time users who need a voice foundation before writing anything. Always produces two files (about-me.md and voice.md) saved into the project root.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/voice-builder/SKILL.md"
     },
     {
       "name": "youtube-ab-title-thumbnail-tester",
@@ -180,6 +216,12 @@
       "description": "Generates 60-second viral YouTube Shorts and Instagram Reel scripts with hooks, scene-by-scene visual prompts, and SEO metadata from any topic or video link. Use when creating Shorts, Reels, or short-form video scripts.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-reel-script-to-shorts/SKILL.md"
+    },
+    {
+      "name": "youtube-seo-optimizer",
+      "description": "Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or underperforming content.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-seo-optimizer/SKILL.md"
     },
     {
       "name": "youtube-viral-topic-title-seo-growth-engine",
