@@ -1,5 +1,8 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.5.0
+- Moved general writing skill `voice-builder` → `all-plugin-genius-trading-wallah`, fixed triple-escaped YAML quotes in 7 `skills/*.md` frontmatters, and removed redundant `.gitkeep` files.
+
 ## v1.4.0
 - Upgraded to AntiGem v3 standard (`manifest_version: 3`, `skills/*.md` native entries for all 26 skills with detail-file maps, synced `plugin.json` & `antigem-plugins.json`, and added bespoke SVG + 256×256 PNG icons).
 

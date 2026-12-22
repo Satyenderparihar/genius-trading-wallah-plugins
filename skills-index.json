@@ -18,20 +18,12 @@
       "path": "all-plugin-genius-trading-wallah/skills/email-and-application-creator-any-topic/SKILL.md"
     },
     {
-      "id": "pdf-ebook-cover-generator",
-      "name": "pdf-ebook-cover-generator",
-      "description": "Generates high-converting ebook/PDF cover designs and 3D mockup prompts from a book title, subtitle, and niche. Use whenever the user asks to \\\"make an ebook cover\\\", \\\"design a PDF cover\\\", or \\\"create a book cover\\\".",
+      "id": "voice-builder",
+      "name": "voice-builder",
+      "description": "Build a personalised voice profile inside a Codex or Claude project from a short interview plus 3 to 5 sample pieces of writing. Works for any content format: LinkedIn posts, newsletters, essays, emails, blog posts, tweets, or any other published writing. Use this skill at the start of any project where the user wants the assistant to learn who they are and how they write before drafting new content. Trigger whenever the user says \\\"build my voice\\\", \\\"learn my voice\\\", \\\"set up my content system\\\", \\\"onboard me\\\", \\\"train on my writing\\\", \\\"train on my posts\\\", \\\"I want Claude to sound like me\\\", or drops a batch of writing samples into chat at the start of a project. Also trigger for first-time users who need a voice foundation before writing anything. Always produces two files (about-me.md and voice.md) saved into the project root.",
       "plugin": "all-plugin-genius-trading-wallah",
-      "antigem_path": "all-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator.md",
-      "path": "all-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator/SKILL.md"
-    },
-    {
-      "id": "prompt-to-mini-app-builder",
-      "name": "prompt-to-mini-app-builder",
-      "description": "Builds offline-first, single-file HTML/CSS/JS mini web apps and interactive tools from a 1-line idea. Use when creating calculators, trackers, converters, dashboards, or quick UI tools.",
-      "plugin": "all-plugin-genius-trading-wallah",
-      "antigem_path": "all-plugin-genius-trading-wallah/skills/prompt-to-mini-app-builder.md",
-      "path": "all-plugin-genius-trading-wallah/skills/prompt-to-mini-app-builder/SKILL.md"
+      "antigem_path": "all-plugin-genius-trading-wallah/skills/voice-builder.md",
+      "path": "all-plugin-genius-trading-wallah/skills/voice-builder/SKILL.md"
     },
     {
       "id": "disk-space-analyzer",
@@ -48,6 +40,14 @@
       "plugin": "android-plugin-genius-trading-wallah",
       "antigem_path": "android-plugin-genius-trading-wallah/skills/download-folder-auto-sorter.md",
       "path": "android-plugin-genius-trading-wallah/skills/download-folder-auto-sorter/SKILL.md"
+    },
+    {
+      "id": "prompt-to-mini-app-builder",
+      "name": "prompt-to-mini-app-builder",
+      "description": "Builds offline-first, single-file HTML/CSS/JS mini web apps and interactive tools from a 1-line idea. Use when creating calculators, trackers, converters, dashboards, or quick UI tools.",
+      "plugin": "android-plugin-genius-trading-wallah",
+      "antigem_path": "android-plugin-genius-trading-wallah/skills/prompt-to-mini-app-builder.md",
+      "path": "android-plugin-genius-trading-wallah/skills/prompt-to-mini-app-builder/SKILL.md"
     },
     {
       "id": "duplicate-file-finder-any-device",
@@ -148,7 +148,7 @@
     {
       "id": "canva-plugin",
       "name": "canva-plugin",
-      "description": "Alias launcher for Canva Plugin — displays all 7 Genius Trading Wallah Canva skills and opens the 1-click selection popup whenever the user types /canva-plugin.",
+      "description": "Alias launcher for Canva Plugin — displays all 10 Genius Trading Wallah Canva skills and opens the 1-click selection popup whenever the user types /canva-plugin.",
       "plugin": "canva-plugin-genius-trading-wallah",
       "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-plugin.md",
       "path": "canva-plugin-genius-trading-wallah/skills/canva-plugin/SKILL.md"
@@ -172,7 +172,7 @@
     {
       "id": "claude-youtube",
       "name": "claude-youtube",
-      "description": "The ultimate YouTube creator skill. Covers channel audits, video SEO, retention-engineered scripts, hook writing, thumbnail briefs, content strategy, content calendars, Shorts optimisation, analytics interpretation, monetisation planning, competitor research, cross-platform repurposing, upload metadata packages, and data-driven video idea generation. Triggers on: \\\\\\\"youtube\\\\\\\", \\\\\\\"channel\\\\\\\", \\\\\\\"video\\\\\\\", \\\\\\\"views\\\\\\\", \\\\\\\"subscribers\\\\\\\", \\\\\\\"watch time\\\\\\\", \\\\\\\"shorts\\\\\\\", \\\\\\\"thumbnail\\\\\\\", \\\\\\\"CTR\\\\\\\", \\\\\\\"retention\\\\\\\", \\\\\\\"monetize\\\\\\\", \\\\\\\"script\\\\\\\", \\\\\\\"hook\\\\\\\", \\\\\\\"upload\\\\\\\", \\\\\\\"youtube audit\\\\\\\", \\\\\\\"video ideas\\\\\\\", \\\\\\\"content calendar\\\\\\\", \\\\\\\"competitor analysis\\\\\\\", \\\\\\\"repurpose video\\\\\\\", \\\\\\\"youtube seo\\\\\\\", \\\\\\\"youtube strategy\\\\\\\", \\\\\\\"youtube analytics\\\\\\\".",
+      "description": "The ultimate YouTube creator skill. Covers channel audits, video SEO, retention-engineered scripts, hook writing, thumbnail briefs, content strategy, content calendars, Shorts optimisation, analytics interpretation, monetisation planning, competitor research, cross-platform repurposing, upload metadata packages, and data-driven video idea generation. Triggers on: \\\"youtube\\\", \\\"channel\\\", \\\"video\\\", \\\"views\\\", \\\"subscribers\\\", \\\"watch time\\\", \\\"shorts\\\", \\\"thumbnail\\\", \\\"CTR\\\", \\\"retention\\\", \\\"monetize\\\", \\\"script\\\", \\\"hook\\\", \\\"upload\\\", \\\"youtube audit\\\", \\\"video ideas\\\", \\\"content calendar\\\", \\\"competitor analysis\\\", \\\"repurpose video\\\", \\\"youtube seo\\\", \\\"youtube strategy\\\", \\\"youtube analytics\\\".",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/claude-youtube.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/claude-youtube/SKILL.md"
@@ -240,14 +240,6 @@
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/viral-short-form/SKILL.md"
-    },
-    {
-      "id": "voice-builder",
-      "name": "voice-builder",
-      "description": "Build a personalised voice profile inside a Codex or Claude project from a short interview plus 3 to 5 sample pieces of writing. Works for any content format: LinkedIn posts, newsletters, essays, emails, blog posts, tweets, or any other published writing. Use this skill at the start of any project where the user wants the assistant to learn who they are and how they write before drafting new content. Trigger whenever the user says \\\\\\\"build my voice\\\\\\\", \\\\\\\"learn my voice\\\\\\\", \\\\\\\"set up my content system\\\\\\\", \\\\\\\"onboard me\\\\\\\", \\\\\\\"train on my writing\\\\\\\", \\\\\\\"train on my posts\\\\\\\", \\\\\\\"I want Claude to sound like me\\\\\\\", or drops a batch of writing samples into chat at the start of a project. Also trigger for first-time users who need a voice foundation before writing anything. Always produces two files (about-me.md and voice.md) saved into the project root.",
-      "plugin": "youtube-plugin-genius-trading-wallah",
-      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/voice-builder.md",
-      "path": "youtube-plugin-genius-trading-wallah/skills/voice-builder/SKILL.md"
     },
     {
       "id": "youtube-ab-title-thumbnail-tester",
@@ -324,7 +316,7 @@
     {
       "id": "yt-chapters",
       "name": "yt-chapters",
-      "description": "Write YouTube chapters from a transcript, validated against YouTube's own rules so they actually render. Use for \\\\\\\"add chapters\\\\\\\", \\\\\\\"timestamps\\\\\\\", \\\\\\\"break this video into sections\\\\\\\".",
+      "description": "Write YouTube chapters from a transcript, validated against YouTube's own rules so they actually render. Use for \\\"add chapters\\\", \\\"timestamps\\\", \\\"break this video into sections\\\".",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-chapters.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/yt-chapters/SKILL.md"
@@ -340,7 +332,7 @@
     {
       "id": "yt-edit",
       "name": "yt-edit",
-      "description": "Turn a raw recording's transcript into an edit decision list - dead air, filler cues and retakes, with timecodes. Use for \\\\\\\"edit this\\\\\\\", \\\\\\\"cut the dead space\\\\\\\", \\\\\\\"tighten this video\\\\\\\", \\\\\\\"I rambled\\\\\\\", or any request to shorten footage from a transcript.",
+      "description": "Turn a raw recording's transcript into an edit decision list - dead air, filler cues and retakes, with timecodes. Use for \\\"edit this\\\", \\\"cut the dead space\\\", \\\"tighten this video\\\", \\\"I rambled\\\", or any request to shorten footage from a transcript.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-edit.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/yt-edit/SKILL.md"
@@ -348,7 +340,7 @@
     {
       "id": "yt-package",
       "name": "yt-package",
-      "description": "Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for \\\\\\\"title ideas\\\\\\\", \\\\\\\"what should I call this\\\\\\\", \\\\\\\"thumbnail text\\\\\\\", \\\\\\\"my CTR is bad\\\\\\\", packaging, or any request to rename or repackage an existing video.",
+      "description": "Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for \\\"title ideas\\\", \\\"what should I call this\\\", \\\"thumbnail text\\\", \\\"my CTR is bad\\\", packaging, or any request to rename or repackage an existing video.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-package.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/yt-package/SKILL.md"
@@ -356,7 +348,7 @@
     {
       "id": "yt-retention",
       "name": "yt-retention",
-      "description": "Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for \\\\\\\"why do people stop watching\\\\\\\", \\\\\\\"my retention is bad\\\\\\\", a pasted retention chart or CSV, or \\\\\\\"fix my pacing\\\\\\\".",
+      "description": "Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for \\\"why do people stop watching\\\", \\\"my retention is bad\\\", a pasted retention chart or CSV, or \\\"fix my pacing\\\".",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-retention.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/yt-retention/SKILL.md"
@@ -364,7 +356,7 @@
     {
       "id": "yt-script",
       "name": "yt-script",
-      "description": "Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, \\\\\\\"what should I say\\\\\\\", \\\\\\\"write my next video\\\\\\\", or is about to record and does not have the first fifteen seconds yet.",
+      "description": "Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, \\\"what should I say\\\", \\\"write my next video\\\", or is about to record and does not have the first fifteen seconds yet.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-script.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/yt-script/SKILL.md"
@@ -372,7 +364,7 @@
     {
       "id": "yt-viral",
       "name": "yt-viral",
-      "description": "Find what is actually working in the user's niche on YouTube and rank it by how far each video beat its own channel, then name the formula. Use for \\\\\\\"what's working right now\\\\\\\", \\\\\\\"find viral videos in my niche\\\\\\\", \\\\\\\"why did this blow up\\\\\\\", competitor research, or a swipe file.",
+      "description": "Find what is actually working in the user's niche on YouTube and rank it by how far each video beat its own channel, then name the formula. Use for \\\"what's working right now\\\", \\\"find viral videos in my niche\\\", \\\"why did this blow up\\\", competitor research, or a swipe file.",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/yt-viral.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/yt-viral/SKILL.md"
@@ -400,14 +392,6 @@
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut.md",
       "path": "video-editors-plugin-genius-trading-wallah/skills/auto-silence-jumpcut/SKILL.md"
-    },
-    {
-      "id": "thumbnail-director",
-      "name": "thumbnail-director",
-      "description": "Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths, type hierarchy, face/hook treatment, and A/B variants. Use when the user asks for a thumbnail, cover image, video preview, or help making their thumbnails get more clicks.",
-      "plugin": "video-editors-plugin-genius-trading-wallah",
-      "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/thumbnail-director.md",
-      "path": "video-editors-plugin-genius-trading-wallah/skills/thumbnail-director/SKILL.md"
     },
     {
       "id": "video-compressor-optimizer",
@@ -602,12 +586,28 @@
       "path": "image-making-plugin-genius-trading-wallah/skills/img-to-script/SKILL.md"
     },
     {
+      "id": "pdf-ebook-cover-generator",
+      "name": "pdf-ebook-cover-generator",
+      "description": "Generates high-converting ebook/PDF cover designs and 3D mockup prompts from a book title, subtitle, and niche. Use whenever the user asks to \\\"make an ebook cover\\\", \\\"design a PDF cover\\\", or \\\"create a book cover\\\".",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator/SKILL.md"
+    },
+    {
       "id": "poster-maker",
       "name": "poster-maker",
       "description": "High-Tech Universal AI Poster Studio skill for creating every type of poster (चुनाव/नेता, कॉलेज/इवेंट, भीम जयंती/महापुरुष, श्रद्धांजलि/पुण्यतिथि, जन्मदिन/सालगिरह, त्योहार/शुभकामनाएँ, बिज़नेस/कोचिंग/ऑफर, मोटिवेशनल, और यूट्यूब थंबनेल/रील कवर) with smart popup options, strict facial consistency, and pro-grade typography.",
       "plugin": "image-making-plugin-genius-trading-wallah",
       "antigem_path": "image-making-plugin-genius-trading-wallah/skills/poster-maker.md",
       "path": "image-making-plugin-genius-trading-wallah/skills/poster-maker/SKILL.md"
+    },
+    {
+      "id": "thumbnail-director",
+      "name": "thumbnail-director",
+      "description": "Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths, type hierarchy, face/hook treatment, and A/B variants. Use when the user asks for a thumbnail, cover image, video preview, or help making their thumbnails get more clicks.",
+      "plugin": "image-making-plugin-genius-trading-wallah",
+      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director.md",
+      "path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director/SKILL.md"
     },
     {
       "id": "plu",
@@ -652,7 +652,7 @@
     {
       "id": "skill-creator-plugin",
       "name": "skill-creator-plugin",
-      "description": "Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 4 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.",
+      "description": "Alias launcher for Skill & Plugin Creator, Repair & Installer — displays all 11 Genius Trading Wallah skills and opens the interactive selection popup whenever the user types /skill-creator-plugin, /skill-creator-repair-installer-plugin, or /skill-plugin-creator-repair-installer-plugin.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin.md",
       "path": "skill-creator-repair-installer-plugin/skills/skill-creator-plugin/SKILL.md"

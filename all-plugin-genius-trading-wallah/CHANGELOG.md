@@ -1,5 +1,8 @@
 # Changelog — all-plugin-genius-trading-wallah
 
+## v1.4.0
+- Re-categorized skills cleanly: moved `pdf-ebook-cover-generator` → `image-making-plugin-genius-trading-wallah`, moved `prompt-to-mini-app-builder` → `android-plugin-genius-trading-wallah`, and moved `voice-builder` here from `youtube-plugin-genius-trading-wallah`. Removed redundant `.gitkeep` files.
+
 ## v1.3.0
 - Upgraded to AntiGem v3 standard (`manifest_version: 3`, `skills/*.md` native entries for all 4 skills, synced `plugin.json` & `antigem-plugins.json`, fixed UTF-8 mojibake in description, and added bespoke SVG + 256×256 PNG icons).
 

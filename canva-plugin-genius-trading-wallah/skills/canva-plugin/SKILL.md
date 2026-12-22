@@ -1,6 +1,6 @@
 ---
 name: canva-plugin
-description: Alias launcher for Canva Plugin — displays all 7 Genius Trading Wallah Canva skills and opens the 1-click selection popup whenever the user types /canva-plugin.
+description: Alias launcher for Canva Plugin — displays all 10 Genius Trading Wallah Canva skills and opens the 1-click selection popup whenever the user types /canva-plugin.
 ---
 
 # 🎨 Canva Plugin — Genius Trading Wallah (`/canva-plugin`)

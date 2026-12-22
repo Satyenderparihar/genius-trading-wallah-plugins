@@ -52,6 +52,8 @@ def check_frontmatter(path: Path, errors: list[str]) -> None:
         errors.append(f"Generic stub description in {path.relative_to(ROOT)}")
     if re.match(r"^---\n.*?\n---\s*\n\ufeff?---\n", text, re.S):
         errors.append(f"Duplicate YAML frontmatter in {path.relative_to(ROOT)}")
+    if r'\\\"' in fm:
+        errors.append(f"Double-escaped quotes in frontmatter of {path.relative_to(ROOT)}")
 
 
 def main() -> int:
@@ -141,6 +143,10 @@ def main() -> int:
             cpj = json.loads(cpj_path.read_text(encoding="utf-8"))
             if cpj.get("version") != ver:
                 errors.append(f"{rel}/.claude-plugin/plugin.json: version {cpj.get('version')} != manifest {ver}")
+
+        # Disallow stray SKILL.md at plugin root
+        if (pdir / "SKILL.md").exists():
+            errors.append(f"{rel}: stray root SKILL.md outside skills/")
 
         # Skills validation (AntiGem requires skills/<name>.md directly inside skills/)
         sdir = pdir / "skills"

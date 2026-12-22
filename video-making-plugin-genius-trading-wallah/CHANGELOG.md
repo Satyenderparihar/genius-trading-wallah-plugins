@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.6.1
+- Cleanup pass: verified all 16 skills belong to video making/animation and removed redundant `.gitkeep` files.
+
 ## v1.6.0
 - Upgraded to AntiGem v3 standard (`skills/*.md` native entries for all 16 skills with detail-file maps, removed stray `__pycache__/*.pyc`, updated accurate skill count & description, synced `plugin.json` & `antigem-plugins.json`, and refreshed 256×256 PNG icon).
 

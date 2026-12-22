@@ -1,5 +1,8 @@
 # Changelog — image-making-plugin-genius-trading-wallah
 
+## v1.2.0
+- Re-categorized related visual design skills here: moved `pdf-ebook-cover-generator` (from `all-plugin-genius-trading-wallah`) and `thumbnail-director` (from `video-editors-plugin-genius-trading-wallah`). Removed redundant `.gitkeep` files.
+
 ## v1.1.0
 - Upgraded to AntiGem v3 standard (`manifest_version: 3`, `skills/*.md` native entries for all 3 skills, synced `plugin.json` & `antigem-plugins.json`, and added bespoke SVG + 256×256 PNG icons).
 

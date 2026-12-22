@@ -1,9 +1,9 @@
 {
   "id": "image-making-plugin-genius-trading-wallah",
   "name": "image-making-plugin-genius-trading-wallah",
-  "displayName": "GTW · Image, Poster & Thumbnail Studio",
-  "version": "1.1.0",
-  "description": "3 AI image & visual direction skills by Genius Trading Wallah: image-making launcher, img-to-script visual prompt extractor, and high-converting poster/thumbnail maker.",
+  "displayName": "GTW · Image, Poster, Cover & Thumbnail Studio",
+  "version": "1.2.0",
+  "description": "5 AI image & visual design skills by Genius Trading Wallah: image-making launcher, img-to-script prompt extractor, universal poster maker, PDF/ebook cover & 3D mockup generator, and programmatic high-CTR YouTube thumbnail director.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/image-making-plugin-genius-trading-wallah",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
@@ -11,7 +11,9 @@
   "skills": [
     "skills/image-making",
     "skills/img-to-script",
-    "skills/poster-maker"
+    "skills/pdf-ebook-cover-generator",
+    "skills/poster-maker",
+    "skills/thumbnail-director"
   ],
   "suggestedPrompts": [
     "/image-making — Show all image making skills and pick one to start",
