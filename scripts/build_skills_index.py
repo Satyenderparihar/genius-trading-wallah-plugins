@@ -3,7 +3,7 @@ from pathlib import Path
 
 
 def parse_frontmatter(text: str) -> dict[str, str]:
-    lines = text.splitlines()
+    lines = text.lstrip("\ufeff").splitlines()
     if not lines or lines[0].strip() != "---":
         return {}
     meta: dict[str, str] = {}
@@ -22,13 +22,16 @@ def main() -> None:
     skills = []
     for p in idx["plugins"]:
         pdir = root / p["path"]
-        for sk in sorted((pdir / "skills").glob("*/SKILL.md")):
-            fm = parse_frontmatter(sk.read_text(encoding="utf-8", errors="replace"))
+        for md in sorted((pdir / "skills").glob("*.md")):
+            fm = parse_frontmatter(md.read_text(encoding="utf-8", errors="replace"))
+            sname = md.stem
             skills.append({
-                "name": fm.get("name", sk.parent.name),
+                "id": sname,
+                "name": fm.get("name", sname),
                 "description": fm.get("description", ""),
                 "plugin": p["path"],
-                "path": f"{p['path']}/skills/{sk.parent.name}/SKILL.md",
+                "antigem_path": f"{p['path']}/skills/{sname}.md",
+                "path": f"{p['path']}/skills/{sname}/SKILL.md",
             })
     out = root / "skills-index.json"
     out.write_text(json.dumps({"total": len(skills), "skills": skills}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

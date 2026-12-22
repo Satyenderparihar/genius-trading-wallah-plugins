@@ -1,27 +1,33 @@
 # youtube-plugin-genius-trading-wallah — Examples & References
 
-## Included Skills (20)
+## Included Skills (26)
 
-- `claude-youtube`
-- `last30days-trend-scanner`
-- `video-link-to-notes-everything`
-- `viral-captions-and-ctas`
-- `viral-hooks`
-- `viral-idea-validator`
-- `viral-instagram-reels`
-- `viral-short-form`
-- `viral-short-form-ideas`
-- `voice-builder`
-- `youtube-ab-title-thumbnail-tester`
-- `youtube-chapters-timestamps`
-- `youtube-comment-sentiment-bot`
-- `youtube-community-poll-engine`
-- `youtube-competitor-spy`
-- `youtube-reel-script-to-shorts`
-- `youtube-seo-optimizer`
-- `youtube-transcript-extractor`
-- `youtube-viral-topic-title-seo-growth-engine`
-- `yt-dlp-research-toolkit`
+- `claude-youtube` (`skills/claude-youtube.md`)
+- `last30days-trend-scanner` (`skills/last30days-trend-scanner.md`)
+- `video-link-to-notes-everything` (`skills/video-link-to-notes-everything.md`)
+- `viral-captions-and-ctas` (`skills/viral-captions-and-ctas.md`)
+- `viral-hooks` (`skills/viral-hooks.md`)
+- `viral-idea-validator` (`skills/viral-idea-validator.md`)
+- `viral-instagram-reels` (`skills/viral-instagram-reels.md`)
+- `viral-short-form` (`skills/viral-short-form.md`)
+- `viral-short-form-ideas` (`skills/viral-short-form-ideas.md`)
+- `voice-builder` (`skills/voice-builder.md`)
+- `youtube-ab-title-thumbnail-tester` (`skills/youtube-ab-title-thumbnail-tester.md`)
+- `youtube-chapters-timestamps` (`skills/youtube-chapters-timestamps.md`)
+- `youtube-comment-sentiment-bot` (`skills/youtube-comment-sentiment-bot.md`)
+- `youtube-community-poll-engine` (`skills/youtube-community-poll-engine.md`)
+- `youtube-competitor-spy` (`skills/youtube-competitor-spy.md`)
+- `youtube-reel-script-to-shorts` (`skills/youtube-reel-script-to-shorts.md`)
+- `youtube-seo-optimizer` (`skills/youtube-seo-optimizer.md`)
+- `youtube-transcript-extractor` (`skills/youtube-transcript-extractor.md`)
+- `youtube-viral-topic-title-seo-growth-engine` (`skills/youtube-viral-topic-title-seo-growth-engine.md`)
+- `yt-chapters` (`skills/yt-chapters.md`)
+- `yt-dlp-research-toolkit` (`skills/yt-dlp-research-toolkit.md`)
+- `yt-edit` (`skills/yt-edit.md`)
+- `yt-package` (`skills/yt-package.md`)
+- `yt-retention` (`skills/yt-retention.md`)
+- `yt-script` (`skills/yt-script.md`)
+- `yt-viral` (`skills/yt-viral.md`)
 
 ## Copy-Paste Examples
 - **Prompt**: Give me 10 viral YouTube titles for AI agents

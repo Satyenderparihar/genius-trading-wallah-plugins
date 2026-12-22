@@ -25,56 +25,12 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Reconcile antigem-plugins.json with live folders & sync README
+      - name: Sync versions, skills index, and README
         run: |
-          python - <<'PY'
-          import json, re
-          from pathlib import Path
-
-          root = Path(".")
-          idx_path = root / "antigem-plugins.json"
-          idx = json.loads(idx_path.read_text(encoding="utf-8"))
-
-          live_dirs = {
-              p.parent.name: p.parent
-              for p in sorted(root.glob("*-plugin*/manifest.json"))
-          }
-
-          # Keep existing entries whose folders still exist
-          kept = [p for p in idx.get("plugins", []) if p.get("path") in live_dirs]
-          seen = {p["path"] for p in kept}
-
-          # Auto-add any newly created plugin folder not yet in antigem-plugins.json
-          for name, pdir in sorted(live_dirs.items()):
-              if name not in seen:
-                  m = json.loads((pdir / "manifest.json").read_text(encoding="utf-8"))
-                  kept.append({
-                      "path": name,
-                      "description": m.get("description", f"{name} plugin for AntiGem"),
-                      "name": m.get("name", name),
-                      "id": m.get("id", name),
-                      "version": m.get("version", "1.0.0"),
-                      "icon": m.get("icon", "icon.png"),
-                      "category": "tools",
-                      "tags": [],
-                  })
-
-          idx["plugins"] = kept
-          idx_path.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
-          readme_path = root / "README.md"
-          readme = readme_path.read_text(encoding="utf-8")
-          readme = re.sub(
-              r"(## Included Plugins )\(\d+\)",
-              rf"\1({len(kept)})",
-              readme,
-          )
-          readme_path.write_text(readme, encoding="utf-8")
-          print(f"Reconciled {len(kept)} live plugins.")
-          PY
-          python scripts/sync_versions.py
-          python scripts/update_readme.py
-          python scripts/build_skills_index.py
+          python3 scripts/sync_versions.py
+          python3 scripts/build_skills_index.py
+          python3 scripts/update_readme.py
+          python3 scripts/validate_plugins.py
 
       - name: Commit & push if changed
         run: |

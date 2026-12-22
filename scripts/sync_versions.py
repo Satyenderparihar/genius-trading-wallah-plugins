@@ -15,6 +15,7 @@ def main() -> None:
         pdir = root / p["path"]
         m_path = pdir / "manifest.json"
         pj_path = pdir / "plugin.json"
+        cpj_path = pdir / ".claude-plugin" / "plugin.json"
 
         manifest = json.loads(m_path.read_text(encoding="utf-8"))
         target_ver = bump_ver or manifest["version"]
@@ -26,11 +27,21 @@ def main() -> None:
 
         if pj_path.exists():
             pj = json.loads(pj_path.read_text(encoding="utf-8"))
-            if pj.get("version") != target_ver:
+            if pj.get("version") != target_ver or pj.get("description") != manifest.get("description"):
                 pj["version"] = target_ver
+                pj["description"] = manifest.get("description", pj.get("description", ""))
                 pj_path.write_text(json.dumps(pj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
+        if cpj_path.exists():
+            cpj = json.loads(cpj_path.read_text(encoding="utf-8"))
+            if cpj.get("version") != target_ver:
+                cpj["version"] = target_ver
+                cpj_path.write_text(json.dumps(cpj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
         p["version"] = target_ver
+        p["name"] = manifest.get("name", p.get("name", p["path"]))
+        p["description"] = manifest.get("description", p.get("description", ""))
+        p["icon"] = manifest.get("icon", p.get("icon", "icon.svg"))
 
     idx_path.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Synced {len(idx['plugins'])} plugins (version updates: {updated}).")

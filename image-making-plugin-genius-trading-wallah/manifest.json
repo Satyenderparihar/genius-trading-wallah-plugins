@@ -1,7 +1,22 @@
 {
-  "description": "Autonomous Poster, Thumbnail & AI Image Direction Skills (img-to-script, poster-maker) by Genius Trading Wallah.",
-  "name": "image-making-plugin-genius-trading-wallah",
+  "manifest_version": 3,
   "id": "image-making-plugin-genius-trading-wallah",
-  "version": "1.0.0",
-  "icon": "icon.png"
+  "name": "GTW · Image, Poster & Thumbnail Studio",
+  "version": "1.1.0",
+  "description": "3 AI image & visual direction skills by Genius Trading Wallah: image-making launcher, img-to-script visual prompt extractor, and high-converting poster/thumbnail maker.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "image-making",
+    "poster-maker",
+    "img-to-script",
+    "thumbnail",
+    "ai-art",
+    "genius-trading-wallah"
+  ]
 }

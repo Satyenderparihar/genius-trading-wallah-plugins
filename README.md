@@ -1,42 +1,42 @@
-# Genius Trading Wallah — Official AntiGem Plugin Repository
+# Genius Trading Wallah — AntiGem Plugin Repository
 
 [![Validate AntiGem Plugins](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml)
 
-Add this single repository in **AntiGem → Settings → Custom AntiGem Plugins → Repositories**:
+Add this repository in **AntiGem → Settings → Custom AntiGem Plugins → Repositories**:
 
-```
+```text
 Satyenderparihar/genius-trading-wallah-plugins
 ```
 
-## Included Plugins (9)
+All **9 plugins** and **87 skills** follow the official AntiGem v3 specification (`manifest_version: 3`, `skills/<name>.md` native entry points, bespoke SVG + 256×256 PNG icons) **while keeping full `skills/<name>/SKILL.md` compatibility** for Claude Code and Antigravity.
 
-| Plugin ID | Version | Skills | Description |
-| :--- | :--- | :--- | :--- |
-| **all-plugin-genius-trading-wallah** | v1.2.0 | 3 | All Plugin Genius Trading Wallah Ã¢â‚¬â€ AI Token Saved With Headroom, PDF Ebook Cover Generator, Email & Application Creator & Genius Trading Wallah Skills |
-| **android-plugin-genius-trading-wallah** | v1.0.0 | 4 | Build fast, zero-dependency, single-file, mobile-friendly HTML5/CSS/JS mini web tools (calculators, converters, trackers, dashboards) that work offline on Android mobile and desktop browsers. |
-| **pc-plugin-genius-trading-wallah** | v1.1.0 | 5 | pc-plugin-genius-trading-wallah plugin for AntiGem |
-| **canva-plugin-genius-trading-wallah** | v1.0.0 | 10 | Canva Design, Brand Check, Bulk Create, CLI, Feedback & Social Media Resize Skills by Genius Trading Wallah. |
-| **youtube-plugin-genius-trading-wallah** | v1.0.0 | 3 | Universal Video (YouTube, Instagram, Facebook, X, TikTok, Google Drive & Local Files) to Zero-Skip Markdown Guide Skill by Genius Trading Wallah. |
-| **video-editors-plugin-genius-trading-wallah** | v1.1.0 | 8 | 5 skills (including /video-editors launcher + 4 autonomous video editing skills: video-editor-with-genius-trading-wallah, thumbnail-director, video-editor-motion-graphics, voiceover-master) from Satyenderparihar/video-editors-plugin-genius-trading-wallah. |
-| **video-making-plugin-genius-trading-wallah** | v1.3.2 | 7 | 13 skills (/video-making launcher + 12 video making and animation skills) from Satyenderparihar/video-making-skills. |
-| **image-making-plugin-genius-trading-wallah** | v1.0.0 | 3 | Autonomous Poster, Thumbnail & AI Image Direction Skills (img-to-script, poster-maker) by Genius Trading Wallah. |
-| **skill-creator-repair-installer-plugin** | v1.0.0 | 7 | All-in-one Skill & Plugin Creator, Installer, and Repair Toolkit by Genius Trading Wallah. Create, validate, repair, package, and install Antigravity skills and plugins in 1 click. |
+## Included Plugins (9 Plugins · 87 Skills)
 
-## Maintenance
-- Run `python scripts/sync_versions.py` to sync `manifest.json` versions into `antigem-plugins.json`.
+| Icon | Plugin | Version | Skills | Description |
+| :---: | :--- | :---: | :---: | :--- |
+| <img src="all-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="all-plugin-genius-trading-wallah" /> | [**GTW · All-in-One Utility Pack**](all-plugin-genius-trading-wallah/) (`all-plugin-genius-trading-wallah`) | `v1.3.0` | 4 | 4 utility skills by Genius Trading Wallah: AI token compression with Headroom, bilingual (English + Hindi) email & official application drafter, PDF/ebook cover & 3D mockup generator, and single-file offline-first mini web app builder. |
+| <img src="android-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="android-plugin-genius-trading-wallah" /> | [**GTW · Android Storage & File Toolkit**](android-plugin-genius-trading-wallah/) (`android-plugin-genius-trading-wallah`) | `v1.1.0` | 2 | 2 Android & cross-device storage skills by Genius Trading Wallah: Disk Space Analyzer (largest folders/files across mobile & PC drives) and Download Folder Auto-Sorter (safe emoji-folder organization without deleting any files). |
+| <img src="pc-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="pc-plugin-genius-trading-wallah" /> | [**GTW · PC Optimizer & Duplicate Finder**](pc-plugin-genius-trading-wallah/) (`pc-plugin-genius-trading-wallah`) | `v1.2.0` | 5 | 5 PC & cross-device maintenance skills by Genius Trading Wallah: 3-stage SHA-256 duplicate file finder (any device), disk cleaner, RAM booster, system updater, and all-in-one PC Optimizer master launcher. |
+| <img src="canva-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="canva-plugin-genius-trading-wallah" /> | [**GTW · Canva Design & Brand Studio**](canva-plugin-genius-trading-wallah/) (`canva-plugin-genius-trading-wallah`) | `v1.1.0` | 10 | 10 Canva skills by Genius Trading Wallah: brand compliance check, CSV bulk create, bulk quote maker, Canva CLI workflows, design editing, design feedback & implementation, and multi-platform social media resizing. |
+| <img src="youtube-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="youtube-plugin-genius-trading-wallah" /> | [**GTW · YouTube Growth & Video-to-Notes**](youtube-plugin-genius-trading-wallah/) (`youtube-plugin-genius-trading-wallah`) | `v1.4.0` | 26 | 26 YouTube & short-form creator skills by Genius Trading Wallah: universal video-to-notes guide, SEO optimizer, viral hooks & scripts, competitor spy, A/B title/thumbnail tester, retention/chapters/edit CLI tools, yt-dlp research, and Reels/Shorts engines. |
+| <img src="video-editors-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="video-editors-plugin-genius-trading-wallah" /> | [**GTW · Video Editors & Post-Production**](video-editors-plugin-genius-trading-wallah/) (`video-editors-plugin-genius-trading-wallah`) | `v1.3.0` | 10 | 10 autonomous video editing skills by Genius Trading Wallah: end-to-end raw video editor, AI Shorts clipper, auto silence jump-cut, viral captions burner, audio loudness ducking, voiceover master, thumbnail director, video compressor, universal downloader, and watermark cleaner. |
+| <img src="video-making-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="video-making-plugin-genius-trading-wallah" /> | [**GTW · Video Making & Animation Studio**](video-making-plugin-genius-trading-wallah/) (`video-making-plugin-genius-trading-wallah`) | `v1.6.0` | 16 | 16 video making & animation skills by Genius Trading Wallah: 2D documentary & horror animation, Hindi historical documentary, shadow puppet theatre, evidence board doc, cutout tales, 3D/story shorts, money explainer reels, MoneyPrinter turbo shorts, hybrid tech edits, and unified 25-font + tools auto-installer. |
+| <img src="image-making-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="image-making-plugin-genius-trading-wallah" /> | [**GTW · Image, Poster & Thumbnail Studio**](image-making-plugin-genius-trading-wallah/) (`image-making-plugin-genius-trading-wallah`) | `v1.1.0` | 3 | 3 AI image & visual direction skills by Genius Trading Wallah: image-making launcher, img-to-script visual prompt extractor, and high-converting poster/thumbnail maker. |
+| <img src="skill-creator-repair-installer-plugin/icon.svg" width="28" height="28" alt="skill-creator-repair-installer-plugin" /> | [**GTW · Skill & Plugin Creator Toolkit**](skill-creator-repair-installer-plugin/) (`skill-creator-repair-installer-plugin`) | `v1.1.0` | 11 | 11 developer toolkit skills by Genius Trading Wallah: create, auto-generate, validate, repair, deduplicate, convert to MCP, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins. |
 
-<!-- PLUGIN_MATRIX_START -->
-## 📦 Installed Plugins Matrix
+## Dual Compatibility Layout
 
-| Plugin | Version | Skills | Path |
-| :--- | :---: | :---: | :--- |
-| **all-plugin-genius-trading-wallah** | `v1.2.0` | 4 | `all-plugin-genius-trading-wallah` |
-| **android-plugin-genius-trading-wallah** | `v1.0.0` | 2 | `android-plugin-genius-trading-wallah` |
-| **pc-plugin-genius-trading-wallah** | `v1.1.0` | 5 | `pc-plugin-genius-trading-wallah` |
-| **canva-plugin-genius-trading-wallah** | `v1.0.0` | 10 | `canva-plugin-genius-trading-wallah` |
-| **youtube-plugin-genius-trading-wallah** | `v1.3.0` | 26 | `youtube-plugin-genius-trading-wallah` |
-| **video-editors-plugin-genius-trading-wallah** | `v1.2.0` | 9 | `video-editors-plugin-genius-trading-wallah` |
-| **video-making-plugin-genius-trading-wallah** | `v1.5.6` | 16 | `video-making-plugin-genius-trading-wallah` |
-| **image-making-plugin-genius-trading-wallah** | `v1.0.0` | 3 | `image-making-plugin-genius-trading-wallah` |
-| **skill-creator-repair-installer-plugin** | `v1.0.0` | 11 | `skill-creator-repair-installer-plugin` |
-<!-- PLUGIN_MATRIX_END -->
+- **AntiGem Mobile / PC:** Loads `manifest.json` (`manifest_version: 3`) + `skills/<skill>.md` directly via `get_skills`, `get_skill`, `get_skill_file`, and `/plu:`.
+- **Antigravity / Claude Code:** Uses `skills/<skill>/SKILL.md` + `plugin.json` seamlessly.
+- **Full skill index:** See [`skills-index.json`](skills-index.json).
+
+## Maintenance & Validation
+
+```bash
+python3 scripts/sync_versions.py        # Sync manifest.json, plugin.json & antigem-plugins.json
+python3 scripts/build_skills_index.py   # Rebuild skills-index.json
+python3 scripts/update_readme.py        # Regenerate this README.md
+python3 scripts/validate_plugins.py     # Run strict AntiGem v3 validation
+```
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the release checklist. Licensed under the [MIT License](LICENSE).

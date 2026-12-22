@@ -1,7 +1,24 @@
 {
-  "description": "5 skills (including /video-editors launcher + 4 autonomous video editing skills: video-editor-with-genius-trading-wallah, thumbnail-director, video-editor-motion-graphics, voiceover-master) from Satyenderparihar/video-editors-plugin-genius-trading-wallah.",
-  "name": "video-editors-plugin-genius-trading-wallah",
+  "manifest_version": 3,
   "id": "video-editors-plugin-genius-trading-wallah",
-  "version": "1.2.0",
-  "icon": "icon.png"
+  "name": "GTW · Video Editors & Post-Production",
+  "version": "1.3.0",
+  "description": "10 autonomous video editing skills by Genius Trading Wallah: end-to-end raw video editor, AI Shorts clipper, auto silence jump-cut, viral captions burner, audio loudness ducking, voiceover master, thumbnail director, video compressor, universal downloader, and watermark cleaner.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "video-editor",
+    "ffmpeg",
+    "captions",
+    "jumpcut",
+    "thumbnail",
+    "voiceover",
+    "downloader",
+    "genius-trading-wallah"
+  ]
 }

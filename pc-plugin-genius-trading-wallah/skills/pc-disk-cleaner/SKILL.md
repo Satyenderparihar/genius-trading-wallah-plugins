@@ -1,12 +1,8 @@
 ---
 name: pc-disk-cleaner
-description: Skill for pc-disk-cleaner.
----
-
-﻿---
-name: pc-disk-cleaner
 description: Clean Windows Temp, cache, and junk files safely using D:\Antigravity\PC-Optimizer\Disk_Cleaner. Use when the user asks to clean PC junk, free C drive space, or run disk cleaner.
 ---
+
 # PC Disk Cleaner
 
 Safely clean Windows temporary files, prefetch, and system cache using D:\Antigravity\PC-Optimizer\Disk_Cleaner.

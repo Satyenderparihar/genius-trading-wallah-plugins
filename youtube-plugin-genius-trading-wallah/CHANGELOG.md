@@ -1,5 +1,8 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.4.0
+- Upgraded to AntiGem v3 standard (`manifest_version: 3`, `skills/*.md` native entries for all 26 skills with detail-file maps, synced `plugin.json` & `antigem-plugins.json`, and added bespoke SVG + 256×256 PNG icons).
+
 ## v1.3.0 (2026-12-22)
 - Added 6 data-driven YouTube CLI Python tools (26 total skills in plugin):
   - `yt-edit` (`deadair.py` — transcript dead-air, filler & retake EDL finder)

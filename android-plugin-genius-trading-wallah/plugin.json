@@ -1,10 +1,17 @@
 {
+  "id": "android-plugin-genius-trading-wallah",
   "name": "android-plugin-genius-trading-wallah",
-  "displayName": "⚡ Android Plugin Genius Trading Wallah",
-  "description": "Build fast, zero-dependency, single-file, mobile-friendly HTML5/CSS/JS mini web tools (calculators, converters, trackers, dashboards) that work offline on Android mobile and desktop browsers.",
-  "version": "1.0.0",
+  "displayName": "GTW · Android Storage & File Toolkit",
+  "version": "1.1.0",
+  "description": "2 Android & cross-device storage skills by Genius Trading Wallah: Disk Space Analyzer (largest folders/files across mobile & PC drives) and Download Folder Auto-Sorter (safe emoji-folder organization without deleting any files).",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/android-plugin-genius-trading-wallah",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/disk-space-analyzer",
+    "skills/download-folder-auto-sorter"
+  ],
   "suggestedPrompts": [
     "/mini-web-tool-generator Build a compound interest calculator",
     "Create a mobile-friendly unit converter web tool",

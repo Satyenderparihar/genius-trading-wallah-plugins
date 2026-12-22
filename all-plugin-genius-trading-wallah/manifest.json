@@ -1,7 +1,22 @@
 {
-  "description": "All Plugin Genius Trading Wallah â€” AI Token Saved With Headroom, PDF Ebook Cover Generator, Email & Application Creator & Genius Trading Wallah Skills",
-  "name": "all-plugin-genius-trading-wallah",
+  "manifest_version": 3,
   "id": "all-plugin-genius-trading-wallah",
-  "version": "1.2.0",
-  "icon": "icon.png"
+  "name": "GTW · All-in-One Utility Pack",
+  "version": "1.3.0",
+  "description": "4 utility skills by Genius Trading Wallah: AI token compression with Headroom, bilingual (English + Hindi) email & official application drafter, PDF/ebook cover & 3D mockup generator, and single-file offline-first mini web app builder.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "headroom",
+    "token-saver",
+    "email-drafter",
+    "ebook-cover",
+    "mini-app",
+    "genius-trading-wallah"
+  ]
 }

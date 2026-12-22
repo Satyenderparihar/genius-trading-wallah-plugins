@@ -1,11 +1,9 @@
 # android-plugin-genius-trading-wallah — Examples & References
 
-## Included Skills
+## Included Skills (2)
 
-- `create-mini-app`
-- `disk-space-analyzer`
-- `download-folder-auto-sorter`
-- `mini-web-tool-generator`
+- `disk-space-analyzer` (`skills/disk-space-analyzer.md`)
+- `download-folder-auto-sorter` (`skills/download-folder-auto-sorter.md`)
 
 ## Copy-Paste Examples
 - **Prompt**: Make a mini EMI calculator app

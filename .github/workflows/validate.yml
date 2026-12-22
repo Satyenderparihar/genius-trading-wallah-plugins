@@ -8,31 +8,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Validate JSON, version parity, structure, and SKILL.md frontmatter
+      - name: Strict AntiGem v3 plugin validation
+        run: python3 scripts/validate_plugins.py
+      - name: Syntax & installer smoke tests
         run: |
-          python -c "
-          import json
-          from pathlib import Path
-          idx = json.loads(Path('antigem-plugins.json').read_text(encoding='utf-8'))
-          for p in idx['plugins']:
-              pdir = Path(p['path'])
-              manifest = json.loads((pdir / 'manifest.json').read_text(encoding='utf-8'))
-              assert manifest['version'] == p['version'], f'Version mismatch in {p[\"path\"]}'
-              for sub in ('references', 'assets', 'agents', 'skills'):
-                  assert (pdir / sub).is_dir(), f'Missing {sub}/ in {p[\"path\"]}'
-              loose_md = list((pdir / 'skills').glob('*.md'))
-              assert not loose_md, f'Loose .md files in {p[\"path\"]}/skills: {loose_md}'
-              for sk in (pdir / 'skills').glob('*/SKILL.md'):
-                  assert sk.read_text(encoding='utf-8').lstrip().startswith('---'), f'Missing YAML frontmatter in {sk}'
-          print(f'All {len(idx[\"plugins\"])} plugins passed JSON, version, structure, and frontmatter checks!')
-          "
-      - name: Syntax & dry-run smoke tests
-        run: |
-          python -m py_compile scripts/*.py
+          python3 -m py_compile scripts/*.py
           bash -n install-all.sh
           bash install-all.sh --dry-run
       - name: Verify README.md and skills-index.json are in sync
         run: |
-          python scripts/update_readme.py
-          python scripts/build_skills_index.py
+          python3 scripts/update_readme.py
+          python3 scripts/build_skills_index.py
           git diff --exit-code README.md skills-index.json

@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.6.0
+- Upgraded to AntiGem v3 standard (`skills/*.md` native entries for all 16 skills with detail-file maps, removed stray `__pycache__/*.pyc`, updated accurate skill count & description, synced `plugin.json` & `antigem-plugins.json`, and refreshed 256×256 PNG icon).
+
 ## v1.5.6 (2026-12-22)
 - Added **Reference Video Style-Clone Editing Prompt** (`AI Video Editing Automation Pro` — `REFERENCE_VIDEO_STYLE_CLONE_PROMPT.json` & `.md`) inside `skills/anil-digital-services/` and wired its analysis → silence removal → timeline → render workflow into `anil-digital-services/SKILL.md`.
 

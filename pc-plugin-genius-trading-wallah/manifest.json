@@ -1,7 +1,23 @@
 {
-  "description": "pc-plugin-genius-trading-wallah plugin for AntiGem",
-  "name": "pc-plugin-genius-trading-wallah",
+  "manifest_version": 3,
   "id": "pc-plugin-genius-trading-wallah",
-  "version": "1.1.0",
-  "icon": "icon.png"
+  "name": "GTW · PC Optimizer & Duplicate Finder",
+  "version": "1.2.0",
+  "description": "5 PC & cross-device maintenance skills by Genius Trading Wallah: 3-stage SHA-256 duplicate file finder (any device), disk cleaner, RAM booster, system updater, and all-in-one PC Optimizer master launcher.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "icon": "icon.svg",
+  "icons": {
+    "128": "icon.png"
+  },
+  "skills": "skills",
+  "keywords": [
+    "windows",
+    "pc-optimizer",
+    "disk-cleaner",
+    "ram-booster",
+    "duplicate-finder",
+    "sha256",
+    "genius-trading-wallah"
+  ]
 }
