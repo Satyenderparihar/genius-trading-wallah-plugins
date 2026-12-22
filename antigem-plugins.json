@@ -133,8 +133,8 @@
       "path": "skill-creator-repair-installer-plugin",
       "id": "skill-creator-repair-installer-plugin",
       "name": "GTW · Skill & Plugin Creator Toolkit",
-      "version": "1.3.0",
-      "description": "11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
+      "version": "1.4.0",
+      "description": "12 developer toolkit skills + 9 live MCP tools: create, autonomous closed-loop self-healing agent (loop-agent), validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
       "icon": "icon.svg",
       "category": "devtools",
       "tags": [

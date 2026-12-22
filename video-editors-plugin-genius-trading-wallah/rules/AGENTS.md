@@ -12,6 +12,10 @@ Active across all **9 skills**: `ai-shorts-clipper`, `audio-loudness-ducking`, `
 6. **12-Gate QA Before Delivery (`references/qa-gates.md`):** Confirm `ffprobe` streams, A/V delta `<= 0.05 s`, `ebur128` loudness, `-movflags +faststart`, and inspect a contact sheet before finishing.
 7. **Zero-Leak Key Vault & Cross-Platform Self-Healing:** Keep paid keys only in `~/.gtw/credentials.json` (`0600`); follow `references/cross-platform.md` and `references/troubleshooting.md` on Android/Termux, Windows (`python`, `pathlib`, `tempfile.gettempdir()`), macOS, and Linux.
 
+## Autonomous Loop Agent
+
+For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
+
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/antigem-workflow.md`, `references/audio-mastering.md`, `references/cross-platform.md`, `references/examples.md`, `references/qa-gates.md`, `references/troubleshooting.md`.

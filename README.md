@@ -8,9 +8,9 @@ Add this repository in **AntiGem → Settings → Custom AntiGem Plugins → Rep
 Satyenderparihar/genius-trading-wallah-plugins
 ```
 
-All **9 plugins**, **87 skills**, and **54 live MCP tools** follow the official AntiGem v3 specification (`manifest_version: 3`, `skills/<name>.md` native entry points, sandbox-safe `worker.js`, bespoke SVG + 256×256 PNG icons) **while keeping full `skills/<name>/SKILL.md` compatibility** for Claude Code and Antigravity.
+All **9 plugins**, **88 skills**, and **57 live MCP tools** follow the official AntiGem v3 specification (`manifest_version: 3`, `skills/<name>.md` native entry points, sandbox-safe `worker.js`, bespoke SVG + 256×256 PNG icons) **while keeping full `skills/<name>/SKILL.md` compatibility** for Claude Code and Antigravity.
 
-## Included Plugins (9 Plugins · 87 Skills · 54 Live MCP Tools)
+## Included Plugins (9 Plugins · 88 Skills · 57 Live MCP Tools)
 
 | Icon | Plugin | Version | Skills | MCP Tools | Bundled Media | Description |
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -22,7 +22,7 @@ All **9 plugins**, **87 skills**, and **54 live MCP tools** follow the official 
 | <img src="video-editors-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="video-editors-plugin-genius-trading-wallah" /> | [**GTW · Video Editors & Post-Production**](video-editors-plugin-genius-trading-wallah/) (`video-editors-plugin-genius-trading-wallah`) | `v1.7.0` | 9 | `6` | 28 SFX + 8 BGM | 9 autonomous video & audio editing skills + 6 live MCP tools + 28 bundled SFX + 8 mood BGM beds: end-to-end raw editor, AI Shorts clipper, drift-free jump-cuts, Devanagari-safe captions, -14 LUFS loudness & ducking, voiceover master, compressor, universal downloader, and watermark cleaner. |
 | <img src="video-making-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="video-making-plugin-genius-trading-wallah" /> | [**GTW · Video Making & Animation Studio**](video-making-plugin-genius-trading-wallah/) (`video-making-plugin-genius-trading-wallah`) | `v1.9.0` | 16 | `8` | 28 SFX + 8 BGM, 32 Fonts | 16 video making & animation skills + 8 live MCP tools + 32 static Hindi/English/Nepali fonts + 28 bundled SFX + 8 mood BGM beds: 2D documentary & horror animation, Hindi historical documentary, shadow puppet theatre, evidence board doc, cutout tales, 3D/story shorts, money explainer reels, MoneyPrinter turbo shorts, hybrid tech edits, and unified auto-installer. |
 | <img src="image-making-plugin-genius-trading-wallah/icon.svg" width="28" height="28" alt="image-making-plugin-genius-trading-wallah" /> | [**GTW · Image, Poster, Cover & Thumbnail Studio**](image-making-plugin-genius-trading-wallah/) (`image-making-plugin-genius-trading-wallah`) | `v1.5.0` | 5 | `5` | — | 5 AI image & visual design skills + 5 live MCP tools: canvas specs, WCAG contrast ratio checker, structured poster/thumbnail/cover prompt builder, mobile thumbnail copy & Devanagari linter, and img-to-script workflows. |
-| <img src="skill-creator-repair-installer-plugin/icon.svg" width="28" height="28" alt="skill-creator-repair-installer-plugin" /> | [**GTW · Skill & Plugin Creator Toolkit**](skill-creator-repair-installer-plugin/) (`skill-creator-repair-installer-plugin`) | `v1.3.0` | 11 | `6` | — | 11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins. |
+| <img src="skill-creator-repair-installer-plugin/icon.svg" width="28" height="28" alt="skill-creator-repair-installer-plugin" /> | [**GTW · Skill & Plugin Creator Toolkit**](skill-creator-repair-installer-plugin/) (`skill-creator-repair-installer-plugin`) | `v1.4.0` | 12 | `9` | — | 12 developer toolkit skills + 9 live MCP tools: create, autonomous closed-loop self-healing agent (loop-agent), validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins. |
 
 ## Dual Compatibility & Verification
 
@@ -37,7 +37,7 @@ python3 scripts/sync_versions.py        # Sync manifest.json, plugin.json & anti
 python3 scripts/build_skills_index.py   # Rebuild skills-index.json
 python3 scripts/update_readme.py        # Regenerate this README.md
 python3 scripts/validate_plugins.py     # Strict AntiGem v3 + worker.js validation
-node scripts/test_mcp_workers.mjs       # Execute & verify all 54 live MCP tools + audio assets
+node scripts/test_mcp_workers.mjs       # Execute & verify all 57 live MCP tools + audio assets
 ```
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the release checklist. Licensed under the [MIT License](LICENSE).

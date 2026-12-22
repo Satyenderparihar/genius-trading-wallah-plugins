@@ -9,6 +9,10 @@ Active across all **5 skills**: `image-making`, `img-to-script`, `pdf-ebook-cove
 3. **Visual QA Gates (`references/visual-qa-gates.md`):** Verify aspect ratio (`1280×720` thumbnail, `1080×1920` cover, `1600×2560` ebook cover), 160 px mobile legibility, `>= 4.5:1` contrast, safe margins clear of UI badges, and crisp Devanagari/Hindi shaping (zero broken matras).
 4. **Interactive Choices & Clean Storage:** Use `ask_question` for style, aspect ratio, and color palette; save outputs in organized workspace folders with clickable `file:///` links.
 
+## Autonomous Loop Agent
+
+For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
+
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/examples.md`, `references/visual-qa-gates.md`.

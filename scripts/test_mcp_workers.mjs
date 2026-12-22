@@ -154,13 +154,13 @@ function check(label, cond) {
   check('yt seo package saved', seo.hashtags.includes('#upi') && st2.saved_seo_packages === 1);
 }
 
-// 4. Test skill-creator-repair-installer-plugin (6 tools)
+// 4. Test skill-creator-repair-installer-plugin (9 tools incl. Loop Agent)
 {
   const { manifest, call } = loadWorker('skill-creator-repair-installer-plugin');
-  assert.equal(manifest.mcp_tools.length, 6);
+  assert.equal(manifest.mcp_tools.length, 9);
 
   const st = await call('gtw_dev_status');
-  check('dev status limits', st.antigem_limits.max_files === 5000 && st.skills_count === 11);
+  check('dev status limits', st.antigem_limits.max_files === 5000 && st.skills_count === 12);
 
   const vmOk = await call('gtw_dev_validate_manifest', { manifest: JSON.parse(fs.readFileSync(path.join(ROOT, 'video-making-plugin-genius-trading-wallah/manifest.json'), 'utf8')) });
   check('dev validates real video-making manifest', vmOk.valid === true && vmOk.tools_count === 8);
@@ -180,6 +180,18 @@ function check(label, cond) {
 
   const bump = await call('gtw_dev_bump_semver', { version: '1.8.0', bump: 'minor' });
   check('dev bump semver', bump.next === '1.9.0');
+
+  // Loop Agent stateful tests
+  const lp1 = await call('gtw_dev_loop_start', { id: 'test_ok', goal: 'Render video', max_iter: 3 });
+  const s1 = await call('gtw_dev_loop_step', { id: 'test_ok', status: 'fail', summary: 'LUFS low', error: 'I=-19' });
+  const s2 = await call('gtw_dev_loop_step', { id: 'test_ok', status: 'pass', summary: 'Fixed!' });
+  check('dev loop retry->pass', lp1.status === 'running' && s1.next_action === 'RETRY' && s2.next_action === 'DONE');
+
+  await call('gtw_dev_loop_start', { id: 'test_stall', goal: 'Fix bug', max_iter: 5 });
+  await call('gtw_dev_loop_step', { id: 'test_stall', status: 'fail', summary: 'try 1', error: 'ERR SAME' });
+  const stalled = await call('gtw_dev_loop_step', { id: 'test_stall', status: 'fail', summary: 'try 2', error: 'err   same' });
+  const lstat = await call('gtw_dev_loop_status');
+  check('dev loop stagnation guard + status', stalled.next_action === 'STOP_STALLED' && lstat.count === 2);
 }
 
 // 5. Test all-plugin-genius-trading-wallah (6 tools)
@@ -305,4 +317,4 @@ for (const plugin of ['video-making-plugin-genius-trading-wallah', 'video-editor
   totalCalls++;
 }
 
-console.log(`PASS: All 9 worker.js servers, 54 live MCP tools, error paths, storage roundtrips, and 72 audio assets passed (${totalCalls} assertions)!`);
+console.log(`PASS: All 9 worker.js servers, 57 live MCP tools, error paths, storage roundtrips, and 72 audio assets passed (${totalCalls} assertions)!`);

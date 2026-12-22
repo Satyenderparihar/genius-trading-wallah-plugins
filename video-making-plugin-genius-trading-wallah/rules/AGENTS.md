@@ -13,6 +13,10 @@ Active across all **16 skills**: `3d-shorts-skill`, `anil-digital-services`, `do
 7. **Zero-Leak Key Vault:** Optional paid API keys live only in `~/.gtw/credentials.json` (`chmod 0600`) — never hardcode, print, or commit them.
 8. **1-Click Choices & Self-Healing:** Use `ask_question` for style/language/aspect/BGM picks and follow `references/cross-platform.md` + `references/troubleshooting.md` to auto-fix OS/font/FFmpeg issues.
 
+## Autonomous Loop Agent
+
+For multi-step or self-healing tasks, follow `loop-agent` (`skill-creator-repair-installer-plugin/skills/loop-agent.md`): **Plan → Act → Verify → Diagnose → Fix → Repeat** (default `max_iter=5`, stop immediately on identical repeated errors / `STALLED`, checkpoint state).
+
 ## Progressive Disclosure References
 
 Load on demand via `get_skill_file` (never bloat initial context): `references/antigem-workflow.md`, `references/audio-mastering.md`, `references/cross-platform.md`, `references/examples.md`, `references/qa-gates.md`, `references/troubleshooting.md`.

@@ -16,6 +16,7 @@ CLIS = [
     "android-plugin-genius-trading-wallah/scripts/mobile_toolkit.py",
     "all-plugin-genius-trading-wallah/scripts/gtw_utils.py",
     "canva-plugin-genius-trading-wallah/scripts/canva_tools.py",
+    "skill-creator-repair-installer-plugin/skills/loop-agent/scripts/loop_agent.py",
 ]
 
 

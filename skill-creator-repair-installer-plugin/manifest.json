@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "id": "skill-creator-repair-installer-plugin",
   "name": "GTW · Skill & Plugin Creator Toolkit",
-  "version": "1.3.0",
-  "description": "11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
+  "version": "1.4.0",
+  "description": "12 developer toolkit skills + 9 live MCP tools: create, autonomous closed-loop self-healing agent (loop-agent), validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
   "icon": "icon.svg",
@@ -138,6 +138,74 @@
         ],
         "additionalProperties": false
       }
+    },
+    {
+      "name": "gtw_dev_loop_start",
+      "description": "Start a persistent autonomous Loop Agent session (max_iter cap + stagnation guard) stored in chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "goal": {
+            "type": "string"
+          },
+          "max_iter": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "goal"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_loop_step",
+      "description": "Record a pass/fail iteration for a Loop Agent session and return next directive (DONE, RETRY, STOP_STALLED, STOP_MAX_ITER).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pass",
+              "fail"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "error": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "gtw_dev_loop_status",
+      "description": "Inspect one or all saved Loop Agent sessions and iteration histories from chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
     }
+  ],
+  "permissions": [
+    "storage"
   ]
 }
