@@ -1,5 +1,5 @@
 ---
-name: "3d-shorts"
+name: "3d-shorts-skill"
 description: "Created by Gemini. Gemini Creative toon story shorts - makes finished vertical 1080x1920 animated story videos entirely from code - flat bean-head toon characters acting in a colourful cel-shaded 3D world with black ink outlines, gliding cameras, one-or-two-word pop captions, music and sound effects - in the viral \"one surprising true story with a twist\" format. Use when the user types @toon-shorts or asks for a toon short, cartoon short, bean-head or stickman story video, an animated fact or history short, viral topic ideas for one, a voiceover script for one, or to turn a voiceover file into the finished video."
 ---
 

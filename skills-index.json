@@ -443,7 +443,7 @@
     },
     {
       "id": "3d-shorts-skill",
-      "name": "3d-shorts",
+      "name": "3d-shorts-skill",
       "description": "Created by Gemini. Gemini Creative toon story shorts - makes finished vertical 1080x1920 animated story videos entirely from code - flat bean-head toon characters acting in a colourful cel-shaded 3D world with black ink outlines, gliding cameras, one-or-two-word pop captions, music and sound effects - in the viral \\\"one surprising true story with a twist\\\" format. Use when the user types @toon-shorts or asks for a toon short, cartoon short, bean-head or stickman story video, an animated fact or history short, viral topic ideas for one, a voiceover script for one, or to turn a voiceover file into the finished video.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "antigem_path": "video-making-plugin-genius-trading-wallah/skills/3d-shorts-skill.md",
@@ -556,7 +556,7 @@
     {
       "id": "video-making-plugin",
       "name": "video-making-plugin",
-      "description": "Master launcher and overview for all Genius Trading Wallah 2D/3D video making, documentary, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.",
+      "description": "Master launcher and overview for all 14 Genius Trading Wallah 2D/3D video making, documentary, AI Shorts, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "antigem_path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin.md",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin/SKILL.md"
@@ -564,7 +564,7 @@
     {
       "id": "video-making",
       "name": "video-making",
-      "description": "Master launcher and menu for all Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
+      "description": "Master launcher and menu for all 14 Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "antigem_path": "video-making-plugin-genius-trading-wallah/skills/video-making.md",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-making/SKILL.md"

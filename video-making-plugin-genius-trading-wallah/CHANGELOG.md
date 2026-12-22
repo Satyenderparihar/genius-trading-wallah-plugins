@@ -1,5 +1,11 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.6.2
+- Fixed `video-making` launcher menu (was saying 12 skills / 1–13 and missing `moneyprinter-turbo-shorts`; now accurate 1–14).
+- Added missing `moneyprinter-turbo-shorts` to `video-making-plugin` overview.
+- Aligned `3d-shorts-skill` frontmatter `name` with folder & AntiGem skill ID (`3d-shorts` → `3d-shorts-skill`).
+- Clarified `skills/font-installer/scripts/install.sh` path in `rules/AGENTS.md` and added non-root `sudo apt-get` hint to `font-installer/scripts/install.sh`.
+
 ## v1.6.1
 - Cleanup pass: verified all 16 skills belong to video making/animation and removed redundant `.gitkeep` files.
 

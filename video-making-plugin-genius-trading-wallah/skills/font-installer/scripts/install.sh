@@ -27,8 +27,14 @@ elif command -v apt-get >/dev/null 2>&1; then
   command -v python3 >/dev/null 2>&1 || MISSING_APT="$MISSING_APT python3 python3-pip"
   command -v git >/dev/null 2>&1 || MISSING_APT="$MISSING_APT git"
   command -v ffmpeg >/dev/null 2>&1 || MISSING_APT="$MISSING_APT ffmpeg"
-  if [ -n "$MISSING_APT" ] && [ "$(id -u)" -eq 0 ]; then
-    DEBIAN_FRONTEND=noninteractive apt-get update -y && apt-get install -y $MISSING_APT || true
+  if [ -n "$MISSING_APT" ]; then
+    if [ "$(id -u)" -eq 0 ]; then
+      DEBIAN_FRONTEND=noninteractive apt-get update -y && apt-get install -y $MISSING_APT || true
+    elif command -v sudo >/dev/null 2>&1; then
+      echo "Missing system packages:$MISSING_APT — run: sudo apt-get update && sudo apt-get install -y$MISSING_APT"
+    else
+      echo "Missing system packages:$MISSING_APT — install them with your package manager."
+    fi
   fi
 fi
 
