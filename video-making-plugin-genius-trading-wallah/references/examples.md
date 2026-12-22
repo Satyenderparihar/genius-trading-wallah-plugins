@@ -1,6 +1,6 @@
 # video-making-plugin-genius-trading-wallah — Examples & References
 
-## Included Skills
+## Included Skills (15)
 
 - `3d-shorts-skill`
 - `documentary-2d-animation`
@@ -10,6 +10,7 @@
 - `horror-2d-animation`
 - `kids-motivation-2d`
 - `money-explainer-reels`
+- `moneyprinter-turbo-shorts`
 - `mystery-documentary-skill`
 - `shadow-puppet-theatre`
 - `story-shorts-3d`

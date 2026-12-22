@@ -1,5 +1,11 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.2.0 (2026-12-22)
+- Added 3 YouTube research, audit & transcript skills from `@luckydecode` reel (20 total skills):
+  - `claude-youtube` (MIT, `AgriciDaniel/claude-youtube` — 14 sub-skills, 9 refs, 9 templates, 6 scripts)
+  - `youtube-transcript-extractor` (MIT, `jdepoix/youtube-transcript-api`)
+  - `yt-dlp-research-toolkit` (Unlicense, `yt-dlp/yt-dlp`)
+
 ## v1.1.0 (2026-12-22)
 - Added 7 creator & SEO skills (17 total skills in plugin):
   - `viral-hooks` (MIT, `vyralcontent/content-skills`)

@@ -62,7 +62,7 @@
       "description": "Universal Video (YouTube, Instagram, Facebook, X, TikTok, Google Drive & Local Files) to Zero-Skip Markdown Guide Skill by Genius Trading Wallah.",
       "name": "youtube-plugin-genius-trading-wallah",
       "id": "youtube-plugin-genius-trading-wallah",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "icon": "icon.png",
       "category": "social",
       "tags": [
@@ -76,7 +76,7 @@
       "description": "5 skills (including /video-editors launcher + 4 autonomous video editing skills: video-editor-with-genius-trading-wallah, thumbnail-director, video-editor-motion-graphics, voiceover-master) from Satyenderparihar/video-editors-plugin-genius-trading-wallah.",
       "name": "video-editors-plugin-genius-trading-wallah",
       "id": "video-editors-plugin-genius-trading-wallah",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "icon": "icon.png",
       "category": "video",
       "tags": [
@@ -90,7 +90,7 @@
       "description": "13 skills (/video-making launcher + 12 video making and animation skills) from Satyenderparihar/video-making-skills.",
       "name": "video-making-plugin-genius-trading-wallah",
       "id": "video-making-plugin-genius-trading-wallah",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "icon": "icon.png",
       "category": "video",
       "tags": [

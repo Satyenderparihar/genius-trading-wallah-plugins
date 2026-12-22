@@ -1,5 +1,5 @@
 {
-  "total": 74,
+  "total": 79,
   "skills": [
     {
       "name": "ai-token-saved-with-headroom",
@@ -128,6 +128,12 @@
       "path": "canva-plugin-genius-trading-wallah/skills/canva-resize-for-social-media/SKILL.md"
     },
     {
+      "name": "claude-youtube",
+      "description": "The ultimate YouTube creator skill. Covers channel audits, video SEO, retention-engineered scripts, hook writing, thumbnail briefs, content strategy, content calendars, Shorts optimisation, analytics interpretation, monetisation planning, competitor research, cross-platform repurposing, upload metadata packages, and data-driven video idea generation. Triggers on: \\\"youtube\\\", \\\"channel\\\", \\\"video\\\", \\\"views\\\", \\\"subscribers\\\", \\\"watch time\\\", \\\"shorts\\\", \\\"thumbnail\\\", \\\"CTR\\\", \\\"retention\\\", \\\"monetize\\\", \\\"script\\\", \\\"hook\\\", \\\"upload\\\", \\\"youtube audit\\\", \\\"video ideas\\\", \\\"content calendar\\\", \\\"competitor analysis\\\", \\\"repurpose video\\\", \\\"youtube seo\\\", \\\"youtube strategy\\\", \\\"youtube analytics\\\".",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/claude-youtube/SKILL.md"
+    },
+    {
       "name": "last30days-trend-scanner",
       "description": "Scan Reddit, YouTube, X, and Hacker News over the last 30 days for viral topics and sentiment.",
       "plugin": "youtube-plugin-genius-trading-wallah",
@@ -224,10 +230,28 @@
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-seo-optimizer/SKILL.md"
     },
     {
+      "name": "youtube-transcript-extractor",
+      "description": "Extract YouTube transcripts and auto-generated subtitles in seconds without an API key or headless browser using jdepoix/youtube-transcript-api (Python API and CLI). Supports multi-language selection, translation, JSON output, and competitor video breakdown workflows. Use whenever the user asks to fetch a YouTube transcript, grab subtitles, analyze why a video went viral from its transcript, or batch-extract captions.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/youtube-transcript-extractor/SKILL.md"
+    },
+    {
       "name": "youtube-viral-topic-title-seo-growth-engine",
       "description": "Elite Universal YouTube Trend Researcher, Viral Content Strategist, Competitor Intelligence Analyst, 10-Title CTR Generator, and SEO Strategist for ANY YouTube niche (Tech, AI, Trading, Finance, Gaming, Education, Vlogs, Health, News, Entertainment, etc.), with Antigravity AI and Genius Trading Wallah as smart defaults. Use whenever the user says \"Give me topics\", \"Find viral topics\", \"What should I upload today?\", \"Find trending content\", \"Research my niche\", \"Suggest YouTube Shorts\", \"Give me next video ideas\", \"topic do\", \"Aaj ke trending topics do\", \"YouTube titles\", \"viral title ideas\", or \"CTR title banao\".",
       "plugin": "youtube-plugin-genius-trading-wallah",
       "path": "youtube-plugin-genius-trading-wallah/skills/youtube-viral-topic-title-seo-growth-engine/SKILL.md"
+    },
+    {
+      "name": "yt-dlp-research-toolkit",
+      "description": "Extract YouTube and competitor video metadata, views, tags, descriptions, auto-subtitles, and top comments using yt-dlp without downloading full video files. Use for competitor research, channel audits, title/tag reverse-engineering, and subtitle extraction across YouTube and 1,000+ supported platforms. For full media downloads, hand off to video-downloader-all-type-video.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "path": "youtube-plugin-genius-trading-wallah/skills/yt-dlp-research-toolkit/SKILL.md"
+    },
+    {
+      "name": "ai-shorts-clipper",
+      "description": "Convert long-form YouTube videos into multiple viral-ready 9:16 vertical Shorts/Reels clips using Anil-matcha/AI-Youtube-Shorts-Generator (open-source Opus Clip / Vidyo.ai / Klap alternative). Uses Whisper transcription, virality-aware LLM highlight scoring, deduplication, auto vertical cropping with face tracking, and JSON output. Use when repurposing long videos or podcasts into short vertical clips.",
+      "plugin": "video-editors-plugin-genius-trading-wallah",
+      "path": "video-editors-plugin-genius-trading-wallah/skills/ai-shorts-clipper/SKILL.md"
     },
     {
       "name": "audio-loudness-ducking",
@@ -324,6 +348,12 @@
       "description": "Make short illustrated money and economics explainer videos in very simple Hinglish (inflation, compound interest, EMI, saving, UPI, GST, salary vs prices), 9:16, 16:9 or both, from idea to voiceover-timed MP4. Use whenever someone asks for a money or finance explainer video, reel, short or script, or invokes this skill; start the workflow at Stage 1 instead of describing the skill.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/money-explainer-reels/SKILL.md"
+    },
+    {
+      "name": "moneyprinter-turbo-shorts",
+      "description": "Guide and automate end-to-end AI short video generation (topic to script, stock footage, voiceover, subtitles, background music, and HD MP4) using harry0703/MoneyPrinterTurbo (official PyPI package `mpt`). Supports 9:16 portrait Shorts/Reels and 16:9 landscape videos via WebUI, API, or CLI. Use whenever the user asks to automate faceless Shorts with MoneyPrinterTurbo, set up `mpt`, or build a topic-to-video pipeline.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "path": "video-making-plugin-genius-trading-wallah/skills/moneyprinter-turbo-shorts/SKILL.md"
     },
     {
       "name": "mystery-documentary-skill",

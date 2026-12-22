@@ -1,7 +1,8 @@
 # youtube-plugin-genius-trading-wallah — Examples & References
 
-## Included Skills (17)
+## Included Skills (20)
 
+- `claude-youtube`
 - `last30days-trend-scanner`
 - `video-link-to-notes-everything`
 - `viral-captions-and-ctas`
@@ -18,7 +19,9 @@
 - `youtube-competitor-spy`
 - `youtube-reel-script-to-shorts`
 - `youtube-seo-optimizer`
+- `youtube-transcript-extractor`
 - `youtube-viral-topic-title-seo-growth-engine`
+- `yt-dlp-research-toolkit`
 
 ## Copy-Paste Examples
 - **Prompt**: Give me 10 viral YouTube titles for AI agents
