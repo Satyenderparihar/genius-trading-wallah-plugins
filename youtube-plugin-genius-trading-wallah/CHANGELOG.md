@@ -1,5 +1,8 @@
 # Changelog — youtube-plugin-genius-trading-wallah
 
+## v1.8.0
+- Added `data/hook_formulas.json` (21 Hindi/Hinglish/English viral formulas), `data/title_patterns.json`, and `templates/seo_package_template.json`.
+
 ## v1.7.0
 - Added **7 real working AntiGem MCP tools** (`worker.js`): chapter validator, title/thumbnail linter, 5-point idea scorer, competitor outlier calculator, hook scorer, SEO package builder (with `chrome.storage.local` persistence), and plugin status.
 

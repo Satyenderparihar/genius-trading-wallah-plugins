@@ -7,3 +7,6 @@
 4. **Batch & Verify:** Batch bulk creates/resizes cleanly; double-check text truncation, logo clear-space, off-palette colors, and font fallbacks.
 5. **Confirm External Actions:** Ask once before overwriting live published designs or deleting assets.
 6. **Deliver:** Return clickable `file:///` links to exported files or design summary table.
+
+## 2. Offline Companion CLI
+- `python3 scripts/canva_tools.py validate-csv|check-brand|resize-specs|self-test`

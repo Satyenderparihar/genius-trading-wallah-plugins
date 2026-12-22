@@ -1,5 +1,8 @@
 # Changelog — all-plugin-genius-trading-wallah
 
+## v1.7.0
+- Added portable `scripts/gtw_utils.py` CLI (`compress-log`, `analyze-voice`, `self-test`).
+
 ## v1.6.0
 - Added **6 real working AntiGem MCP tools** (`worker.js`): token compressor, bilingual EN+HI email/application drafter, voice analyzer, `chrome.storage.local` voice-profile save/get, and plugin status.
 

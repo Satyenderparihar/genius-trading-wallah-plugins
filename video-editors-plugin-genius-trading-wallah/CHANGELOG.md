@@ -1,5 +1,8 @@
 # Changelog — video-editors-plugin-genius-trading-wallah
 
+## v1.7.0
+- Added shared `core/gtw_media.py` CLI engine, plus `presets/export_presets.json` and `templates/segments_example.json`.
+
 ## v1.6.0
 - Added **6 real working AntiGem MCP tools** (`worker.js`) for drift-free jump-cuts, exact-MB video compression, `-14 LUFS` audio mastering, and 12-Gate QA commands, plus **28 bundled SFX + 8 mood BGM beds** (`assets/audio/catalog.json`, 5.98 MB).
 

@@ -1,5 +1,8 @@
 # Changelog — android-plugin-genius-trading-wallah
 
+## v1.5.0
+- Added portable `scripts/mobile_toolkit.py` CLI (`sort-downloads`, `disk-report`, `audit-html`, `self-test`).
+
 ## v1.4.0
 - Added **5 real working AntiGem MCP tools** (`worker.js`): offline mini-app scaffolder, HTML offline/security validator, collision-safe Downloads classifier, disk usage formatter, and plugin status.
 

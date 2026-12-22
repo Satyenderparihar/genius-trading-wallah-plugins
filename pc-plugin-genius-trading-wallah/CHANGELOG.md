@@ -1,5 +1,8 @@
 # Changelog — pc-plugin-genius-trading-wallah
 
+## v1.5.0
+- Added portable cross-platform `scripts/pc_toolkit.py` CLI (`check-path`, 3-stage SHA-256 `scan-dupes`, `disk-usage`, `self-test`) — zero hardcoded `D:\` dependency.
+
 ## v1.4.0
 - Added **5 real working AntiGem MCP tools** (`worker.js`): 3-stage SHA-256 duplicate planner, protected path safety guard, dry-run cleanup/updater command builder, storage stats calculator, and plugin status.
 

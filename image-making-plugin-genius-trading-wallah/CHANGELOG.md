@@ -1,5 +1,8 @@
 # Changelog — image-making-plugin-genius-trading-wallah
 
+## v1.5.0
+- Added `presets/canvas_presets.json` and `templates/poster_prompt_templates.json`.
+
 ## v1.4.0
 - Added **5 real working AntiGem MCP tools** (`worker.js`): canvas specs, WCAG contrast ratio calculator, poster/thumbnail/cover prompt builder, thumbnail copy & Devanagari linter, and plugin status.
 

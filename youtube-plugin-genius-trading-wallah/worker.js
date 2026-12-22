@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module. Uses chrome.storage.local to persist recent SEO packages.
 
 const PLUGIN_ID = 'youtube-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.7.0';
+const PLUGIN_VERSION = '1.8.0';
 
 const SKILLS = [
   'claude-youtube', 'last30days-trend-scanner', 'video-link-to-notes-everything', 'viral-captions-and-ctas',

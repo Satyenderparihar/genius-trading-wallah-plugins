@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime.
 
 const PLUGIN_ID = 'video-editors-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.6.0';
+const PLUGIN_VERSION = '1.7.0';
 
 const SKILLS = [
   'ai-shorts-clipper', 'audio-loudness-ducking', 'auto-silence-jumpcut', 'video-compressor-optimizer',

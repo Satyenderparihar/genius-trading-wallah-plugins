@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.9.0
+- Added shared `core/gtw_media.py` CLI engine (`preflight`, `keys`, `ass`, `audio-master`, `contact-sheet`, `verify-output`, `self-test`), plus `templates/` (`story_short_9x16.json`, `documentary_16x9.json`, `LINES_TEMPLATE.tsv`) and `presets/modes.json`.
+
 ## v1.8.0
 - Added **8 real working AntiGem MCP tools** (`worker.js`), **28 bundled SFX + 8 mood BGM beds** (`assets/audio/catalog.json`, 5.98 MB), and **7 extra static fonts** (25 → **32 fonts**, incl. static `NotoSansDevanagari-Bold.ttf`).
 

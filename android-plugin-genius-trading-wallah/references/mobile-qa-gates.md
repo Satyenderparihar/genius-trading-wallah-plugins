@@ -10,3 +10,6 @@
 - **Read-Only Scan First:** Always show largest folders/files or planned move table **before** moving anything.
 - **Zero-Deletion Law:** Move/organize into contextual folders; handle filename collisions cleanly (`file (1).ext`) — never overwrite or delete!
 - **Cross-Platform:** Works on Termux/Android (`~/storage/downloads`), Windows (`%USERPROFILE%\Downloads`), macOS & Linux.
+
+## Portable CLI
+- `python3 scripts/mobile_toolkit.py sort-downloads|disk-report|audit-html|self-test`

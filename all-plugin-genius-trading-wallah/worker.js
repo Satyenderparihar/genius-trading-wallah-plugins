@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime. Uses chrome.storage.local for voice profiles.
 
 const PLUGIN_ID = 'all-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.6.0';
+const PLUGIN_VERSION = '1.7.0';
 const SKILLS = ['ai-token-saved-with-headroom', 'email-and-application-creator-any-topic', 'voice-builder'];
 
 const ANSI_RE = /\x1B\[[0-9;]*[A-Za-z]/g;

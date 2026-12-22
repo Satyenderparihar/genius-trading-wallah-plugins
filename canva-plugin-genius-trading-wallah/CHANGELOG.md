@@ -1,5 +1,8 @@
 # Changelog — canva-plugin-genius-trading-wallah
 
+## v1.4.0
+- Added portable `scripts/canva_tools.py` CLI (`validate-csv`, `check-brand`, `resize-specs`, `self-test`).
+
 ## v1.3.0
 - Added **6 real working AntiGem MCP tools** (`worker.js`): brand kit save/get (`chrome.storage.local`), RGB brand compliance checker, social media resize specs, bulk CSV validator, and plugin status.
 

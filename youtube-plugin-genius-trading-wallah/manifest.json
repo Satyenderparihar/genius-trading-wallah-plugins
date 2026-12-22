@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "id": "youtube-plugin-genius-trading-wallah",
   "name": "GTW · YouTube Growth, Short-Form & Video-to-Notes",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "25 YouTube & short-form creator skills + 7 live MCP tools: universal video-to-notes guide, SEO optimizer, viral hooks & scripts, competitor outlier analyzer, A/B title/thumbnail linter, YouTube chapter validator, retention/edit CLI tools, yt-dlp research, and Reels/Shorts engines.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",

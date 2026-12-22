@@ -37,3 +37,7 @@ Every task follows 6 disciplined steps:
 | Single-file offline mini web apps, mobile disk/download tools | `android-plugin-genius-trading-wallah` |
 | Windows PC optimizer, disk cleaner, RAM booster, SHA-256 duplicate finder | `pc-plugin-genius-trading-wallah` |
 | Creating, repairing, testing, converting to MCP, installing skills/plugins | `skill-creator-repair-installer-plugin` |
+
+## 4. Shared Engine & Starter Kits
+- Unified CLI: `python3 core/gtw_media.py preflight|keys|ass|audio-master|contact-sheet|verify-output|self-test`
+- Templates & Presets: `presets/export_presets.json`, `templates/segments_example.json`

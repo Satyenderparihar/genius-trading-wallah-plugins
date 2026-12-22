@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime.
 
 const PLUGIN_ID = 'android-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.4.0';
+const PLUGIN_VERSION = '1.5.0';
 const SKILLS = ['disk-space-analyzer', 'download-folder-auto-sorter', 'prompt-to-mini-app-builder'];
 
 const FOLDER_RULES = [

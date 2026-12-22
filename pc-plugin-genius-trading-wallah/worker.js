@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime. Enforces dry-run & zero-deletion safety.
 
 const PLUGIN_ID = 'pc-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.4.0';
+const PLUGIN_VERSION = '1.5.0';
 const SKILLS = ['duplicate-file-finder-any-device', 'pc-disk-cleaner', 'pc-optimizer-master', 'pc-ram-booster', 'pc-system-updater'];
 
 const BLOCKED_PATTERNS = [

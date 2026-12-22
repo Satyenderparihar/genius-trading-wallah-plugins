@@ -15,6 +15,8 @@ jobs:
         run: python3 scripts/validate_plugins.py
       - name: Test all 54 live MCP tools & bundled audio assets
         run: node scripts/test_mcp_workers.mjs
+      - name: Test all 6 Python CLIs & templates/presets/data JSONs
+        run: python3 scripts/test_python_tools.py
       - name: Syntax & installer smoke tests
         run: |
           python3 -m py_compile scripts/*.py

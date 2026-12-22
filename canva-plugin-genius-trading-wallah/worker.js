@@ -2,7 +2,7 @@
 // Pure sandbox-safe ES module for AntiGem WebView runtime. Uses chrome.storage.local for brand kits.
 
 const PLUGIN_ID = 'canva-plugin-genius-trading-wallah';
-const PLUGIN_VERSION = '1.3.0';
+const PLUGIN_VERSION = '1.4.0';
 const SKILLS = [
   'canva', 'canva-brand-check', 'canva-bulk-create', 'canva-bulk-quote-maker', 'canva-cli',
   'canva-design-feedback', 'canva-edit-design', 'canva-implement-feedback', 'canva-plugin',
