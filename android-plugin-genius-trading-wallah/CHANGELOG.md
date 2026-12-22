@@ -1,5 +1,8 @@
 # Changelog — android-plugin-genius-trading-wallah
 
+## v1.4.0
+- Added **5 real working AntiGem MCP tools** (`worker.js`): offline mini-app scaffolder, HTML offline/security validator, collision-safe Downloads classifier, disk usage formatter, and plugin status.
+
 ## v1.3.0
 - Upgraded `rules/AGENTS.md`, `agents/README.md`, and added `references/mobile-qa-gates.md` (offline-first, touch targets, non-destructive sorting & 9-plugin handoff).
 

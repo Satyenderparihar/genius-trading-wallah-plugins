@@ -13,7 +13,7 @@ jobs:
           node-version: "22"
       - name: Strict AntiGem v3 & worker.js validation
         run: python3 scripts/validate_plugins.py
-      - name: Test all 27 live MCP tools & bundled audio assets
+      - name: Test all 54 live MCP tools & bundled audio assets
         run: node scripts/test_mcp_workers.mjs
       - name: Syntax & installer smoke tests
         run: |

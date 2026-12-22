@@ -1,5 +1,8 @@
 # Changelog — pc-plugin-genius-trading-wallah
 
+## v1.4.0
+- Added **5 real working AntiGem MCP tools** (`worker.js`): 3-stage SHA-256 duplicate planner, protected path safety guard, dry-run cleanup/updater command builder, storage stats calculator, and plugin status.
+
 ## v1.3.0
 - Upgraded `rules/AGENTS.md`, `agents/README.md`, and added `references/safety-and-qa.md` (dry-run, 3-stage SHA-256, reversible quarantine & Windows safety).
 

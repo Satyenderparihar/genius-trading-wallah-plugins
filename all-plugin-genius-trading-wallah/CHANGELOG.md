@@ -1,5 +1,8 @@
 # Changelog — all-plugin-genius-trading-wallah
 
+## v1.6.0
+- Added **6 real working AntiGem MCP tools** (`worker.js`): token compressor, bilingual EN+HI email/application drafter, voice analyzer, `chrome.storage.local` voice-profile save/get, and plugin status.
+
 ## v1.5.0
 - Upgraded `rules/AGENTS.md`, `agents/README.md`, and added `references/antigem-workflow.md` with AntiGem closed-loop QA & 9-plugin handoff matrix.
 

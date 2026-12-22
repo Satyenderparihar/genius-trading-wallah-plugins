@@ -1,5 +1,8 @@
 # Changelog — canva-plugin-genius-trading-wallah
 
+## v1.3.0
+- Added **6 real working AntiGem MCP tools** (`worker.js`): brand kit save/get (`chrome.storage.local`), RGB brand compliance checker, social media resize specs, bulk CSV validator, and plugin status.
+
 ## v1.2.0
 - Upgraded `rules/AGENTS.md` (fixed stale 7-skill list → all 10 live skills), `agents/README.md`, and added `references/antigem-workflow.md`.
 

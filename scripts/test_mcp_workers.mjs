@@ -182,7 +182,120 @@ function check(label, cond) {
   check('dev bump semver', bump.next === '1.9.0');
 }
 
-// 5. Verify every audio path in catalog.json exists on disk!
+// 5. Test all-plugin-genius-trading-wallah (6 tools)
+{
+  const { manifest, call } = loadWorker('all-plugin-genius-trading-wallah');
+  assert.equal(manifest.mcp_tools.length, 6);
+
+  const comp = await call('gtw_all_compress_text', { text: 'INFO ping\nINFO ping\nINFO ping\nERROR: failed at /app/main.py:12\nINFO ping\n' });
+  check('all compress preserves error & collapses repeats', comp.compressed.includes('ERROR: failed') && comp.compressed.includes('[×3]') && comp.after_chars < comp.before_chars);
+
+  const em = await call('gtw_all_draft_bilingual_email', { topic: 'ATM Debit Refund', category: 'bank', key_points: ['Txn ID 12345'] });
+  check('all bilingual email blocks', em.english_block.includes('Subject: ATM Debit Refund') && em.hindi_block.includes('विषय: ATM Debit Refund'));
+
+  const vp = await call('gtw_all_analyze_voice', { samples: ['क्या आप जानते हैं? यह बहुत सरल है!'] });
+  check('all voice analyzer detects Devanagari', vp.hindi_script_pct > 90 && vp.word_count >= 5);
+
+  await call('gtw_all_save_voice_profile', { name: 'gtw_main', profile: { cadence: vp.cadence } });
+  const list = await call('gtw_all_get_voice_profiles');
+  const st = await call('gtw_all_status');
+  check('all voice profile storage roundtrip', list.count === 1 && st.saved_voice_profiles === 1);
+}
+
+// 6. Test android-plugin-genius-trading-wallah (5 tools)
+{
+  const { manifest, call } = loadWorker('android-plugin-genius-trading-wallah');
+  assert.equal(manifest.mcp_tools.length, 5);
+
+  const st = await call('gtw_and_status');
+  check('and status', st.skills_count === 3 && st.offline_first === true);
+
+  const app = await call('gtw_and_scaffold_mini_app', { title: 'SIP Calc' });
+  const qaOk = await call('gtw_and_validate_mini_app', { html: app.html });
+  check('and scaffold passes own offline QA', qaOk.valid === true && qaOk.score === 100);
+
+  const qaBad = await call('gtw_and_validate_mini_app', { html: '<script src="https://cdn.example.com/a.js"></script><script>alert(1)</script>' });
+  check('and validator flags CDN & alert', qaBad.valid === false && qaBad.issues.length >= 2);
+
+  const dl = await call('gtw_and_classify_downloads', { files: ['demo.mp4', 'demo.mp4', 'app.apk', 'notes.pdf'] });
+  check('and download classifier collision-safe', dl.total_files === 4 && dl.moves[1].target.includes('(1).mp4') && dl.moves[2].target.startsWith('📱 APKs/'));
+
+  const dr = await call('gtw_and_format_disk_report', { items: [{ path: '/a', bytes: 1000 }, { path: '/b', bytes: 3000 }] });
+  check('and disk report sorts largest first', dr.top_items[0].path === '/b' && dr.top_items[0].pct === 75);
+}
+
+// 7. Test pc-plugin-genius-trading-wallah (5 tools)
+{
+  const { manifest, call } = loadWorker('pc-plugin-genius-trading-wallah');
+  assert.equal(manifest.mcp_tools.length, 5);
+
+  const st = await call('gtw_pc_status');
+  check('pc status', st.skills_count === 5);
+
+  const badP = await call('gtw_pc_check_safe_path', { path: 'C:\\Windows\\System32' });
+  const goodP = await call('gtw_pc_check_safe_path', { path: 'D:\\Antigravity\\Downloads' });
+  check('pc path guard blocks System32', badP.safe === false && goodP.safe === true);
+
+  const dup = await call('gtw_pc_plan_duplicates', {
+    files: [
+      { path: 'a.mp4', size: 1024, partial_hash: 'p1', full_hash: 'f1' },
+      { path: 'b.mp4', size: 1024, partial_hash: 'p1', full_hash: 'f1' },
+      { path: 'c.mp4', size: 2048 }
+    ]
+  });
+  check('pc 3-stage duplicate planner', dup.stage_summary.exact_duplicate_groups === 1 && dup.reclaimable_bytes === 1024);
+
+  const cmd = await call('gtw_pc_build_cleanup_cmd', { os: 'windows', target_path: 'D:\\Antigravity\\Temp' });
+  check('pc cleanup dry-run cmd', cmd.mode === 'dry_run_preview' && cmd.updater_cmd.includes('winget'));
+
+  const stats = await call('gtw_pc_calc_storage_stats', { categories: [{ name: 'temp', bytes: 100 }, { name: 'dupes', bytes: 300 }] });
+  check('pc storage stats math', stats.total_reclaimable_bytes === 400 && stats.breakdown[0].name === 'dupes');
+}
+
+// 8. Test canva-plugin-genius-trading-wallah (6 tools)
+{
+  const { manifest, call } = loadWorker('canva-plugin-genius-trading-wallah');
+  assert.equal(manifest.mcp_tools.length, 6);
+
+  await call('gtw_canva_save_brand_kit', { name: 'GTW', colors: ['#0F172A', '#10B981'], fonts: ['Montserrat'] });
+  const kits = await call('gtw_canva_get_brand_kits');
+  const st = await call('gtw_canva_status');
+  check('canva brand kit storage', kits.count === 1 && st.saved_brand_kits === 1);
+
+  const bc = await call('gtw_canva_check_brand', { brand_kit_name: 'GTW', design_colors: ['#0F172A', '#FF0000'], design_fonts: ['Montserrat', 'Comic Sans'] });
+  check('canva brand checker catches off-brand', bc.compliant === false && bc.off_brand_colors.length === 1 && bc.off_brand_fonts[0] === 'Comic Sans');
+
+  const rs = await call('gtw_canva_get_resize_specs', { platform: 'youtube_thumbnail' });
+  check('canva resize specs', rs.width === 1280 && rs.height === 720);
+
+  const csvOk = await call('gtw_canva_validate_bulk_csv', { csv: 'quote,author\n"Stay hungry",Steve\n"Build fast",GTW' });
+  const csvBad = await call('gtw_canva_validate_bulk_csv', { csv: 'quote,author\nOnlyOneCol' });
+  check('canva csv validator', csvOk.valid === true && csvOk.data_rows === 2 && csvBad.valid === false);
+}
+
+// 9. Test image-making-plugin-genius-trading-wallah (5 tools)
+{
+  const { manifest, call } = loadWorker('image-making-plugin-genius-trading-wallah');
+  assert.equal(manifest.mcp_tools.length, 5);
+
+  const st = await call('gtw_img_status');
+  check('img status', st.skills_count === 5);
+
+  const cs = await call('gtw_img_get_canvas_specs', { format: 'ebook_cover' });
+  check('img canvas specs', cs.width === 1600 && cs.height === 2560);
+
+  const ctHigh = await call('gtw_img_check_contrast', { foreground: '#FFFFFF', background: '#0F172A' });
+  const ctLow = await call('gtw_img_check_contrast', { foreground: '#777777', background: '#888888' });
+  check('img WCAG contrast calculator', ctHigh.aaa_normal_text === true && ctLow.aa_normal_text === false);
+
+  const pr = await call('gtw_img_build_poster_prompt', { subject: 'Dramatic gold coin exploding', format: 'youtube_thumbnail', headline_text: 'BIG CRASH' });
+  check('img poster prompt builder', pr.width === 1280 && pr.prompt.includes('BIG CRASH'));
+
+  const lc = await call('gtw_img_lint_thumbnail_copy', { text: 'बड़ा सच!' });
+  check('img thumbnail copy linter flags Devanagari', lc.mobile_ready === true && lc.has_devanagari === true);
+}
+
+// 10. Verify every audio path in catalog.json exists on disk!
 for (const plugin of ['video-making-plugin-genius-trading-wallah', 'video-editors-plugin-genius-trading-wallah']) {
   const cat = JSON.parse(fs.readFileSync(path.join(ROOT, plugin, 'assets/audio/catalog.json'), 'utf8'));
   for (const item of [...cat.sfx, ...cat.bgm]) {
@@ -192,4 +305,4 @@ for (const plugin of ['video-making-plugin-genius-trading-wallah', 'video-editor
   totalCalls++;
 }
 
-console.log(`PASS: All 4 worker.js servers, 27 live MCP tools, error paths, storage roundtrips, and 72 audio assets passed (${totalCalls} assertions)!`);
+console.log(`PASS: All 9 worker.js servers, 54 live MCP tools, error paths, storage roundtrips, and 72 audio assets passed (${totalCalls} assertions)!`);
