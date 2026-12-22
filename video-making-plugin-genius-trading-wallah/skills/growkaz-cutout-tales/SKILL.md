@@ -5,7 +5,7 @@ description: "Make narrated 2D cutout/puppet-style story scenes (flat vector adu
 
 # GrowKaz Cutout Tales
 
-> **Prerequisites & Auto-Install**: Before running this skill on a new machine, ensure the core video tools (`FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) are installed using the `video-tools-installer` skill (`skills/video-tools-installer/scripts/install.sh`).
+> **Prerequisites & Auto-Install**: Before running this skill on a new machine, ensure the core video tools (`FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) are installed using the `font-installer` skill (`skills/font-installer/scripts/install.sh`).
 
 A Grow With Kaz video style: "What if you were born as…" storybook explainers in flat-vector **cutout / puppet animation**. Characters are layered rigs that barely move, and the camera and overlays carry the energy. Everything is drawn in code (Python + pycairo) and piped to ffmpeg, so it renders locally with no assets.
 

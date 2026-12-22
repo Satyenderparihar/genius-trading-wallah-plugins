@@ -3,7 +3,7 @@ name: kids-motivation-2d
 description: Create complete vertical 9:16 kids motivational 2D cartoon animation videos end to end. Offers three original child-friendly motivational story ideas, writes engaging scripts in Hindi, Hinglish, or English, accepts the user's voiceover audio, creates colorful expressive 2D cartoon characters and animated scenes, synchronizes character actions, facial expressions, dialogue, captions, music and sound effects, renders a finished animated MP4, performs visual and audio quality checks, and creates YouTube titles, descriptions, hashtags and tags on request. Use whenever the user mentions RicksClips-Engine, invokes this skill, or asks for kids animation, motivational cartoon stories, short videos, story topics, scripts, or SEO for kids videos.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../video-tools-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
+> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
 
 
 # KidsMotivation-2D Engine

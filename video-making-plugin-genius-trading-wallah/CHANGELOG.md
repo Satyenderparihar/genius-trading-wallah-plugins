@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.5.1 (2026-12-22)
+- Renamed `font-installer` -> `font-installer` with 25 bundled Display Fonts (Hindi/Devanagari, English, Nepali) + video production tools setup, and updated `/video-making` menu references.
+
 ## v1.4.0 (2026-12-22)
 - Added 1 automated Shorts generation pipeline skill from `@luckydecode` reel (15 total skills):
   - `moneyprinter-turbo-shorts` (MIT, `harry0703/MoneyPrinterTurbo`)

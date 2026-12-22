@@ -356,6 +356,12 @@
       "path": "video-making-plugin-genius-trading-wallah/skills/evidence-board-doc/SKILL.md"
     },
     {
+      "name": "font-installer",
+      "description": "Installs curated Display Fonts (25 static .ttf/.otf fonts for English, Hindi/Devanagari, and Nepali typography) plus core programmatic video creation tools (FFmpeg, HyperFrames, Remotion, GSAP, auto-editor, edge-tts, and Piper/Faster-Whisper on supported platforms). Use whenever the user asks to install display fonts, fix Hindi/Devanagari rendering, or set up video production tools.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "path": "video-making-plugin-genius-trading-wallah/skills/font-installer/SKILL.md"
+    },
+    {
       "name": "growkaz-cutout-tales",
       "description": "Make narrated 2D cutout/puppet-style story scenes (flat vector adult characters, layered dusk sets, slow camera push-ins, pop-in name tags, stamps, star ratings, speech bubbles) rendered to MP4 for Grow With Kaz.",
       "plugin": "video-making-plugin-genius-trading-wallah",
@@ -420,12 +426,6 @@
       "description": "Master launcher and overview for all Genius Trading Wallah 2D/3D video making, documentary, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin/SKILL.md"
-    },
-    {
-      "name": "video-tools-installer",
-      "description": "Installs core programmatic video creation tools (FFmpeg, HyperFrames, Remotion, GSAP, auto-editor, edge-tts, and Piper/Faster-Whisper on supported platforms) plus curated Display Fonts (English, Hindi/Devanagari, Nepali) for crisp mobile and documentary typography. Use when the user asks to install or set up video production tools or display fonts.",
-      "plugin": "video-making-plugin-genius-trading-wallah",
-      "path": "video-making-plugin-genius-trading-wallah/skills/video-tools-installer/SKILL.md"
     },
     {
       "name": "image-making",

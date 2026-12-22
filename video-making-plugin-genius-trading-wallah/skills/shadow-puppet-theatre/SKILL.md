@@ -3,7 +3,7 @@ name: shadow-puppet-theatre
 description: Shadow Puppet Theatre kit — Black lace-cut puppets on rods behind a lamp-lit cloth screen, drawn in code in the browser with synthesized sound, storyboard runner, 16:9 player, and 9:16 vertical reel builder.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../video-tools-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
+> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
 
 
 # Shadow Puppet Theatre Kit

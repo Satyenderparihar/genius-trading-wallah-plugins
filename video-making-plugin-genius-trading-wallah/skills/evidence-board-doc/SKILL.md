@@ -3,7 +3,7 @@ name: evidence-board-doc
 description: Guided end-to-end pipeline for creating professionally edited 1080p evidence-board documentary videos in code with continuous camera work, pinned cards, maps, pixel-accurate red annotations, typed labels, stamps, vintage 2D silent-film inserts, and synthesized music/SFX across recent news, historical, and UFO documentary topics (60 seconds to 20 minutes). Use when the user asks to "use this skill", "use the aigeek documentary skill", "make an aigeek documentary", "make a documentary video", "make an evidence-board video", "animate this history script", or "turn my voiceover into a documentary".
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../video-tools-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
+> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
 
 
 # Gemini 4 Neon Documentary

@@ -3,7 +3,7 @@ name: documentary-2d-animation
 description: End-to-end 2D flat-vector documentary animation director and video generator in the Depth Theory style, built for Indian audiences with Hinglish/Hindi voiceover. Use when the user asks to suggest a real historical or nature documentary story, write a timed Hinglish narration script and shot-by-shot storyboard, preview storyboard frames, or generate a 1080p 30fps 2D vector animated documentary video synced to a Hinglish/Hindi voiceover and sound effects.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../video-tools-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
+> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
 
 # **Documentary 2D Animation (Indian Audience \- Hinglish/Hindi)**
 

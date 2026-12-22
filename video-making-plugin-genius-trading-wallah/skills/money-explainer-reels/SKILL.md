@@ -3,7 +3,7 @@ name: money-explainer-reels
 description: Make short illustrated money and economics explainer videos in very simple Hinglish (inflation, compound interest, EMI, saving, UPI, GST, salary vs prices), 9:16, 16:9 or both, from idea to voiceover-timed MP4. Use whenever someone asks for a money or finance explainer video, reel, short or script, or invokes this skill; start the workflow at Stage 1 instead of describing the skill.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../video-tools-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
+> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
 
 
 # Money explainer reels: idea -> script -> voiceover -> finished MP4

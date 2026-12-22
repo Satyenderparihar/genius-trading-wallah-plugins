@@ -3,7 +3,7 @@ name: mystery-documentary-skill
 description: Create monetization-safe, high-retention, human-touch Roman Hinglish mystery documentary videos and multi-episode investigative documentary series for YouTube using a code-driven cinematic documentary visual engine with silent video-only generation, optional post-production voiceover, evidence-led storytelling, archival-style visuals, maps, timelines, recreations, and zero watermarks (Mystery Documentary skill). Use whenever the user pastes this skill, asks for mystery documentary ideas, wants to write a natural Hindi/Hinglish documentary narration script, plans an investigative series, or wants to render a documentary video. Works on both Gemini and Claude.
 ---
 
-> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../video-tools-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
+> **Prerequisites & Auto-Install**: Before using this skill on a new machine, automatically run `bash ../font-installer/scripts/install.sh` (or install `FFmpeg`, `HyperFrames`, `Remotion`, `GSAP`, `auto-editor`, `edge-tts`, and `piper-tts`/`faster-whisper` on supported platforms) so all required video tools are ready in one go.
 
 
 # Mystery Documentary Studio (v13 — Visual-Only Prompt Edition)

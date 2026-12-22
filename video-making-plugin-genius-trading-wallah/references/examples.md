@@ -16,7 +16,7 @@
 - `story-shorts-3d`
 - `video-making`
 - `video-making-plugin`
-- `video-tools-installer`
+- `font-installer`
 
 ## Copy-Paste Examples
 - **Prompt**: Make a 2D documentary on AI history

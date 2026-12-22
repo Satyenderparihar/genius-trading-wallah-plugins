@@ -19,7 +19,7 @@ This plugin bundles specialized video production skills for Shorts, Reels, and l
 - `mystery-documentary-skill` — Mystery & thriller documentaries
 - `shadow-puppet-theatre` — Shadow puppet style storytelling
 - `story-shorts-3d` — 3D story Shorts
-- `video-tools-installer` — Video production tools setup
+- `font-installer` — Display Fonts (Hindi/English/Nepali) & Video production tools setup
 
 ## Usage
 Ask for any style (e.g., *"Make a 2D documentary on..."* or *"Create a money explainer Reel"*) and the matching skill will be activated automatically.
