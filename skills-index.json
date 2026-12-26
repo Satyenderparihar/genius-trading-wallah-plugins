@@ -604,7 +604,7 @@
     {
       "id": "plu",
       "name": "plu",
-      "description": "Universal Genius Trading Wallah Plugin Launcher — displays all installed Genius Trading Wallah plugins and opens a 1-click selection popup whenever the user types /plu or /plu:.",
+      "description": "Universal Genius Trading Wallah Plugin Launcher — displays all 10 installed Genius Trading Wallah plugins (87 skills) and opens a 2-step 1-click selection popup (Plugin -> Skill) whenever the user types /plu or /plu:.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/plu.md",
       "path": "skill-creator-repair-installer-plugin/skills/plu/SKILL.md"
