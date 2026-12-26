@@ -26,3 +26,14 @@ Load on demand via `get_skill_file` (never bloat initial context): `references/a
 | Single-file offline mini web apps, mobile disk/download tools | `android-plugin-genius-trading-wallah` |
 | Windows PC optimizer, disk cleaner, RAM booster, SHA-256 duplicate finder | `pc-plugin-genius-trading-wallah` |
 | Creating, repairing, testing, converting to MCP, installing skills/plugins | `skill-creator-repair-installer-plugin` |
+
+---
+
+## Auto-Popup Skill Menu (Bare Plugin Invocation)
+
+Whenever the user sends ONLY this main plugin (e.g. `/plu:gtw-tools` or `gtw-tools`) **without naming a specific skill or task**, do NOT dump long text or guess a task. **Immediately call `ask_question`** to present the skills below as 1-click popup choices (if a host limits options per call, group them by category first, then show the chosen group's skills). As soon as the user picks a skill, read its `skills/<skill>.md` (or `skills/<skill>/SKILL.md`) and start its workflow immediately.
+
+**Available skills in `gtw-tools` (GTW · AI Productivity & Writing Utilities, 3 total):**
+- `ai-token-saved-with-headroom` — Compression proxy stripping repetitive terminal logs and raw…
+- `email-and-application-creator-any-topic` — Automatically researches official contacts, guidelines, or…
+- `voice-builder` — Build a personalised voice profile inside a Codex or Claude…
