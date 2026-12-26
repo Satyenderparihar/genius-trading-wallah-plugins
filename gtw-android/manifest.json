@@ -6,9 +6,10 @@
   "description": "3 Android & mobile utility skills + 5 live MCP tools: single-file offline-first HTML5/CSS/JS mini web app scaffolder & QA validator, collision-safe Downloads folder auto-classifier, and read-only disk space report formatter.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "icons": {
-    "128": "icon.png"
+    "128": "icon.png",
+    "256": "icon.png"
   },
   "skills": "skills",
   "keywords": [

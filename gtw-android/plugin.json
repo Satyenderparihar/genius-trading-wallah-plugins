@@ -7,7 +7,7 @@
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/android-plugin-genius-trading-wallah",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "skills": [
     "skills/disk-space-analyzer",
     "skills/download-folder-auto-sorter",

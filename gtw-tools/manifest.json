@@ -6,9 +6,10 @@
   "description": "3 general AI productivity & writing skills + 6 live MCP tools: Headroom token compression (preserving errors/paths/numbers), bilingual EN+HI email & application drafter, and brand voice-profile analyzer & storage.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "icons": {
-    "128": "icon.png"
+    "128": "icon.png",
+    "256": "icon.png"
   },
   "skills": "skills",
   "keywords": [

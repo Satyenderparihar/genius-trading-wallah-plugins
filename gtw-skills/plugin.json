@@ -7,7 +7,7 @@
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/skill-creator-repair-installer-plugin",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "skills": [
     "skills/plu",
     "skills/plugin-creator",
