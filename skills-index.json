@@ -186,14 +186,6 @@
       "path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
     },
     {
-      "id": "video-link-to-notes-everything",
-      "name": "video-link-to-notes-everything",
-      "description": "Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.",
-      "plugin": "youtube-plugin-genius-trading-wallah",
-      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything.md",
-      "path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything/SKILL.md"
-    },
-    {
       "id": "viral-captions-and-ctas",
       "name": "viral-captions-and-ctas",
       "description": "Write captions, on-screen text, hashtags, and CTAs for short-form video that earn saves and sends without tripping engagement-bait penalties. Use when someone asks for a viral caption, an instagram caption or tiktok caption or video caption, wants to fix a weak cta or call to action, asks about hashtag strategy and whether to add hashtags, wonders what the right pinned comment or comment seeding play is, or needs a gut check on whether their copy is engagement bait. Covers caption length sweet spots per platform, the first-line cutoff, on-screen text patterns for muted watching, native versus cross-posted copy, how hashtags actually work now, send-driving and save-driving CTAs, pinned comment tactics, and the anti-patterns that suppress reach. Pattern-based guidance grounded in how captions and CTAs tend to perform; it improves the odds, it does not guarantee virality.",
@@ -436,7 +428,7 @@
     {
       "id": "voiceover-master",
       "name": "voiceover-master",
-      "description": "Generate high-retention, viral Reels-style Hindi/Hinglish voiceovers using Satyanarayan Verma's Cartesia sonic-3 cloned voice (Studio Punchy & Crazy Viral presets) or free unlimited edge-tts neural fallback.",
+      "description": "Generate high-retention Hindi/Hinglish voiceovers using an interactive selection menu: Google Colab T4 GPU voice cloning (VoxCPM2 48kHz Studio Pro with real emotion / OmniVoice 24kHz Fast Long-Form), Cartesia sonic-3, Google AI Studio, or free unlimited edge-tts fallback.",
       "plugin": "video-editors-plugin-genius-trading-wallah",
       "antigem_path": "video-editors-plugin-genius-trading-wallah/skills/voiceover-master.md",
       "path": "video-editors-plugin-genius-trading-wallah/skills/voiceover-master/SKILL.md"
@@ -696,6 +688,14 @@
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter.md",
       "path": "skill-creator-repair-installer-plugin/skills/skill-to-mcp-converter/SKILL.md"
+    },
+    {
+      "id": "openreply-instagram-dm",
+      "name": "openreply-instagram-dm",
+      "description": "Configure, deploy, and customize the bundled OpenReply self-hosted Instagram comment-to-DM automation app (Next.js, Prisma, PostgreSQL, Redis, Meta API / Zernio worker).",
+      "plugin": "instagram-plugin-genius-trading-wallah",
+      "antigem_path": "instagram-plugin-genius-trading-wallah/skills/openreply-instagram-dm.md",
+      "path": "instagram-plugin-genius-trading-wallah/skills/openreply-instagram-dm/SKILL.md"
     }
   ]
 }
