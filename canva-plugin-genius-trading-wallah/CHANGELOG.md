@@ -1,5 +1,9 @@
 # Changelog — canva-plugin-genius-trading-wallah
 
+## v1.5.1
+- Added cross-platform `scripts/canva_pro_check.py` (Android/AntiGem, macOS, Windows, Linux) to auto-verify Canva CLI install, apply the 1-line AntiGem `clipboardy` `PREFIX` patch (`--fix-antigem`), confirm login, and detect active **Canva Pro** capabilities.
+- Added automatic Canva Pro preflight rule to `rules/AGENTS.md`.
+
 ## v1.5.0
 - Added 8 official Canva skills from `canva-sdks/canva-skills` with AntiGem Canva Pro CLI (`canva api`) adapter notes: `canva-agent-guide`, `canva-autofill`, `canva-create-flyer`, `canva-instagram-post`, `canva-product-ad`, `canva-social-media-campaign`, `canva-template-autofill-setup`, `canva-thumbnail-maker` (10 → 18 skills).
 

@@ -6,8 +6,9 @@ Active across all **18 skills**: `canva`, `canva-agent-guide`, `canva-autofill`,
 
 1. **Closed-Loop Execution:** Follow **Preflight / Look → Plan → Execute → Verify / QA → Deliver**. Never skip verification or report success without checking actual output files.
 2. **Safe, Organized Output:** Non-destructive by default. Keep outputs inside the active workspace (`D:\Antigravity\<project>\` on Windows; `~/Antigravity/<project>/` on Android/Termux/Linux/macOS) and provide clickable `file:///` links.
-3. **Closed-Loop Canva Workflow (`references/antigem-workflow.md`):** Auto-detect Canva CLI (`canva api`) or MCP tools, inspect the existing design/brand kit/comments before editing, use `ask_question` for target formats/platforms, batch resize/bulk operations, and confirm before overwriting live published designs.
-4. **Token Safety & Clean Output:** Never print OAuth tokens/API keys; return clickable `file:///` links to exported files and summary tables.
+3. **Automatic Canva Pro Preflight (`scripts/canva_pro_check.py`):** Before any Canva task (on Android/AntiGem, macOS, Windows, or Linux), automatically run `python3 scripts/canva_pro_check.py --fix-antigem --pretty` (use `python` on Windows) to verify CLI installation, AntiGem `clipboardy` `PREFIX` patch, login status, and active **Canva Pro** capabilities (`resize`, `background_removal`, `export_png_transparency`, `brand_template`, `autofill`). Never print credentials or read `~/.canva-cli/credentials`; if CLI is missing, ask user permission before running `npm install -g @canva/cli@latest`.
+4. **Closed-Loop Canva Workflow (`references/antigem-workflow.md`):** Auto-detect Canva CLI (`canva api`) or MCP tools, inspect the existing design/brand kit/comments before editing, use `ask_question` for target formats/platforms, batch resize/bulk operations, and confirm before overwriting live published designs.
+5. **Token Safety & Clean Output:** Never print OAuth tokens/API keys; return clickable `file:///` links to exported files and summary tables.
 
 ## Progressive Disclosure References
 
