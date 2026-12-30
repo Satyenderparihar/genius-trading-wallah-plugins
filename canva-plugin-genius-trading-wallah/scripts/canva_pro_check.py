@@ -162,7 +162,10 @@ def check_canva(fix_antigem: bool = False, profile: str | None = None) -> dict:
         result["display_name"] = data_p.get("data", {}).get("profile", {}).get("display_name")
     else:
         login_cmd = "canva login --mode callback" if "android" in plat else "canva login"
-        result["next_step"] = f"Not logged in. Run: {login_cmd}"
+        result["next_step"] = (
+            f"LOGIN REQUIRED: One-time sign-in to YOUR own Canva account is required "
+            f"(this plugin never ships shared credentials). Run: {login_cmd}"
+        )
         return result
 
     rc_c, out_c, err_c = run_cmd([canva_bin, "api", "users", "capabilities", *prof_args])

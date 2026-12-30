@@ -2,7 +2,7 @@
   "id": "canva-plugin-genius-trading-wallah",
   "name": "canva-plugin-genius-trading-wallah",
   "displayName": "GTW · Canva Design & Brand Studio",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "18 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/canva-skills",

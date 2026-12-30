@@ -1,5 +1,8 @@
 # Changelog — canva-plugin-genius-trading-wallah
 
+## v1.5.2
+- Clarified mandatory one-time per-user Canva login prompt in `scripts/canva_pro_check.py` and `rules/AGENTS.md` (public plugin never shares credentials; new users always sign in to their own Canva account).
+
 ## v1.5.1
 - Added cross-platform `scripts/canva_pro_check.py` (Android/AntiGem, macOS, Windows, Linux) to auto-verify Canva CLI install, apply the 1-line AntiGem `clipboardy` `PREFIX` patch (`--fix-antigem`), confirm login, and detect active **Canva Pro** capabilities.
 - Added automatic Canva Pro preflight rule to `rules/AGENTS.md`.
