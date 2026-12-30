@@ -1,6 +1,6 @@
 # GTW · Canva Design & Brand Studio — AntiGem Autopilot & Quality Rules
 
-Active across all **10 skills**: `canva`, `canva-brand-check`, `canva-bulk-create`, `canva-bulk-quote-maker`, `canva-cli`, `canva-design-feedback`, `canva-edit-design`, `canva-implement-feedback`, `canva-plugin`, `canva-resize-for-social-media`.
+Active across all **18 skills**: `canva`, `canva-agent-guide`, `canva-autofill`, `canva-brand-check`, `canva-bulk-create`, `canva-bulk-quote-maker`, `canva-cli`, `canva-create-flyer`, `canva-design-feedback`, `canva-edit-design`, `canva-implement-feedback`, `canva-instagram-post`, `canva-plugin`, `canva-product-ad`, `canva-resize-for-social-media`, `canva-social-media-campaign`, `canva-template-autofill-setup`, `canva-thumbnail-maker`.
 
 ## Golden Rules
 

@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "id": "canva-plugin-genius-trading-wallah",
   "name": "GTW · Canva Design & Brand Studio",
-  "version": "1.4.0",
-  "description": "10 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
+  "version": "1.5.0",
+  "description": "18 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
   "icon": "icon.svg",
@@ -30,7 +30,7 @@
   "mcp_tools": [
     {
       "name": "gtw_canva_status",
-      "description": "Show plugin status, all 10 Canva skills, and saved brand kits count.",
+      "description": "Show plugin status, all 18 Canva skills, and saved brand kits count.",
       "inputSchema": {
         "type": "object",
         "properties": {},

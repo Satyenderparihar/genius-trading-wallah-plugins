@@ -1,5 +1,8 @@
 # Changelog — canva-plugin-genius-trading-wallah
 
+## v1.5.0
+- Added 8 official Canva skills from `canva-sdks/canva-skills` with AntiGem Canva Pro CLI (`canva api`) adapter notes: `canva-agent-guide`, `canva-autofill`, `canva-create-flyer`, `canva-instagram-post`, `canva-product-ad`, `canva-social-media-campaign`, `canva-template-autofill-setup`, `canva-thumbnail-maker` (10 → 18 skills).
+
 ## v1.4.0
 - Added portable `scripts/canva_tools.py` CLI (`validate-csv`, `check-brand`, `resize-specs`, `self-test`).
 

@@ -1,5 +1,5 @@
 {
-  "total": 87,
+  "total": 96,
   "skills": [
     {
       "id": "ai-token-saved-with-headroom",
@@ -90,6 +90,22 @@
       "path": "pc-plugin-genius-trading-wallah/skills/pc-system-updater/SKILL.md"
     },
     {
+      "id": "canva-agent-guide",
+      "name": "canva-agent-guide",
+      "description": "Start here for any Canva task. Explains how to discover the Canva MCP tools and skills available in the current session, which tool to use for which design job, the shape every multi-step Canva workflow follows, and how to write a new Canva skill. Use whenever the user wants to create, edit, review, resize, brand-check, import, export, or bulk-produce a design, presentation, deck, slides, report, doc, poster, flyer, social post, image, or video, even when they do not name Canva; when it is unclear which Canva tool or skill applies; when no existing skill fits a multi-step Canva workflow; or when asked to build or update a Canva skill. For Canva product questions, use the Help Center or the connected help tool if available.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-agent-guide.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-agent-guide/SKILL.md"
+    },
+    {
+      "id": "canva-autofill",
+      "name": "canva-autofill",
+      "description": "Populate Canva Brand Templates (or existing Canva designs) with structured data through the Canva MCP autofill flow - find a template with data fields, read its field schema, map the user's content to those fields, upload any media, call autofill-design, and hand back the finished design. Use this skill whenever the user wants on-brand Canva output from data rather than from a blank prompt - \"fill in our template\", \"autofill\", \"use the brand template\", \"make one of these for each row / product / store / event\", \"merge this spreadsheet into Canva\", \"personalise this design for each customer\", \"refresh this design with the new numbers\", or any request that pairs a Canva template or template ID with names, copy, images, video or chart data. Also use it when a user asks why a template can't be autofilled or how to set one up for autofill. Prefer this over generating a new design whenever a suitable Brand Template exists.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-autofill.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-autofill/SKILL.md"
+    },
+    {
       "id": "canva-brand-check",
       "name": "canva-brand-check",
       "description": "Check a Canva design against a brand kit and report where it diverges — off-palette colors, non-brand fonts, logo misuse, and off-tone copy. Read-only; makes no changes. Use when the user asks \\\"is this on brand\\\", \\\"check this against our brand kit\\\", \\\"do a brand review\\\", \\\"does this match our brand guidelines\\\", or \\\"brand-check my design\\\".",
@@ -122,6 +138,14 @@
       "path": "canva-plugin-genius-trading-wallah/skills/canva-cli/SKILL.md"
     },
     {
+      "id": "canva-create-flyer",
+      "name": "canva-create-flyer",
+      "description": "Create a new single-page flyer in Canva from a brief. Collects the facts the flyer must carry, settles paper size and brand starting point, generates an editable design, checks every date, price and contact detail against the source, repairs defects, and returns the edit link plus a print-ready file when asked. Use when the user asks to \"make a flyer\", \"design a flier for our event\", \"create a leaflet or handout\", \"I need something to pin up or hand out\", or wants a printable promo for an event, sale, opening, class, service, job ad or community notice, even if they do not name Canva. Creates a new design; never changes existing ones. Not for many flyers from a spreadsheet (use canva-bulk-create or canva-autofill), changes to an existing flyer (canva-edit-design), social sizes of a flyer (canva-resize-for-social-media), or Instagram posts (canva-instagram-post).",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-create-flyer.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-create-flyer/SKILL.md"
+    },
+    {
       "id": "canva-design-feedback",
       "name": "canva-design-feedback",
       "description": "Read a Canva design and return structured, actionable design feedback — visual hierarchy, copy/messaging, layout & spacing, consistency, readability, and accessibility. Read-only; makes no changes to the design. Use when the user asks to \\\"review my design\\\", \\\"give me feedback on this\\\", \\\"critique my deck/poster/flyer\\\", \\\"how can I improve this design\\\", or \\\"what's wrong with this slide\\\".",
@@ -146,6 +170,14 @@
       "path": "canva-plugin-genius-trading-wallah/skills/canva-implement-feedback/SKILL.md"
     },
     {
+      "id": "canva-instagram-post",
+      "name": "canva-instagram-post",
+      "description": "Create one editable Instagram feed post, Story, or multi-page carousel in Canva from a brief or brand reference.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-instagram-post.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-instagram-post/SKILL.md"
+    },
+    {
       "id": "canva-plugin",
       "name": "canva-plugin",
       "description": "Alias launcher for Canva Plugin — displays all 10 Genius Trading Wallah Canva skills and opens the 1-click selection popup whenever the user types /canva-plugin.",
@@ -154,12 +186,44 @@
       "path": "canva-plugin-genius-trading-wallah/skills/canva-plugin/SKILL.md"
     },
     {
+      "id": "canva-product-ad",
+      "name": "canva-product-ad",
+      "description": "Create an editable ecommerce product ad in Canva from the user's own product image. Takes product details from a message, a CSV or spreadsheet, a product page URL, or a connected store such as Shopify; uploads the product photo; generates the ad with create-design using the photo as a reference; confirms the product shown in the ad is the same product as the source photo; checks the price and offer against the source; repairs defects; and returns the edit link. Use when the user asks to \"make an ad for this product\", \"create a product ad\", \"turn this product photo into an ad\", \"make ads for these products from my catalogue\", \"promo for our new sneaker / bottle / sofa\", \"sale ad\", \"launch ad\", or wants a shoppable-looking social or marketplace creative built around a product shot, even if they do not name Canva. Handles up to five products per run. Creates a new design; never changes existing ones. Not for filling a tagged brand template (canva-autofill), a printable flyer (canva-create-flyer), other sizes of a finished ad (canva-resize-for-social-media), or a general Instagram post with no product (canva-instagram-post).",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-product-ad.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-product-ad/SKILL.md"
+    },
+    {
       "id": "canva-resize-for-social-media",
       "name": "canva-resize-for-social-media",
       "description": "Create channel-ready variants of an existing Canva campaign design. Use when users ask to resize or adapt one campaign for multiple social platforms, produce variants for each channel, turn landscape creative into vertical or square formats, create platform-specific versions, or prepare TikTok, Instagram, LinkedIn, Facebook, YouTube, Pinterest, X, or custom-dimension variations. When they ask for each channel or platform-ready variants and do not name placements or dimensions, use the default channel set in references/channel-formats.md. A named platform plus placement uses that file's lookup table. This skill creates resized copies and returns edit links; use edit-design separately when the user asks to recompose, adjust crop or safe areas, change copy, or use generative fill.",
       "plugin": "canva-plugin-genius-trading-wallah",
       "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-resize-for-social-media.md",
       "path": "canva-plugin-genius-trading-wallah/skills/canva-resize-for-social-media/SKILL.md"
+    },
+    {
+      "id": "canva-social-media-campaign",
+      "name": "canva-social-media-campaign",
+      "description": "Create a coordinated, editable social campaign in Canva from a brief, website, product image, document or existing design. Use for a campaign or a set of assets whose copy, crop and layout need adapting across formats or placements. Confirm the plan and use the user's chosen formats. The default Instagram set is a portrait post, a three-page carousel and a 15-second vertical video with a logo end card. A single Instagram design uses canva-instagram-post, size variants use canva-resize-for-social-media, and product-photo ads use canva-product-ad.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-social-media-campaign.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-social-media-campaign/SKILL.md"
+    },
+    {
+      "id": "canva-template-autofill-setup",
+      "name": "canva-template-autofill-setup",
+      "description": "Turn a Canva design into a reusable, fillable template. Use when someone wants to reuse, repurpose, scale or bulk-generate from a template, fill a design from emails, CRM, sheets or other data, or prep a design for autofill (e.g. \"I'll use this deck every week with fresh data\", \"make this fillable\", \"tag this template\"). Maps every text, image and chart element to named data fields, shows the schema for approval including what stays fixed, tags a working copy, checks the layout against the original, and hands back a reusable design. Not for one-off designs, resizing across social formats (use canva-resize-for-social-media), or filling a design that is already tagged.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-template-autofill-setup.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-template-autofill-setup/SKILL.md"
+    },
+    {
+      "id": "canva-thumbnail-maker",
+      "name": "canva-thumbnail-maker",
+      "description": "Create editable Canva YouTube thumbnails from a user's video or stills. When browser tools are available, research top thumbnails from the last 30 days in the video's category and use their design patterns to build a thumbnail with the user's real frames. Use whenever the user wants a YouTube thumbnail or thumbnail ideas, even if they only paste a video link.",
+      "plugin": "canva-plugin-genius-trading-wallah",
+      "antigem_path": "canva-plugin-genius-trading-wallah/skills/canva-thumbnail-maker.md",
+      "path": "canva-plugin-genius-trading-wallah/skills/canva-thumbnail-maker/SKILL.md"
     },
     {
       "id": "canva",
@@ -184,6 +248,14 @@
       "plugin": "youtube-plugin-genius-trading-wallah",
       "antigem_path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner.md",
       "path": "youtube-plugin-genius-trading-wallah/skills/last30days-trend-scanner/SKILL.md"
+    },
+    {
+      "id": "video-link-to-notes-everything",
+      "name": "video-link-to-notes-everything",
+      "description": "Convert ANY video source—YouTube, Instagram, Facebook, X/Twitter, TikTok, Google Drive, direct video URLs, 1,000+ yt-dlp supported sites, or local gallery video file paths (Shorts or long video)—into a comprehensive, zero-skip Markdown (.md) guide with full transcript/script, extracted web links, verbatim prompts/commands, and crisp 4K-quality screenshots of key moments. Use whenever the user shares any video link or local video file path and asks for a guide, notes, or documentation.",
+      "plugin": "youtube-plugin-genius-trading-wallah",
+      "antigem_path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything.md",
+      "path": "youtube-plugin-genius-trading-wallah/skills/video-link-to-notes-everything/SKILL.md"
     },
     {
       "id": "viral-captions-and-ctas",
@@ -604,7 +676,7 @@
     {
       "id": "plu",
       "name": "plu",
-      "description": "Universal Genius Trading Wallah Plugin Launcher — displays all installed Genius Trading Wallah plugins and opens a 1-click selection popup whenever the user types /plu or /plu:.",
+      "description": "Universal Genius Trading Wallah Plugin Launcher — displays all 10 installed Genius Trading Wallah plugins (87 skills) and opens a 2-step 1-click selection popup (Plugin -> Skill) whenever the user types /plu or /plu:.",
       "plugin": "skill-creator-repair-installer-plugin",
       "antigem_path": "skill-creator-repair-installer-plugin/skills/plu.md",
       "path": "skill-creator-repair-installer-plugin/skills/plu/SKILL.md"
