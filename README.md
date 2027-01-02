@@ -1,4 +1,4 @@
-# Genius Trading Wallah — AntiGem Plugin Repository
+# GTW Plugins — AntiGem Plugin Repository
 
 [![Validate AntiGem Plugins](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml)
 

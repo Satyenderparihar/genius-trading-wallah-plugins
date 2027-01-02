@@ -36,7 +36,7 @@ def main() -> None:
             f"| [**{name}**]({p['path']}/) (`{p['id']}`) | `v{ver}` | {len(skills)} | {mcp_str} | {asset_str} | {desc} |"
         )
 
-    readme = f"""# Genius Trading Wallah — AntiGem Plugin Repository
+    readme = f"""# GTW Plugins — AntiGem Plugin Repository
 
 [![Validate AntiGem Plugins](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml)
 
