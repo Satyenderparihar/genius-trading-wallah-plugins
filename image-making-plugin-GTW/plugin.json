@@ -9,11 +9,11 @@
   "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
-    "skills/image-making",
-    "skills/img-to-script",
-    "skills/pdf-ebook-cover-generator",
-    "skills/poster-maker",
-    "skills/thumbnail-director"
+    "skills/GTW-image-making",
+    "skills/GTW-img-to-script",
+    "skills/GTW-pdf-ebook-cover-generator",
+    "skills/GTW-poster-maker",
+    "skills/GTW-thumbnail-director"
   ],
   "suggestedPrompts": [
     "/image-making — Show all image making skills and pick one to start",

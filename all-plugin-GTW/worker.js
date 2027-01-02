@@ -3,7 +3,7 @@
 
 const PLUGIN_ID = 'all-plugin-GTW';
 const PLUGIN_VERSION = '1.7.0';
-const SKILLS = ['ai-token-saved-with-headroom', 'email-and-application-creator-any-topic', 'voice-builder'];
+const SKILLS = ['GTW-ai-token-saved-with-headroom', 'GTW-email-and-application-creator-any-topic', 'GTW-voice-builder'];
 
 const ANSI_RE = /\x1B\[[0-9;]*[A-Za-z]/g;
 const KEEP_RE = /(error|exception|traceback|failed|fatal|warning|warn|assert|line \d+|:\d+:\d+|\/[\w./-]+|[A-Za-z]:\\[\w.\\/-]+)/i;

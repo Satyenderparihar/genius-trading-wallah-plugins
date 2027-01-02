@@ -3,7 +3,7 @@
 
 const PLUGIN_ID = 'pc-plugin-GTW';
 const PLUGIN_VERSION = '1.5.0';
-const SKILLS = ['duplicate-file-finder-any-device', 'pc-disk-cleaner', 'pc-optimizer-master', 'pc-ram-booster', 'pc-system-updater'];
+const SKILLS = ['GTW-duplicate-file-finder-any-device', 'GTW-pc-disk-cleaner', 'GTW-pc-optimizer-master', 'GTW-pc-ram-booster', 'GTW-pc-system-updater'];
 
 const BLOCKED_PATTERNS = [
   /^[a-z]:\\?$/i,

@@ -9,10 +9,10 @@
   "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
-    "skills/duplicate-file-finder-any-device",
-    "skills/pc-disk-cleaner",
-    "skills/pc-optimizer-master",
-    "skills/pc-ram-booster",
-    "skills/pc-system-updater"
+    "skills/GTW-duplicate-file-finder-any-device",
+    "skills/GTW-pc-disk-cleaner",
+    "skills/GTW-pc-optimizer-master",
+    "skills/GTW-pc-ram-booster",
+    "skills/GTW-pc-system-updater"
   ]
 }

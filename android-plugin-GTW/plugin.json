@@ -9,9 +9,9 @@
   "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
-    "skills/disk-space-analyzer",
-    "skills/download-folder-auto-sorter",
-    "skills/prompt-to-mini-app-builder"
+    "skills/GTW-disk-space-analyzer",
+    "skills/GTW-download-folder-auto-sorter",
+    "skills/GTW-prompt-to-mini-app-builder"
   ],
   "suggestedPrompts": [
     "/mini-web-tool-generator Build a compound interest calculator",

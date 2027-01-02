@@ -25,7 +25,7 @@ def main() -> None:
         if audio_cat.exists():
             ac = json.loads(audio_cat.read_text(encoding="utf-8"))
             assets_note.append(f"{len(ac['sfx'])} SFX + {len(ac['bgm'])} BGM")
-        fonts_dir = pdir / "skills" / "font-installer" / "assets" / "fonts"
+        fonts_dir = pdir / "skills" / "GTW-font-installer" / "assets" / "fonts"
         if fonts_dir.is_dir():
             fcnt = len([f for f in fonts_dir.rglob("*") if f.is_file() and f.suffix.lower() in {".ttf", ".otf"}])
             assets_note.append(f"{fcnt} Fonts")

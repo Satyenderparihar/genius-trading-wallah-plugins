@@ -9,8 +9,8 @@
   "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
-    "skills/ai-token-saved-with-headroom",
-    "skills/email-and-application-creator-any-topic",
-    "skills/voice-builder"
+    "skills/GTW-ai-token-saved-with-headroom",
+    "skills/GTW-email-and-application-creator-any-topic",
+    "skills/GTW-voice-builder"
   ]
 }

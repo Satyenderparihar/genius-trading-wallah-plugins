@@ -5,9 +5,9 @@ const PLUGIN_ID = 'video-editors-plugin-GTW';
 const PLUGIN_VERSION = '1.8.0';
 
 const SKILLS = [
-  'ai-shorts-clipper', 'audio-loudness-ducking', 'auto-silence-jumpcut', 'video-compressor-optimizer',
-  'video-downloader-all-type-video', 'video-editor', 'video-watermark-cleaner', 'viral-captions-burner',
-  'voiceover-master'
+  'GTW-ai-shorts-clipper', 'GTW-audio-loudness-ducking', 'GTW-auto-silence-jumpcut', 'GTW-video-compressor-optimizer',
+  'GTW-video-downloader-all-type-video', 'GTW-video-editor', 'GTW-video-watermark-cleaner', 'GTW-viral-captions-burner',
+  'GTW-voiceover-master'
 ];
 
 const MODES = {

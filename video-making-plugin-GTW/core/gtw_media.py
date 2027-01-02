@@ -137,7 +137,7 @@ def cmd_preflight(_args: argparse.Namespace) -> int:
         ac = json.loads(audio_cat.read_text(encoding="utf-8"))
         sfx_cnt = len(ac.get("sfx", []))
         bgm_cnt = len(ac.get("bgm", []))
-    fonts_dir = PLUGIN_ROOT / "skills" / "font-installer" / "assets" / "fonts"
+    fonts_dir = PLUGIN_ROOT / "skills" / "GTW-font-installer" / "assets" / "fonts"
     fonts_cnt = len([f for f in fonts_dir.rglob("*") if f.is_file() and f.suffix.lower() in {".ttf", ".otf"}]) if fonts_dir.is_dir() else 0
     report = {
         "plugin": PLUGIN_ROOT.name,

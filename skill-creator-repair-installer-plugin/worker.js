@@ -5,10 +5,10 @@ const PLUGIN_ID = 'skill-creator-repair-installer-plugin';
 const PLUGIN_VERSION = '1.3.0';
 
 const SKILLS = [
-  'plu', 'plugin-creator', 'plugin-cross-platform-tester', 'plugin-version-releaser',
-  'skill-creator-autometically', 'skill-creator-plugin', 'skill-duplicate-merger',
-  'skill-installer', 'skill-plugin-creator-repair-installer', 'skill-repair',
-  'skill-to-mcp-converter'
+  'GTW-plu', 'GTW-plugin-creator', 'GTW-plugin-cross-platform-tester', 'GTW-plugin-version-releaser',
+  'GTW-skill-creator-autometically', 'GTW-skill-creator-plugin', 'GTW-skill-duplicate-merger',
+  'GTW-skill-installer', 'GTW-skill-plugin-creator-repair-installer', 'GTW-skill-repair',
+  'GTW-skill-to-mcp-converter'
 ];
 
 const ID_RE = /^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/;

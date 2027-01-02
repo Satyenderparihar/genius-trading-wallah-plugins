@@ -3,7 +3,7 @@
 
 const PLUGIN_ID = 'instagram-plugin-GTW';
 const PLUGIN_VERSION = '1.0.0';
-const SKILLS = ['openreply-instagram-dm'];
+const SKILLS = ['GTW-openreply-instagram-dm'];
 
 async function handleTool(tool, args) {
   switch (tool) {

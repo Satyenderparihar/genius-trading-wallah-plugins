@@ -9,15 +9,15 @@
   "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
-    "skills/ai-shorts-clipper",
-    "skills/audio-loudness-ducking",
-    "skills/auto-silence-jumpcut",
-    "skills/video-compressor-optimizer",
-    "skills/video-downloader-all-type-video",
-    "skills/video-editor",
-    "skills/video-watermark-cleaner",
-    "skills/viral-captions-burner",
-    "skills/voiceover-master"
+    "skills/GTW-ai-shorts-clipper",
+    "skills/GTW-audio-loudness-ducking",
+    "skills/GTW-auto-silence-jumpcut",
+    "skills/GTW-video-compressor-optimizer",
+    "skills/GTW-video-downloader-all-type-video",
+    "skills/GTW-video-editor",
+    "skills/GTW-video-watermark-cleaner",
+    "skills/GTW-viral-captions-burner",
+    "skills/GTW-voiceover-master"
   ],
   "suggestedPrompts": [
     "/video-editors — Show all video editing skills and pick one to start",

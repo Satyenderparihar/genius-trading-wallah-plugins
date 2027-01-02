@@ -2,11 +2,11 @@
 
 ## Included Skills (5)
 
-- `duplicate-file-finder-any-device` (`skills/duplicate-file-finder-any-device.md`)
-- `pc-disk-cleaner` (`skills/pc-disk-cleaner.md`)
-- `pc-optimizer-master` (`skills/pc-optimizer-master.md`)
-- `pc-ram-booster` (`skills/pc-ram-booster.md`)
-- `pc-system-updater` (`skills/pc-system-updater.md`)
+- `duplicate-file-finder-any-device` (`skills/GTW-duplicate-file-finder-any-device.md`)
+- `pc-disk-cleaner` (`skills/GTW-pc-disk-cleaner.md`)
+- `pc-optimizer-master` (`skills/GTW-pc-optimizer-master.md`)
+- `pc-ram-booster` (`skills/GTW-pc-ram-booster.md`)
+- `pc-system-updater` (`skills/GTW-pc-system-updater.md`)
 
 ## Copy-Paste Examples
 - **Prompt**: Check disk space on D drive and sort Downloads

@@ -3,7 +3,7 @@
 
 const PLUGIN_ID = 'android-plugin-GTW';
 const PLUGIN_VERSION = '1.5.0';
-const SKILLS = ['disk-space-analyzer', 'download-folder-auto-sorter', 'prompt-to-mini-app-builder'];
+const SKILLS = ['GTW-disk-space-analyzer', 'GTW-download-folder-auto-sorter', 'GTW-prompt-to-mini-app-builder'];
 
 const FOLDER_RULES = [
   { folder: '🎬 Videos', exts: ['mp4', 'mkv', 'mov', 'avi', 'webm', 'flv', 'm4v', '3gp'] },

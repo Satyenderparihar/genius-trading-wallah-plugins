@@ -5,13 +5,13 @@ const PLUGIN_ID = 'youtube-plugin-GTW';
 const PLUGIN_VERSION = '1.9.0';
 
 const SKILLS = [
-  'claude-youtube', 'last30days-trend-scanner', 'video-link-to-notes-everything', 'viral-captions-and-ctas',
-  'viral-hooks', 'viral-idea-validator', 'viral-instagram-reels', 'viral-short-form-ideas',
-  'viral-short-form', 'youtube-ab-title-thumbnail-tester', 'youtube-chapters-timestamps',
-  'youtube-comment-sentiment-bot', 'youtube-community-poll-engine', 'youtube-competitor-spy',
-  'youtube-reel-script-to-shorts', 'youtube-seo-optimizer', 'youtube-transcript-extractor',
-  'youtube-viral-topic-title-seo-growth-engine', 'yt-chapters', 'yt-dlp-research-toolkit',
-  'yt-edit', 'yt-package', 'yt-retention', 'yt-script', 'yt-viral'
+  'GTW-claude-youtube', 'GTW-last30days-trend-scanner', 'GTW-video-link-to-notes-everything', 'GTW-viral-captions-and-ctas',
+  'GTW-viral-hooks', 'GTW-viral-idea-validator', 'GTW-viral-instagram-reels', 'GTW-viral-short-form-ideas',
+  'GTW-viral-short-form', 'GTW-youtube-ab-title-thumbnail-tester', 'GTW-youtube-chapters-timestamps',
+  'GTW-youtube-comment-sentiment-bot', 'GTW-youtube-community-poll-engine', 'GTW-youtube-competitor-spy',
+  'GTW-youtube-reel-script-to-shorts', 'GTW-youtube-seo-optimizer', 'GTW-youtube-transcript-extractor',
+  'GTW-youtube-viral-topic-title-seo-growth-engine', 'GTW-yt-chapters', 'GTW-yt-dlp-research-toolkit',
+  'GTW-yt-edit', 'GTW-yt-package', 'GTW-yt-retention', 'GTW-yt-script', 'GTW-yt-viral'
 ];
 
 const POWER_WORDS = ['secret', 'truth', 'hidden', 'never', 'stop', 'mistake', 'exposed', 'shocking', 'viral', 'free', 'proven', 'real', 'best', 'hack', 'guide', 'how', 'why', 'rahasya', 'sach', 'galti', 'asli', 'kaise', 'kyun'];

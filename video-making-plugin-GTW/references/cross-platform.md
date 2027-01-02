@@ -7,8 +7,8 @@ All **Genius Trading Wallah** video plugins run across phone and desktop without
 Before rendering, silently verify: `ffmpeg`, `ffprobe`, `node`, `python3`/`python`, `yt-dlp`, `edge-tts`, and the **25 bundled Display Fonts** (`~/.local/share/fonts/display-fonts` on Unix/Termux).
 
 If anything is missing:
-- **Linux / macOS / Android-Termux:** `bash skills/font-installer/scripts/install.sh` (from plugin root) or `bash ../font-installer/scripts/install.sh` (from `skills/<skill>/`).
-- **Windows PowerShell:** `powershell -ExecutionPolicy Bypass -File skills\font-installer\scripts\install.ps1`.
+- **Linux / macOS / Android-Termux:** `bash skills/GTW-font-installer/scripts/install.sh` (from plugin root) or `bash ../GTW-font-installer/scripts/install.sh` (from `skills/<skill>/`).
+- **Windows PowerShell:** `powershell -ExecutionPolicy Bypass -File skills\GTW-font-installer\scripts\install.ps1`.
 
 ## 2. Platform Matrix
 

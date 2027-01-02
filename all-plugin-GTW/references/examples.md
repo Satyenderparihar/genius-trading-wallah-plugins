@@ -2,9 +2,9 @@
 
 ## Included Skills (3)
 
-- `ai-token-saved-with-headroom` (`skills/ai-token-saved-with-headroom.md`)
-- `email-and-application-creator-any-topic` (`skills/email-and-application-creator-any-topic.md`)
-- `voice-builder` (`skills/voice-builder.md`)
+- `ai-token-saved-with-headroom` (`skills/GTW-ai-token-saved-with-headroom.md`)
+- `email-and-application-creator-any-topic` (`skills/GTW-email-and-application-creator-any-topic.md`)
+- `voice-builder` (`skills/GTW-voice-builder.md`)
 
 ## Copy-Paste Examples
 - **Prompt**: Write a formal bank complaint email in English & Hindi

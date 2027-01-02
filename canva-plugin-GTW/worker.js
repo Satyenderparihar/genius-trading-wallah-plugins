@@ -4,9 +4,9 @@
 const PLUGIN_ID = 'canva-plugin-GTW';
 const PLUGIN_VERSION = '1.4.0';
 const SKILLS = [
-  'canva', 'canva-brand-check', 'canva-bulk-create', 'canva-bulk-quote-maker', 'canva-cli',
-  'canva-design-feedback', 'canva-edit-design', 'canva-implement-feedback', 'canva-plugin',
-  'canva-resize-for-social-media'
+  'GTW-canva', 'GTW-canva-brand-check', 'GTW-canva-bulk-create', 'GTW-canva-bulk-quote-maker', 'GTW-canva-cli',
+  'GTW-canva-design-feedback', 'GTW-canva-edit-design', 'GTW-canva-implement-feedback', 'GTW-canva-plugin',
+  'GTW-canva-resize-for-social-media'
 ];
 
 const RESIZE_SPECS = {

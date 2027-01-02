@@ -3,7 +3,7 @@
 
 const PLUGIN_ID = 'image-making-plugin-GTW';
 const PLUGIN_VERSION = '1.6.0';
-const SKILLS = ['image-making', 'img-to-script', 'pdf-ebook-cover-generator', 'poster-maker', 'thumbnail-director'];
+const SKILLS = ['GTW-image-making', 'GTW-img-to-script', 'GTW-pdf-ebook-cover-generator', 'GTW-poster-maker', 'GTW-thumbnail-director'];
 
 const CANVAS_SPECS = {
   youtube_thumbnail: { width: 1280, height: 720, aspect: '16:9', max_words: 4, max_mb: 2, safe_note: 'Avoid bottom-right YouTube timestamp badge.' },
