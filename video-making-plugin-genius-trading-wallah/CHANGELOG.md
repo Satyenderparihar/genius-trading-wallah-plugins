@@ -1,5 +1,8 @@
 # Changelog — video-making-plugin-genius-trading-wallah
 
+## v1.12.0
+- Added `poster-collage-reel-edit` (animated `1080×1920`, `60 fps` poster-collage reel generator with cut-outs, accent shapes, word-by-word text, match transitions, `stage.html`, `roboto.woff2`, 9 SFX WAVs, `scripts/poster_reel.py`, and `references/style.md`). Updated launchers (`video-making`, `video-making-plugin`), `rules/AGENTS.md`, `manifest.json`, `plugin.json`, `antigem-plugins.json`, and `skills-index.json`.
+
 ## v1.11.0
 - Synced exact upstream AntiGem modules from `Dipeshkrydv/antigem_plugins`: `deepdoc/scripts/` (`autopilot_editor.py`, `build_timeline_plan.py`, `sync_narration_ledger.py`), `3d-video-editing-studio/core/` (9 core engines incl. `align.py`, `cartesia_tts.py`, `mix.py`, `mobile_config.py`, `planner.py`, `router.py`, `trends.py`, `voice.py`, `watch_ref.py`), and 4 `trendy-3d-animation` reference guides.
 

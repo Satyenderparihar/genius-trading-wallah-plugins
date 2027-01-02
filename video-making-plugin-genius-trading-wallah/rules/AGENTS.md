@@ -1,6 +1,6 @@
 # GTW · Video Making & Animation Studio — AntiGem Autopilot & Quality Rules
 
-Active across all **16 skills**: `3d-shorts-skill`, `anil-digital-services`, `documentary-2d-animation`, `evidence-board-doc`, `font-installer`, `growkaz-cutout-tales`, `hindi-historical-documentary-neon4`, `horror-2d-animation`, `kids-motivation-2d`, `money-explainer-reels`, `moneyprinter-turbo-shorts`, `mystery-documentary-skill`, `shadow-puppet-theatre`, `story-shorts-3d`, `video-making`, `video-making-plugin`.
+Active across all **17 skills**: `3d-shorts-skill`, `anil-digital-services`, `documentary-2d-animation`, `evidence-board-doc`, `font-installer`, `growkaz-cutout-tales`, `hindi-historical-documentary-neon4`, `horror-2d-animation`, `kids-motivation-2d`, `money-explainer-reels`, `moneyprinter-turbo-shorts`, `mystery-documentary-skill`, `poster-collage-reel-edit`, `shadow-puppet-theatre`, `story-shorts-3d`, `video-making`, `video-making-plugin`.
 
 ## Golden Rules
 

@@ -1,5 +1,5 @@
 {
-  "total": 96,
+  "total": 97,
   "skills": [
     {
       "id": "ai-token-saved-with-headroom",
@@ -602,6 +602,14 @@
       "path": "video-making-plugin-genius-trading-wallah/skills/mystery-documentary-skill/SKILL.md"
     },
     {
+      "id": "poster-collage-reel-edit",
+      "name": "poster-collage-reel-edit",
+      "description": "Turn a video or voiceover into an animated poster-collage reel with cut-outs, green shapes, word-by-word text, match transitions and SFX. Use when the user hands over a video for this style.",
+      "plugin": "video-making-plugin-genius-trading-wallah",
+      "antigem_path": "video-making-plugin-genius-trading-wallah/skills/poster-collage-reel-edit.md",
+      "path": "video-making-plugin-genius-trading-wallah/skills/poster-collage-reel-edit/SKILL.md"
+    },
+    {
       "id": "shadow-puppet-theatre",
       "name": "shadow-puppet-theatre",
       "description": "Shadow Puppet Theatre kit — Black lace-cut puppets on rods behind a lamp-lit cloth screen, drawn in code in the browser with synthesized sound, storyboard runner, 16:9 player, and 9:16 vertical reel builder.",
@@ -620,7 +628,7 @@
     {
       "id": "video-making-plugin",
       "name": "video-making-plugin",
-      "description": "Master launcher and overview for all 14 Genius Trading Wallah 2D/3D video making, documentary, AI Shorts, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.",
+      "description": "Master launcher and overview for all 15 Genius Trading Wallah 2D/3D video making, documentary, AI Shorts, and Reels skills. Use whenever the user asks to create a 2D animation, documentary, horror story, money explainer, or 3D Shorts video.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "antigem_path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin.md",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-making-plugin/SKILL.md"
@@ -628,7 +636,7 @@
     {
       "id": "video-making",
       "name": "video-making",
-      "description": "Master launcher and menu for all 14 Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
+      "description": "Master launcher and menu for all 15 Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.",
       "plugin": "video-making-plugin-genius-trading-wallah",
       "antigem_path": "video-making-plugin-genius-trading-wallah/skills/video-making.md",
       "path": "video-making-plugin-genius-trading-wallah/skills/video-making/SKILL.md"

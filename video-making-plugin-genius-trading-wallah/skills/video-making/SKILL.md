@@ -1,15 +1,15 @@
 ---
-name: video-making
-description: Master launcher and menu for all 14 Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names.
+name: "video-making"
+description: "Master launcher and menu for all 15 Genius Trading Wallah video-making & editing skills. Use whenever the user types /video-making or asks to list, choose, or start any video making skill without remembering exact skill names."
 ---
 
 # Genius Trading Wallah — Video Making Launcher (`/video-making`)
 
-When this skill is triggered, show all **14 video-making skills** immediately in a numbered menu so the user never has to memorize skill names.
+When this skill is triggered, show all **15 video-making skills** immediately in a numbered menu so the user never has to memorize skill names.
 
 ## Steps
 
-1. **Show the Complete 14-Skill Menu:**
+1. **Show the Complete 15-Skill Menu:**
 
    | # | Skill Name | Best For | Format |
    | :-: | :--- | :--- | :--- |
@@ -27,12 +27,13 @@ When this skill is triggered, show all **14 video-making skills** immediately in
    | 12 | `moneyprinter-turbo-shorts` | Topic → script, stock footage, voiceover, subtitles & BGM auto Shorts (`MoneyPrinterTurbo`) | 9:16 / 16:9 Auto MP4 |
    | 13 | `anil-digital-services` | Remotion + Faster-Whisper + FFmpeg Dual-Mode Tech Video Editing Pipeline | 16:9 / 9:16 Hybrid |
    | 14 | `font-installer` | 32 Curated Display Fonts (Hindi/English/Nepali) + 28 SFX & 8 BGM + FFmpeg, Remotion, HyperFrames, GSAP, edge-tts install करना | System Setup |
+   | 15 | `poster-collage-reel-edit` | Animated poster-collage reel (cut-outs, accent shapes, word-by-word text, match transitions & SFX) | 9:16 (60 fps) |
 
 2. **Ask Using Interactive Selection Popup (`ask_question` when available):**
-   Show the concise table and immediately use `ask_question` (interactive selection popup) with the **14 skill options** so the user can select one with a single click instead of typing. If `ask_question` is not available in the host, ask them to reply with a number (`1–14`).
+   Show the concise table and immediately use `ask_question` (interactive selection popup) with the **15 skill options** so the user can select one with a single click instead of typing. If `ask_question` is not available in the host, ask them to reply with a number (`1–15`).
 
 3. **Auto-Launch & Self-Healing Autopilot:**
-   As soon as the user picks a number (`1–14`), call `get_skill` on that chosen skill name and start Stage 1 of its workflow immediately.
+   As soon as the user picks a number (`1–15`), call `get_skill` on that chosen skill name and start Stage 1 of its workflow immediately.
    - Always prefer interactive selection popups (`ask_question` when available) for Stage 1–3 choices so the user never has to type.
    - Self-heal any OS/font/FFmpeg/multiprocessing differences automatically without blocking the user.
    - For free Hindi/English voiceovers via Google AI Studio, prefer Chrome `browser_mcp` if available (user's signed-in Chrome session) and pick up `.wav` downloads automatically from Chrome's download folder (`D:\Local Drive*\Downloads` or `~/Downloads`), or use `edge-tts`/Cartesia seamlessly.
@@ -50,9 +51,3 @@ Load on demand via `get_skill_file` (never skip audio mastering or QA gates):
 | `references/cross-platform.md` | Android/Termux, Windows, macOS, Linux, low-RAM (`8 GB`) rules & `browser_*` MCP tab hygiene |
 | `references/troubleshooting.md` | Fast error → exact fix lookup (FFmpeg, Hindi fonts, Whisper, `edge-tts`, `yt-dlp`, Remotion) |
 | `references/antigem-workflow.md` | AntiGem closed-loop execution law & 9-plugin handoff matrix |
-
-
----
-
-## 🔄 Auto-Sync & Unified Video Pipeline
-- **Future Auto-Update**: Whenever this skill runs, automatically sync latest rules from `git pull origin master` (or remote GitHub `master`) so all Audio Mix (`-14 LUFS`, `silenceremove`), `faster-whisper` sync, `9:16` Reels export, aur `antigem_plugins` 2D/3D standards stay up to date without manual intervention.
