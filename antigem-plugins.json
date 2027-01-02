@@ -1,5 +1,5 @@
 {
-  "name": "Genius Trading Wallah Plugins",
+  "name": "Genius Trading Wallah (GTW) Plugins",
   "plugins": [
     {
       "path": "all-plugin-genius-trading-wallah",
@@ -10,6 +10,7 @@
       "icon": "icon.svg",
       "category": "productivity",
       "tags": [
+        "gtw",
         "all-in-one",
         "utilities",
         "prompts",
@@ -26,6 +27,7 @@
       "icon": "icon.svg",
       "category": "mobile",
       "tags": [
+        "gtw",
         "android",
         "storage",
         "disk-space",
@@ -42,6 +44,7 @@
       "icon": "icon.svg",
       "category": "desktop",
       "tags": [
+        "gtw",
         "windows",
         "pc",
         "optimizer",
@@ -58,6 +61,7 @@
       "icon": "icon.svg",
       "category": "design",
       "tags": [
+        "gtw",
         "canva",
         "design",
         "brand-kit",
@@ -74,6 +78,7 @@
       "icon": "icon.svg",
       "category": "social",
       "tags": [
+        "gtw",
         "youtube",
         "seo",
         "shorts",
@@ -90,6 +95,7 @@
       "icon": "icon.svg",
       "category": "video",
       "tags": [
+        "gtw",
         "video-editing",
         "ffmpeg",
         "shorts",
@@ -106,6 +112,7 @@
       "icon": "icon.svg",
       "category": "video",
       "tags": [
+        "gtw",
         "video-making",
         "2d-animation",
         "3d-shorts",
@@ -122,6 +129,7 @@
       "icon": "icon.svg",
       "category": "media",
       "tags": [
+        "gtw",
         "images",
         "poster",
         "thumbnail",
@@ -138,6 +146,7 @@
       "icon": "icon.svg",
       "category": "devtools",
       "tags": [
+        "gtw",
         "skills",
         "plugins",
         "installer",
@@ -154,6 +163,7 @@
       "icon": "icon.svg",
       "category": "social",
       "tags": [
+        "gtw",
         "instagram",
         "openreply",
         "comment-to-dm",

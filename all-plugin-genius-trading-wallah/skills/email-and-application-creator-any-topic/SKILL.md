@@ -5,6 +5,8 @@ description: Automatically researches official contacts, guidelines, or relevant
 
 # Auto-Research Email Drafter
 
+> **GTW** (Genius Trading Wallah) — `all-plugin-genius-trading-wallah`
+
 ## Overview
 This skill eliminates the need to repeatedly explain email requirements. Whenever the user asks to draft an email to any bank, company, or service provider (even with a short prompt), automatically execute the full workflow below.
 

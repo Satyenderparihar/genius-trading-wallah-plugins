@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "id": "instagram-plugin-genius-trading-wallah",
-  "name": "GTW \u00b7 Instagram Automation & OpenReply Studio",
+  "name": "GTW · Instagram Automation & OpenReply Studio",
   "version": "1.0.0",
   "description": "Instagram comment-to-DM automation plugin powered by OpenReply (self-hosted Next.js + Prisma + worker app) and AntiGem skill/MCP helper.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
@@ -12,6 +12,7 @@
   },
   "skills": "skills",
   "keywords": [
+    "gtw",
     "instagram",
     "openreply",
     "comment-to-dm",
