@@ -10,12 +10,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 CLIS = [
-    "video-making-plugin-GTW/core/gtw_media.py",
-    "video-editors-plugin-GTW/core/gtw_media.py",
-    "pc-plugin-GTW/scripts/pc_toolkit.py",
-    "android-plugin-GTW/scripts/mobile_toolkit.py",
-    "all-plugin-GTW/scripts/gtw_utils.py",
-    "canva-plugin-GTW/scripts/canva_tools.py",
+    "GTW-video-making-plugin/core/gtw_media.py",
+    "GTW-video-editors-plugin/core/gtw_media.py",
+    "GTW-pc-plugin/scripts/pc_toolkit.py",
+    "GTW-android-plugin/scripts/mobile_toolkit.py",
+    "GTW-all-plugin/scripts/gtw_utils.py",
+    "GTW-canva-plugin/scripts/canva_tools.py",
 ]
 
 

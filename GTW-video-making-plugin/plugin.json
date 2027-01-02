@@ -1,0 +1,30 @@
+{
+  "id": "GTW-video-making-plugin",
+  "name": "GTW-video-making-plugin",
+  "displayName": "GTW · Video Making & Animation Studio",
+  "version": "1.12.0",
+  "description": "17 video making & animation skills (incl. poster-collage-reel-edit) + 8 live MCP tools + 32 fonts + 28 SFX + 8 BGM + AntiGem's real loop & QA engines (`antigravity_loop.py`, `antigravity-bulk-loop.py`, `critique.py`, `qa_validator.py`).",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/GTW-Plugins",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/GTW-3d-shorts-skill",
+    "skills/GTW-anil-digital-services",
+    "skills/GTW-documentary-2d-animation",
+    "skills/GTW-evidence-board-doc",
+    "skills/GTW-font-installer",
+    "skills/GTW-growkaz-cutout-tales",
+    "skills/GTW-hindi-historical-documentary-neon4",
+    "skills/GTW-horror-2d-animation",
+    "skills/GTW-kids-motivation-2d",
+    "skills/GTW-money-explainer-reels",
+    "skills/GTW-moneyprinter-turbo-shorts",
+    "skills/GTW-mystery-documentary-skill",
+    "skills/GTW-poster-collage-reel-edit",
+    "skills/GTW-shadow-puppet-theatre",
+    "skills/GTW-story-shorts-3d",
+    "skills/GTW-video-making",
+    "skills/GTW-video-making-plugin"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GTW-pc-plugin",
+  "version": "1.5.0",
+  "description": "5 PC & cross-device maintenance skills by Genius Trading Wallah (GTW): 3-stage SHA-256 duplicate file finder (any device), disk cleaner, RAM booster, system updater, and all-in-one PC Optimizer master launcher.",
+  "author": {
+    "name": "Genius Trading Wallah (Satyenderparihar)"
+  },
+  "skills": [
+    "./skills/GTW-duplicate-file-finder-any-device",
+    "./skills/GTW-pc-disk-cleaner",
+    "./skills/GTW-pc-optimizer-master",
+    "./skills/GTW-pc-ram-booster",
+    "./skills/GTW-pc-system-updater"
+  ]
+}

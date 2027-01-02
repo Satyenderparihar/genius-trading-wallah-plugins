@@ -1,0 +1,27 @@
+{
+  "id": "GTW-video-editors-plugin",
+  "name": "GTW-video-editors-plugin",
+  "displayName": "GTW · Video Editors & Post-Production",
+  "version": "1.8.0",
+  "description": "9 autonomous video & audio editing skills + 6 live MCP tools + 28 bundled SFX + 8 mood BGM beds: end-to-end raw editor, AI Shorts clipper, drift-free jump-cuts, Devanagari-safe captions, -14 LUFS loudness & ducking, voiceover master, compressor, universal downloader, and watermark cleaner.",
+  "author": "Genius Trading Wallah (Satyenderparihar)",
+  "repository": "https://github.com/Satyenderparihar/GTW-video-editors-plugin",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
+  "icon": "icon.svg",
+  "skills": [
+    "skills/GTW-ai-shorts-clipper",
+    "skills/GTW-audio-loudness-ducking",
+    "skills/GTW-auto-silence-jumpcut",
+    "skills/GTW-video-compressor-optimizer",
+    "skills/GTW-video-downloader-all-type-video",
+    "skills/GTW-video-editor",
+    "skills/GTW-video-watermark-cleaner",
+    "skills/GTW-viral-captions-burner",
+    "skills/GTW-voiceover-master"
+  ],
+  "suggestedPrompts": [
+    "/video-editors — Show all video editing skills and pick one to start",
+    "Edit my raw video footage using video-editor-with-genius-trading-wallah",
+    "Create a high-CTR YouTube thumbnail using thumbnail-director"
+  ]
+}

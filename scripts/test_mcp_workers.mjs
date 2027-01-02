@@ -65,9 +65,9 @@ function check(label, cond) {
   totalCalls++;
 }
 
-// 1. Test video-making-plugin-GTW (8 tools)
+// 1. Test GTW-video-making-plugin (8 tools)
 {
-  const { manifest, call } = loadWorker('video-making-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-video-making-plugin');
   assert.equal(manifest.mcp_tools.length, 8);
 
   const st = await call('gtw_vm_status');
@@ -96,9 +96,9 @@ function check(label, cond) {
   check('vm rejects missing topic', errRes.isError === true);
 }
 
-// 2. Test video-editors-plugin-GTW (6 tools)
+// 2. Test GTW-video-editors-plugin (6 tools)
 {
-  const { manifest, call } = loadWorker('video-editors-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-video-editors-plugin');
   assert.equal(manifest.mcp_tools.length, 6);
 
   const st = await call('gtw_ve_status');
@@ -123,9 +123,9 @@ function check(label, cond) {
   check('ve qa commands', qa.commands.length === 3 && qa.commands[2].includes('tile=3x3'));
 }
 
-// 3. Test youtube-plugin-GTW (7 tools)
+// 3. Test GTW-youtube-plugin (7 tools)
 {
-  const { manifest, call } = loadWorker('youtube-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-youtube-plugin');
   assert.equal(manifest.mcp_tools.length, 7);
 
   const st = await call('gtw_yt_status');
@@ -154,15 +154,15 @@ function check(label, cond) {
   check('yt seo package saved', seo.hashtags.includes('#upi') && st2.saved_seo_packages === 1);
 }
 
-// 4. Test skill-creator-repair-installer-plugin (6 tools)
+// 4. Test GTW-skill-creator-repair-installer-plugin (6 tools)
 {
-  const { manifest, call } = loadWorker('skill-creator-repair-installer-plugin');
+  const { manifest, call } = loadWorker('GTW-skill-creator-repair-installer-plugin');
   assert.equal(manifest.mcp_tools.length, 6);
 
   const st = await call('gtw_dev_status');
   check('dev status limits', st.antigem_limits.max_files === 5000 && st.skills_count === 11);
 
-  const vmOk = await call('gtw_dev_validate_manifest', { manifest: JSON.parse(fs.readFileSync(path.join(ROOT, 'video-making-plugin-GTW/manifest.json'), 'utf8')) });
+  const vmOk = await call('gtw_dev_validate_manifest', { manifest: JSON.parse(fs.readFileSync(path.join(ROOT, 'GTW-video-making-plugin/manifest.json'), 'utf8')) });
   check('dev validates real video-making manifest', vmOk.valid === true && vmOk.tools_count === 8);
 
   const vmBad = await call('gtw_dev_validate_manifest', { manifest: { name: 'Bad' } });
@@ -182,9 +182,9 @@ function check(label, cond) {
   check('dev bump semver', bump.next === '1.9.0');
 }
 
-// 5. Test all-plugin-GTW (6 tools)
+// 5. Test GTW-all-plugin (6 tools)
 {
-  const { manifest, call } = loadWorker('all-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-all-plugin');
   assert.equal(manifest.mcp_tools.length, 6);
 
   const comp = await call('gtw_all_compress_text', { text: 'INFO ping\nINFO ping\nINFO ping\nERROR: failed at /app/main.py:12\nINFO ping\n' });
@@ -202,9 +202,9 @@ function check(label, cond) {
   check('all voice profile storage roundtrip', list.count === 1 && st.saved_voice_profiles === 1);
 }
 
-// 6. Test android-plugin-GTW (5 tools)
+// 6. Test GTW-android-plugin (5 tools)
 {
-  const { manifest, call } = loadWorker('android-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-android-plugin');
   assert.equal(manifest.mcp_tools.length, 5);
 
   const st = await call('gtw_and_status');
@@ -224,9 +224,9 @@ function check(label, cond) {
   check('and disk report sorts largest first', dr.top_items[0].path === '/b' && dr.top_items[0].pct === 75);
 }
 
-// 7. Test pc-plugin-GTW (5 tools)
+// 7. Test GTW-pc-plugin (5 tools)
 {
-  const { manifest, call } = loadWorker('pc-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-pc-plugin');
   assert.equal(manifest.mcp_tools.length, 5);
 
   const st = await call('gtw_pc_status');
@@ -252,9 +252,9 @@ function check(label, cond) {
   check('pc storage stats math', stats.total_reclaimable_bytes === 400 && stats.breakdown[0].name === 'dupes');
 }
 
-// 8. Test canva-plugin-GTW (6 tools)
+// 8. Test GTW-canva-plugin (6 tools)
 {
-  const { manifest, call } = loadWorker('canva-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-canva-plugin');
   assert.equal(manifest.mcp_tools.length, 6);
 
   await call('gtw_canva_save_brand_kit', { name: 'GTW', colors: ['#0F172A', '#10B981'], fonts: ['Montserrat'] });
@@ -273,9 +273,9 @@ function check(label, cond) {
   check('canva csv validator', csvOk.valid === true && csvOk.data_rows === 2 && csvBad.valid === false);
 }
 
-// 9. Test image-making-plugin-GTW (5 tools)
+// 9. Test GTW-image-making-plugin (5 tools)
 {
-  const { manifest, call } = loadWorker('image-making-plugin-GTW');
+  const { manifest, call } = loadWorker('GTW-image-making-plugin');
   assert.equal(manifest.mcp_tools.length, 5);
 
   const st = await call('gtw_img_status');
@@ -296,7 +296,7 @@ function check(label, cond) {
 }
 
 // 10. Verify every audio path in catalog.json exists on disk!
-for (const plugin of ['video-making-plugin-GTW', 'video-editors-plugin-GTW']) {
+for (const plugin of ['GTW-video-making-plugin', 'GTW-video-editors-plugin']) {
   const cat = JSON.parse(fs.readFileSync(path.join(ROOT, plugin, 'assets/audio/catalog.json'), 'utf8'));
   for (const item of [...cat.sfx, ...cat.bgm]) {
     const full = path.join(ROOT, plugin, item.path);
