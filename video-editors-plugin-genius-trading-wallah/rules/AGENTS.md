@@ -23,7 +23,7 @@ Load on demand via `get_skill_file` (never bloat initial context): `references/a
 | Raw video editing, jump-cuts, captions, audio ducking, compression, watermark | `video-editors-plugin-genius-trading-wallah` |
 | 2D/3D animation, documentaries, Shorts, Hindi history, shadow puppet, 25 fonts | `video-making-plugin-genius-trading-wallah` |
 | YouTube SEO, hooks, viral scripts, chapters, retention, video-to-notes | `youtube-plugin-genius-trading-wallah` |
-| Thumbnails, posters, ebook/PDF covers, img-to-script prompts | `image-making-plugin-genius-trading-wallah` |
+| Thumbnails, posters, ebook/PDF covers, img-to-script prompts | `image-making-plugin-genius-trading-wallah-GTW` |
 | Canva brand checks, bulk create, social media resize | `canva-plugin-genius-trading-wallah` |
 | Bilingual emails, brand voice profiles, token compression | `all-plugin-genius-trading-wallah` |
 | Single-file offline mini web apps, mobile disk/download tools | `android-plugin-genius-trading-wallah` |

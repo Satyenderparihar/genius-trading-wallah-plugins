@@ -1,7 +1,7 @@
 // GTW Image, Poster, Cover & Thumbnail Studio — AntiGem MCP Worker (v1.4.0)
 // Pure sandbox-safe ES module for AntiGem WebView runtime.
 
-const PLUGIN_ID = 'image-making-plugin-genius-trading-wallah';
+const PLUGIN_ID = 'image-making-plugin-genius-trading-wallah-GTW';
 const PLUGIN_VERSION = '1.6.0';
 const SKILLS = ['image-making', 'img-to-script', 'pdf-ebook-cover-generator', 'poster-maker', 'thumbnail-director'];
 

@@ -19,4 +19,4 @@ Generate one variant each for: **Curiosity Gap**, **Number / Proof**, **Mistake 
 - Thumbnail Text (`2–4` words)
 - Predicted Winner & Why
 
-Hand off the winning thumbnail brief to `image-making-plugin-genius-trading-wallah` (`thumbnail-director`).
+Hand off the winning thumbnail brief to `image-making-plugin-genius-trading-wallah-GTW` (`thumbnail-director`).

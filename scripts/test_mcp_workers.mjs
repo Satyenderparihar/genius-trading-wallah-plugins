@@ -273,9 +273,9 @@ function check(label, cond) {
   check('canva csv validator', csvOk.valid === true && csvOk.data_rows === 2 && csvBad.valid === false);
 }
 
-// 9. Test image-making-plugin-genius-trading-wallah (5 tools)
+// 9. Test image-making-plugin-genius-trading-wallah-GTW (5 tools)
 {
-  const { manifest, call } = loadWorker('image-making-plugin-genius-trading-wallah');
+  const { manifest, call } = loadWorker('image-making-plugin-genius-trading-wallah-GTW');
   assert.equal(manifest.mcp_tools.length, 5);
 
   const st = await call('gtw_img_status');

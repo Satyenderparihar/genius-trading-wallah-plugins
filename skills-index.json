@@ -645,41 +645,41 @@
       "id": "image-making",
       "name": "image-making",
       "description": "Master launcher and menu for all Genius Trading Wallah image-making skills. Use whenever the user types /image-making or asks to list, choose, or start any image-making skill without remembering exact skill names.",
-      "plugin": "image-making-plugin-genius-trading-wallah",
-      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/image-making.md",
-      "path": "image-making-plugin-genius-trading-wallah/skills/image-making/SKILL.md"
+      "plugin": "image-making-plugin-genius-trading-wallah-GTW",
+      "antigem_path": "image-making-plugin-genius-trading-wallah-GTW/skills/image-making.md",
+      "path": "image-making-plugin-genius-trading-wallah-GTW/skills/image-making/SKILL.md"
     },
     {
       "id": "img-to-script",
       "name": "img-to-script",
       "description": "Analyze any image or screenshot (with optional demo/reference) to generate a high-retention Hindi/Hinglish video narration script, ready for modification and voiceover video production.",
-      "plugin": "image-making-plugin-genius-trading-wallah",
-      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/img-to-script.md",
-      "path": "image-making-plugin-genius-trading-wallah/skills/img-to-script/SKILL.md"
+      "plugin": "image-making-plugin-genius-trading-wallah-GTW",
+      "antigem_path": "image-making-plugin-genius-trading-wallah-GTW/skills/img-to-script.md",
+      "path": "image-making-plugin-genius-trading-wallah-GTW/skills/img-to-script/SKILL.md"
     },
     {
       "id": "pdf-ebook-cover-generator",
       "name": "pdf-ebook-cover-generator",
       "description": "Generates high-converting ebook/PDF cover designs and 3D mockup prompts from a book title, subtitle, and niche. Use whenever the user asks to \\\"make an ebook cover\\\", \\\"design a PDF cover\\\", or \\\"create a book cover\\\".",
-      "plugin": "image-making-plugin-genius-trading-wallah",
-      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator.md",
-      "path": "image-making-plugin-genius-trading-wallah/skills/pdf-ebook-cover-generator/SKILL.md"
+      "plugin": "image-making-plugin-genius-trading-wallah-GTW",
+      "antigem_path": "image-making-plugin-genius-trading-wallah-GTW/skills/pdf-ebook-cover-generator.md",
+      "path": "image-making-plugin-genius-trading-wallah-GTW/skills/pdf-ebook-cover-generator/SKILL.md"
     },
     {
       "id": "poster-maker",
       "name": "poster-maker",
       "description": "High-Tech Universal AI Poster Studio skill for creating every type of poster (चुनाव/नेता, कॉलेज/इवेंट, भीम जयंती/महापुरुष, श्रद्धांजलि/पुण्यतिथि, जन्मदिन/सालगिरह, त्योहार/शुभकामनाएँ, बिज़नेस/कोचिंग/ऑफर, मोटिवेशनल, और यूट्यूब थंबनेल/रील कवर) with smart popup options, strict facial consistency, and pro-grade typography.",
-      "plugin": "image-making-plugin-genius-trading-wallah",
-      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/poster-maker.md",
-      "path": "image-making-plugin-genius-trading-wallah/skills/poster-maker/SKILL.md"
+      "plugin": "image-making-plugin-genius-trading-wallah-GTW",
+      "antigem_path": "image-making-plugin-genius-trading-wallah-GTW/skills/poster-maker.md",
+      "path": "image-making-plugin-genius-trading-wallah-GTW/skills/poster-maker/SKILL.md"
     },
     {
       "id": "thumbnail-director",
       "name": "thumbnail-director",
       "description": "Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas), including composition grids, contrast maths, type hierarchy, face/hook treatment, and A/B variants. Use when the user asks for a thumbnail, cover image, video preview, or help making their thumbnails get more clicks.",
-      "plugin": "image-making-plugin-genius-trading-wallah",
-      "antigem_path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director.md",
-      "path": "image-making-plugin-genius-trading-wallah/skills/thumbnail-director/SKILL.md"
+      "plugin": "image-making-plugin-genius-trading-wallah-GTW",
+      "antigem_path": "image-making-plugin-genius-trading-wallah-GTW/skills/thumbnail-director.md",
+      "path": "image-making-plugin-genius-trading-wallah-GTW/skills/thumbnail-director/SKILL.md"
     },
     {
       "id": "plu",

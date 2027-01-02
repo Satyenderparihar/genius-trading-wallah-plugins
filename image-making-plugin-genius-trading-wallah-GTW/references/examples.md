@@ -1,4 +1,4 @@
-# image-making-plugin-genius-trading-wallah — Examples & References
+# image-making-plugin-genius-trading-wallah-GTW — Examples & References
 
 ## Included Skills (5)
 

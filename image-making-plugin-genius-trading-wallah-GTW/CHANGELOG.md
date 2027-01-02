@@ -1,4 +1,4 @@
-# Changelog — image-making-plugin-genius-trading-wallah
+# Changelog — image-making-plugin-genius-trading-wallah-GTW
 
 ## v1.6.0
 - Synced exact upstream AntiGem thumbnail scripts (`scripts/render_thumbnail.py`, `scripts/analyze_thumbnail.py`) from `youtube-automation` (`Dipeshkrydv/antigem_plugins`).
