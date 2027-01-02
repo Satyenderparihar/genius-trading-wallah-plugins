@@ -38,12 +38,12 @@ def main() -> None:
 
     readme = f"""# GTW Plugins — AntiGem Plugin Repository
 
-[![Validate AntiGem Plugins](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml)
+[![Validate AntiGem Plugins](https://github.com/Satyenderparihar/GTW-Plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/GTW-Plugins/actions/workflows/validate.yml)
 
 Add this repository in **AntiGem → Settings → Custom AntiGem Plugins → Repositories**:
 
 ```text
-Satyenderparihar/genius-trading-wallah-plugins
+Satyenderparihar/GTW-Plugins
 ```
 
 All **{len(idx['plugins'])} plugins**, **{total_skills} skills**, and **{total_tools} live MCP tools** follow the official AntiGem v3 specification (`manifest_version: 3`, `skills/<name>.md` native entry points, sandbox-safe `worker.js`, bespoke SVG + 256×256 PNG icons) **while keeping full `skills/<name>/SKILL.md` compatibility** for Claude Code and Antigravity.

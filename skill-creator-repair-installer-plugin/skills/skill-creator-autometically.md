@@ -97,7 +97,7 @@ python3 scripts/skill_registry.py
 
 ## 5. GitHub Sync & Quality Scoring
 
-- **GitHub Sync**: Push newly created or upgraded skills to `Satyenderparihar/ai-skills` (`skills/<skill-name>/`) or `Satyenderparihar/genius-trading-wallah-plugins` after checking repo status, branch, secret exclusion, and `CHANGELOG.md`.
+- **GitHub Sync**: Push newly created or upgraded skills to `Satyenderparihar/ai-skills` (`skills/<skill-name>/`) or `Satyenderparihar/GTW-Plugins` after checking repo status, branch, secret exclusion, and `CHANGELOG.md`.
 - **100-Point Quality Model**: Functionality (20), Reliability (15), Security (15), Architecture (10), Documentation (10), Compatibility (10), Testing (10), Maintainability (5), Efficiency (5). Critical security or functionality failures block release regardless of total score.
 
 ---

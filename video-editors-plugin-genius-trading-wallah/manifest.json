@@ -5,7 +5,7 @@
   "version": "1.8.0",
   "description": "9 autonomous video & audio editing skills + 6 live MCP tools + 28 bundled SFX + 8 mood BGM beds: end-to-end raw editor, AI Shorts clipper, drift-free jump-cuts, Devanagari-safe captions, -14 LUFS loudness & ducking, voiceover master, compressor, universal downloader, and watermark cleaner.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
-  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "icons": {
     "128": "icon.png"

@@ -6,7 +6,7 @@
   "description": "11 developer toolkit skills + 6 live MCP tools: create, validate manifests/frontmatter, scaffold plugins, repair, deduplicate, convert skills to MCP schemas, bump semver, cross-platform test, release, and 1-click install AntiGem & Antigravity skills and plugins.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
   "repository": "https://github.com/Satyenderparihar/skill-creator-repair-installer-plugin",
-  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
     "skills/plu",

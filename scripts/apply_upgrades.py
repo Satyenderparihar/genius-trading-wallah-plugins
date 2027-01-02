@@ -85,12 +85,12 @@ for p in idx["plugins"]:
 
 readme = f"""# Genius Trading Wallah — Official AntiGem Plugin Repository
 
-[![Validate AntiGem Plugins](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/genius-trading-wallah-plugins/actions/workflows/validate.yml)
+[![Validate AntiGem Plugins](https://github.com/Satyenderparihar/GTW-Plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Satyenderparihar/GTW-Plugins/actions/workflows/validate.yml)
 
 Add this single repository in **AntiGem → Settings → Custom AntiGem Plugins → Repositories**:
 
 ```
-Satyenderparihar/genius-trading-wallah-plugins
+Satyenderparihar/GTW-Plugins
 ```
 
 ## Included Plugins (9)

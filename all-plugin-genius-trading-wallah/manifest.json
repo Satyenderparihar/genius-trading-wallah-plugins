@@ -5,7 +5,7 @@
   "version": "1.7.0",
   "description": "3 general AI productivity & writing skills + 6 live MCP tools: Headroom token compression (preserving errors/paths/numbers), bilingual EN+HI email & application drafter, and brand voice-profile analyzer & storage.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
-  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "icons": {
     "128": "icon.png"

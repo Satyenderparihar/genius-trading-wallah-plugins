@@ -5,7 +5,7 @@
   "version": "1.5.2",
   "description": "18 Canva skills + 6 live MCP tools: brand kit storage & RGB compliance checker, multi-platform social resize specs, CSV bulk-create validator, CLI workflows, design editing, and feedback implementation.",
   "author": "Genius Trading Wallah (Satyenderparihar)",
-  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "icons": {
     "128": "icon.png"

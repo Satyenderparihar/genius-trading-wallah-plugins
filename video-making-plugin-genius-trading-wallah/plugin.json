@@ -5,8 +5,8 @@
   "version": "1.12.0",
   "description": "17 video making & animation skills (incl. poster-collage-reel-edit) + 8 live MCP tools + 32 fonts + 28 SFX + 8 BGM + AntiGem's real loop & QA engines (`antigravity_loop.py`, `antigravity-bulk-loop.py`, `critique.py`, `qa_validator.py`).",
   "author": "Genius Trading Wallah (Satyenderparihar)",
-  "repository": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
-  "homepage": "https://github.com/Satyenderparihar/genius-trading-wallah-plugins",
+  "repository": "https://github.com/Satyenderparihar/GTW-Plugins",
+  "homepage": "https://github.com/Satyenderparihar/GTW-Plugins",
   "icon": "icon.svg",
   "skills": [
     "skills/3d-shorts-skill",
